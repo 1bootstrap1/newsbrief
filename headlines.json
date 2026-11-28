@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:55:47Z",
+ "generated_at": "2026-11-28T16:58:54Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -35,6 +35,20 @@
     },
     {
      "date": "2026-11-28",
+     "time": "11:57 AM",
+     "headline": "Charity honoring veteran who raised millions with walks to be disbanded",
+     "summary": "Capt. Tom Moore raised almost $49 million with daily walks in his yard during the early days of the coronavirus pandemic.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Charity honoring veteran who raised millions with walks to be disbanded",
+       "url": "https://www.cbsnews.com/news/tom-moore-charity-disbanded-coronavirus-fundraiser/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
      "time": "11:46 AM",
      "headline": "Department for Work and Pensions confirms cyber-attack on its systems",
      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken…",
@@ -58,20 +72,6 @@
        "title": "Argentina's bid to stop Falklands oil drilling rejected",
        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "11:43 AM",
-     "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-     "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-       "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -277,6 +277,34 @@
     },
     {
      "date": "2026-11-28",
+     "time": "11:52 AM",
+     "headline": "Building community with board games",
+     "summary": "Loneliness rates are up among U.S. adults. In Denver, a board game social group is working to build friendships and bring a community together.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Building community with board games",
+       "url": "https://www.cbsnews.com/video/building-community-with-board-games/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "time": "11:47 AM",
+     "headline": "Inside a police operation cracking down on train robberies",
+     "summary": "Federal law enforcement is cracking down on train heists. Ash-har Quraishi has more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Inside a police operation cracking down on train robberies",
+       "url": "https://www.cbsnews.com/video/inside-a-police-operation-cracking-down-on-train-robberies/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
      "time": "11:35 AM",
      "headline": "Exclusive discounts from CBS Mornings Deals",
      "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
@@ -425,34 +453,6 @@
        "outlet": "CBS News",
        "title": "Eye Opener: Holiday shopping sprees underway",
        "url": "https://www.cbsnews.com/video/eye-opener-holiday-shopping-sprees-underway/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "10:47 AM",
-     "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-     "summary": "There's an important gun case set for arguments before the Supreme Court",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-       "url": "https://abcnews.com/US/wireStory/supreme-court-decide-assault-weapons-bans-violate-amendment-138495369",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "10:38 AM",
-     "headline": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-     "summary": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"bad-faith investigation\" that violates the anonymous individuals' First Amendment…",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-       "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
        "bias": 0
       }
      ]
