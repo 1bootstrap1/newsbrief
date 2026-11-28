@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-11-28T22:51:49Z",
+ "generated_at": "2026-11-28T22:54:42Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -69,13 +67,13 @@
     },
     {
      "date": "2026-11-28",
-     "time": "5:34 PM",
-     "headline": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
+     "time": "5:36 PM",
+     "headline": "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats",
      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
+       "title": "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Nation hopeful of winning 3-4 seats",
        "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
        "bias": -1
       }
@@ -471,6 +469,20 @@
    "items": [
     {
      "date": "2026-11-28",
+     "time": "5:44 PM",
+     "headline": "Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win",
+     "summary": "For the first time in franchise history, Charlotte FC is through to the second round of the MLS Cup Playoffs.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Toklomati’s stoppage time goal lifts Charlotte FC to 2-1 series-clinching win",
+       "url": "https://www.wbtv.com/2026/11/28/toklomatis-stoppage-time-goal-lifts-charlotte-fc-2-1-series-clinching-win/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
      "time": "5:41 PM",
      "headline": "‘I’m so grateful’: 10-week-old puppy alerts owner to gas leak on Thanksgiving evening",
      "summary": "A Washington state woman says her 10-week-old puppy, Toast, helped alert her to a gas leak.",
@@ -664,20 +676,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "1:23 PM",
-     "headline": "‘Really special’: Trooper shares Thanksgiving meal with man seen walking alone in the rain",
-     "summary": "A Tennessee Highway Patrol trooper says sharing a meal and conversation on a rainy sidewalk was the highlight of his Thanksgiving.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Really special’: Trooper shares Thanksgiving meal with man seen walking alone in the rain",
-       "url": "https://www.wbtv.com/2026/11/28/really-special-trooper-shares-thanksgiving-meal-with-man-seen-walking-alone-rain/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -685,6 +683,34 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-11-28",
+     "time": "5:50 PM",
+     "headline": "Tennessee vs. Vanderbilt prediction, odds, time: 2026 college football Rivalry Week picks from proven model",
+     "summary": "SportsLine's model revealed its best bets for Saturday's Rivalry Week SEC college football contest between the Tennessee Volunteers vs. Vanderbilt Commodores",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Tennessee vs. Vanderbilt prediction, odds, time: 2026 college football Rivalry Week picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/tennessee-vanderbilt-prediction-odds-time-2026-college-football-rivalry-week-picks-best-bets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "time": "5:47 PM",
+     "headline": "Women's Feast Week guide: Silva leads TCU to 10-0 start",
+     "summary": "TCU won to kick off Saturday's Feast Week action, following Friday victories from USC and Washington.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Women's Feast Week guide: Silva leads TCU to 10-0 start",
+       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50513465/2026-womens-feast-week-thanksgiving-tournament-schedule",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-11-28",
      "time": "5:46 PM",
@@ -695,6 +721,20 @@
        "outlet": "CBS Sports",
        "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Auburn-Alabama, Rivalry Week college football",
        "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-auburn-alabama-rivalry-week-college-football/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "time": "5:46 PM",
+     "headline": "Men's Feast Week guide: Wichita State upsets UK, Louisville beats another top-15",
+     "summary": "Texas outlasted Saint Mary's to win the Rady Invitational. The Players Era 16 backet finals are next.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Men's Feast Week guide: Wichita State upsets UK, Louisville beats another top-15",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50575102/feast-week-matchups-analysis",
        "bias": 0
       }
      ]
@@ -751,6 +791,20 @@
        "outlet": "BBC Sport",
        "title": "UK Championship match schedule, seeds & BBC TV coverage",
        "url": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "time": "5:34 PM",
+     "headline": "Buckeyes' Smith adds to record books, makes Heisman case with 3 more TDs",
+     "summary": "After breaking the Ohio State record, Jeremiah Smith tied and then broke the Big Ten mark with his 20th TD catch of the season during a 45-0 rout of Michigan",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Buckeyes' Smith adds to record books, makes Heisman case with 3 more TDs",
+       "url": "https://www.espn.com/college-football/story/_/id/50622962/jeremiah-smith-sets-ohio-state-record-18th-touchdown",
        "bias": 0
       }
      ]
@@ -835,62 +889,6 @@
        "outlet": "CBS Sports",
        "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
        "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "5:03 PM",
-     "headline": "Botham breaks world Test match tackle record",
-     "summary": "The record caps a remarkable month for the Wales flanker after beating New Zealand and becoming a father.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Botham breaks world Test match tackle record",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3ky8e8yygo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "4:30 PM",
-     "headline": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
-     "summary": "Two WarGames matches and one traditional Survivor Series match are set for Saturday night, plus a legendary return",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
-       "url": "https://www.cbssports.com/wwe/news/wwe-survivor-series-2026-predictions-card-matches/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "4:27 PM",
-     "headline": "England's inability to switch attack tracks exposed by savvy All Blacks",
-     "summary": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "4:27 PM",
-     "headline": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-     "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-today-for-week-12-2026/",
        "bias": 0
       }
      ]
