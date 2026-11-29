@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-11-29T11:55:48Z",
+ "generated_at": "2026-11-29T11:57:34Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -37,20 +35,6 @@
        "outlet": "The Guardian",
        "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
        "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "6:37 AM",
-     "headline": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-     "summary": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-       "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -220,6 +204,20 @@
        "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
        "url": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "5:25 AM",
+     "headline": "Saudi and Houthi forces continue to trade strikes",
+     "summary": "The Saudi-led coalition that is fighting the Iran-backed Houthi militia said it intercepted more ballistic missile attacks on Saturday.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Saudi and Houthi forces continue to trade strikes",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+       "bias": 0
       }
      ]
     }
@@ -703,6 +701,20 @@
     },
     {
      "date": "2026-11-29",
+     "time": "5:04 AM",
+     "headline": "Transfer rumors, news: Man United eye January move for defender Calvin Bassey",
+     "summary": "Manchester United's path to signing Fulham Calvin Bassey looks clear as they try to strengthen their defense in January. Transfer Talk has the latest.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Transfer rumors, news: Man United eye January move for defender Calvin Bassey",
+       "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
      "time": "5:00 AM",
      "headline": "Prisco's Week 12 NFL picks: Browns over Raiders on 'SNF,' Vikings roll",
      "summary": "Pete Prisco reveals all of his Week 12 picks, including the Bengals to rout the Saints",
@@ -815,6 +827,48 @@
     },
     {
      "date": "2026-11-29",
+     "time": "1:44 AM",
+     "headline": "Updates to CFP odds: Rivalry upsets knock Alabama, Oregon out of CFP",
+     "summary": "We are tracking the odds for making the CFP, earning a bye and winning it all.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Updates to CFP odds: Rivalry upsets knock Alabama, Oregon out of CFP",
+       "url": "https://www.espn.com/college-football/story/_/id/50532919/college-football-playoff-odds-predictions",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "1:35 AM",
+     "headline": "CFP top 12 projection: Who's in playoff position with one week to go?",
+     "summary": "We assess how the selection committee could stack the top teams in the country after Rivalry Week.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "CFP top 12 projection: Who's in playoff position with one week to go?",
+       "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "1:35 AM",
+     "headline": "CFB's Rivalry Week remains one of the best on the sports calendar",
+     "summary": "Rivalries and real implications, there's nothing else like the final week of the regular season.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "CFB's Rivalry Week remains one of the best on the sports calendar",
+       "url": "https://www.espn.com/college-football/story/_/page/gamedayfinal112826/week-13-top-games-highlights-takeaways",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
      "time": "1:25 AM",
      "headline": "Arsenal v Man City: The title showdown that probably doesn't matter",
      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
@@ -823,62 +877,6 @@
        "outlet": "BBC Sport",
        "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
        "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "1:18 AM",
-     "headline": "College football Week 13 overreactions: Kalen DeBoer's Alabama honeymoon is officially over",
-     "summary": "The goodwill and patience that came with replacing Nick Saban at Alabama are gone after a historically damaging Iron Bowl loss",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football Week 13 overreactions: Kalen DeBoer's Alabama honeymoon is officially over",
-       "url": "https://www.cbssports.com/college-football/news/college-football-overreactions-week-13-kalen-deboer-alabama-honeymoon-over/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "12:52 AM",
-     "headline": "Bowl projections: Slotting all 47 games as Rivalry Week shakes up postseason picture",
-     "summary": "The final week of the regular season didn't disappoint, and there's some major movement across the CBS Sports postseason projections",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Bowl projections: Slotting all 47 games as Rivalry Week shakes up postseason picture",
-       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-rivalry-week-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "12:32 AM",
-     "headline": "2026 Big Ten Championship Game: Indiana to face UCLA with College Football Playoff bid at stake",
-     "summary": "Washington's upset of Oregon opened the door for Indiana and UCLA to reach the Big Ten Championship Game",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026 Big Ten Championship Game: Indiana to face UCLA with College Football Playoff bid at stake",
-       "url": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-28",
-     "time": "11:50 PM",
-     "headline": "Tracking FBS conference championship scenarios: Big Ten matchup set after Washington upsets Oregon",
-     "summary": "It should be a chaotic weekend as conference title races come down to the wire",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Tracking FBS conference championship scenarios: Big Ten matchup set after Washington upsets Oregon",
-       "url": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
        "bias": 0
       }
      ]
