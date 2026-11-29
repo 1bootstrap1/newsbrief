@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:55:38Z",
+ "generated_at": "2026-11-29T16:58:43Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -263,6 +263,20 @@
     },
     {
      "date": "2026-11-29",
+     "time": "11:53 AM",
+     "headline": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
+     "summary": "Millions were under weather alerts across the United States on Sunday, as difficult weather threatened to snarl the last of Thanksgiving travel.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
+       "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
      "time": "11:46 AM",
      "headline": "SpaceX launches Northrop Grumman cargo ship on flight to ISS",
      "summary": "Carrying 11,000 pounds of supplies and equipment, the Cygnus cargo ship is expected to reach the space station early Tuesday.",
@@ -439,20 +453,6 @@
        "outlet": "CBS News",
        "title": "Extended interview: Pedro Pascal on \"Behemoth!\"",
        "url": "https://www.cbsnews.com/video/extended-interview-pedro-pascal-on-behemoth/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "10:01 AM",
-     "headline": "Milepost: The last penny",
-     "summary": "On November 20, a little more than a year after the U.S. Mint stamped the last penny, the coin officially became a thing of the past when President Trump signed the Common Cents Act, ending the coin's 233-year run.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Milepost: The last penny",
-       "url": "https://www.cbsnews.com/video/milepost-the-last-penny/",
        "bias": 0
       }
      ]
@@ -681,6 +681,20 @@
    "items": [
     {
      "date": "2026-11-29",
+     "time": "11:54 AM",
+     "headline": "A privilege to have 'special' Maddison - De Zerbi",
+     "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "A privilege to have 'special' Maddison - De Zerbi",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
      "time": "11:48 AM",
      "headline": "Rose delights in 'remarkable' Bournemouth winning run",
      "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
@@ -871,20 +885,6 @@
        "outlet": "CBS Sports",
        "title": "Week 12 NFL odds, lines, totals, spreads for every game, including 49ers-Seahawks, Raiders-Browns",
        "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "10:48 AM",
-     "headline": "2026 college football coaching carousel 2026: Tracking hirings and firings",
-     "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026 college football coaching carousel 2026: Tracking hirings and firings",
-       "url": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
        "bias": 0
       }
      ]
