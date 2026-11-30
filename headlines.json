@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:57:40Z",
+ "generated_at": "2026-11-30T12:12:00Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,217 +14,229 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-11-29",
-     "time": "1:02 PM",
-     "headline": "Switzerland votes to ease strict arms export rules",
-     "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s…",
+     "date": "2026-11-30",
+     "time": "4:53 AM",
+     "headline": "Kim Jong Un to visit China, says state media",
+     "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries has reported, possibly leaving as soon as…",
      "sources": [
       {
+       "outlet": "BBC News",
+       "title": "Kim Jong Un to visit China, says state media",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
        "outlet": "The Guardian",
-       "title": "Switzerland votes to ease strict restrictions on arms exports",
-       "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+       "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+       "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+       "bias": -1
+      },
+      {
+       "outlet": "NPR World",
+       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "2:25 AM",
+     "headline": "Musetti leads Italy to fourth straight Davis Cup",
+     "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+       "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
        "bias": -1
       },
       {
        "outlet": "BBC News",
-       "title": "Switzerland votes to ease strict arms export rules",
-       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+       "title": "Musetti leads Italy to fourth straight Davis Cup",
+       "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:54 PM",
-     "headline": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – Europe live",
-     "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead…",
+     "date": "2026-11-30",
+     "time": "7:09 AM",
+     "headline": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+     "summary": "PM has not talked about electoral reform since party conference speech, when he said he would set up commission on PR Q: Will this reassure people that Reform UK can run councils well?",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – Europe live",
-       "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+       "title": "Burnham to face liaison committee as report says tactical voting could deliver 300-seat progressive majority – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:41 PM",
-     "headline": "Spain election results show lead for conservatives, far-right",
-     "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Spain election results show lead for conservatives, far-right",
-       "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:38 PM",
-     "headline": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-     "summary": "Spain's conservative People's Party won 134 seats and right-wing Vox captured 53, securing an absolute majority as Prime Minister Pedro Sánchez concedes.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-       "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:23 PM",
-     "headline": "Spain swings to the right, pushing out Sanchez - who stood up to Trump",
-     "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "Spain swings to the right, pushing out Sanchez - who stood up to Trump",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:20 PM",
-     "headline": "Communities say race for Congo's cobalt is poisoning their lives",
-     "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "Communities say race for Congo's cobalt is poisoning their lives",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:20 PM",
-     "headline": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-     "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:19 PM",
-     "headline": "Spanish general election 2026: live results",
-     "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies.",
+     "date": "2026-11-30",
+     "time": "7:07 AM",
+     "headline": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+     "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Spanish general election 2026: live results",
-       "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+       "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – Europe live",
+       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:18 PM",
-     "headline": "Bukele threatens Haitian gang members if they do not surrender",
-     "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
+     "date": "2026-11-30",
+     "time": "7:03 AM",
+     "headline": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+     "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+       "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "7:01 AM",
+     "headline": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+     "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate Sign up for the Breaking News US email Jensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "7:00 AM",
+     "headline": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+     "summary": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+       "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "7:00 AM",
+     "headline": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+     "summary": "With Israel’s rotation law repealed, any Netanyahu-Eisenkot deal faces legal traps and bitter distrust.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Bukele threatens Haitian gang members if they do not surrender",
-       "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+       "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+       "url": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:49 PM",
-     "headline": "Spain’s rightwing parties win majority as Sánchez faces end of eight years in power",
-     "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco The far right looks set to enter a Spanish government for the first time since the end of Franco’s dictatorship after Pedro…",
+     "date": "2026-11-30",
+     "time": "6:59 AM",
+     "headline": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco • Spanish election results in full Spain election – latest updates The far right looks set to enter a Spanish government for…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Spain’s rightwing parties win majority as Sánchez faces end of eight years in power",
+       "title": "Spain’s rightwing parties win majority, ending Sánchez era",
        "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:25 PM",
-     "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-     "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:14 PM",
-     "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-     "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+     "date": "2026-11-30",
+     "time": "6:44 AM",
+     "headline": "Pakistan’s first astronaut in orbit returns to Earth",
+     "summary": "Pakistan’s Zeeshan Ali has returned to Earth after a historic five-day mission aboard China’s Tiangong space station.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-       "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+       "title": "Pakistan’s first astronaut in orbit returns to Earth",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:13 PM",
-     "headline": "Egypt football fans pay tribute to victims of road tragedy",
-     "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+     "date": "2026-11-30",
+     "time": "6:39 AM",
+     "headline": "Politician's body exhumed, reopening 47-year-old cold case",
+     "summary": "On October 30, 1979, the body of Robert Boulin, seen as a potential prime minister by some, was found in a pond west of Paris.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Egypt football fans pay tribute to victims of road tragedy",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:00 PM",
-     "headline": "Harry Styles fan injured after falling from balcony at concert",
-     "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Harry Styles fan injured after falling from balcony at concert",
-       "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "Politician's body exhumed, reopening 47-year-old cold case",
+       "url": "https://www.cbsnews.com/news/robert-boulin-exhumed-cold-cold-case-reopened-france/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "3:55 PM",
-     "headline": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-     "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+     "date": "2026-11-30",
+     "time": "6:38 AM",
+     "headline": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+     "summary": "Analysts expect Spain's new government to dance to a different foreign policy tune.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+       "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+       "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:35 AM",
+     "headline": "Why Senegal's president is threatening to dissolve parliament",
+     "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Why Senegal's president is threatening to dissolve parliament",
+       "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:29 AM",
+     "headline": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+     "summary": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan Good morning.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+       "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:28 AM",
+     "headline": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+     "summary": "Garden featuring Scots pine and Highland bothy to be relocated to rewilding centre after 2027 event A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+       "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
        "bias": -1
       }
      ]
@@ -236,248 +248,218 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-11-29",
-     "time": "11:15 AM",
-     "headline": "Mike Love, co-founder of the Beach Boys, has died at 85",
-     "summary": "The preppy, blond-haired Love helped start the Beach Boys in the early 1960s along with his cousins and fellow California suburbanites, the Wilson brothers.",
+     "date": "2026-11-30",
+     "time": "1:11 AM",
+     "headline": "Aftershocks expected to continue following California's earthquakes, authorities say",
+     "summary": "Authorities are warning that Southern California residents should continue to expect ongoing but diminished aftershocks from the region’s largest earthquake in more than a decade",
      "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Mike Love, co-founder of the Beach Boys, has died at 85",
-       "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
-       "bias": 0
-      },
       {
        "outlet": "NPR",
-       "title": "Beach Boys co-founder Mike Love dies",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+       "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
        "bias": -1
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
-       "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
-       "bias": 0
-      },
-      {
-       "outlet": "NBC News",
-       "title": "Mike Love, Beach Boys co-founder, dies at 85",
-       "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:03 PM",
-     "headline": "Conservative and far-right parties poised for convincing victory in Spain's national elections",
-     "summary": "The election is seen as a referendum on Pedro Sánchez. The left-wing leader of the Socialist party has governed Spain for eight years through numerous crises, but also a period of economic growth that, for many voters, has been eclipsed by cost-of-living…",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Conservative and far-right parties poised for convincing victory in Spain’s elections",
-       "url": "https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Conservative and far-right parties poised for convincing victory in Spain's national elections",
-       "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "1:43 PM",
-     "headline": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-     "summary": "How to best help homeowners rebuild — and protect homes from burning in the first place — has become an increasingly important political issue in California, where some of the state's most destructive wildfires have sparked in recent years.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-       "url": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
-       "bias": 0
       },
       {
        "outlet": "ABC News",
-       "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
-       "url": "https://abcnews.com/US/wireStory/new-california-insurance-commissioner-bold-plan-state-run-138511998",
+       "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
+       "url": "https://abcnews.com/US/wireStory/aftershocks-expected-continue-californias-magnitude-5-earthquakes-authorities-138520252",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "12:40 PM",
-     "headline": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-     "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+     "date": "2026-11-30",
+     "time": "7:03 AM",
+     "headline": "Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown",
+     "summary": "The Supreme Court will consider whether states can ban AR-15s. Spain’s election results. And a postgame scuffle between the 49ers and Seahawks.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-       "url": "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR",
-       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-       "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+       "outlet": "NBC News",
+       "title": "Supreme Court to weigh in on AR-15s and a win for the right in Spain sends shockwaves across Europe: Morning Rundown",
+       "url": "https://www.nbcnews.com/news/us-news/supreme-court-ar-15s-conservative-parties-win-spain-morning-rundown-rcna611746",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:41 PM",
-     "headline": "Spain election results show lead for conservatives, far-right",
-     "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Spain election results show lead for conservatives, far-right",
-       "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:17 PM",
-     "headline": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
-     "summary": "Jeff Hurd is the last Republican standing in Colorado's 10-member congressional delegation and one of the few national success stories for his party.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
-       "url": "https://www.pbs.org/newshour/politics/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:57 PM",
-     "headline": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
-     "summary": "Pennsylvania Gov. Josh Shapiro says a Democratic trifecta will let him codify abortion rights in the state Constitution, drawing pushback from critics.",
+     "date": "2026-11-30",
+     "time": "7:01 AM",
+     "headline": "Eying Senate Dem leadership slot, Van Hollen says he's 'running to chart a new path for Democrats'",
+     "summary": "Sen. Chris Van Hollen, who is running for Senate majority leader against Sen. Chuck Schumer, indicated that he is \"running to chart a new path for Democrats.\"",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
-       "url": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+       "title": "Eying Senate Dem leadership slot, Van Hollen says he's 'running to chart a new path for Democrats'",
+       "url": "https://www.foxnews.com/politics/van-hollen-running-chart-new-path-democrats",
        "bias": 1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:40 PM",
-     "headline": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
-     "summary": "White House economic adviser Kevin Hassett defended the administration's actions on two television programs on Sunday, seeking to minimize the possible ramifications of Trump ally Jensen Huang being reinstated as Nvidia's CEO.",
+     "date": "2026-11-30",
+     "time": "7:00 AM",
+     "headline": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
+     "summary": "Nvidia reinstates Jensen Huang as CEO after board input from the U.S. government, with Colette Kress resuming CFO duties after the Megaspeed scandal.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
-       "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+       "outlet": "Fox News",
+       "title": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
+       "url": "https://www.foxnews.com/politics/timeline-nvidia-ceo-jensen-huang-alleged-china-spy-scandal-fallout",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:44 AM",
+     "headline": "Melania Trump decks out White House for Christmas, revealing the inspiration behind this year's display",
+     "summary": "Melania Trump's \"America in Bloom\" White House Christmas display features 56 trees, 8,800 icicles and an 18 ½ foot tree honoring Gold Star Families.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Melania Trump decks out White House for Christmas, revealing the inspiration behind this year's display",
+       "url": "https://www.foxnews.com/politics/melania-trump-decks-white-house-christmas-revealing-inspiration-years-display",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:39 AM",
+     "headline": "Politician's body exhumed, reopening 47-year-old cold case",
+     "summary": "On October 30, 1979, the body of Robert Boulin, seen as a potential prime minister by some, was found in a pond west of Paris.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Politician's body exhumed, reopening 47-year-old cold case",
+       "url": "https://www.cbsnews.com/news/robert-boulin-exhumed-cold-cold-case-reopened-france/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "3:38 PM",
-     "headline": "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds",
-     "summary": "The court received the complaints as part of a new process to vet nominees to the bench. But it failed to fully investigate the accusations — and hasn't passed them along to nations voting on the nominations — saying it could not look into them without…",
+     "date": "2026-11-30",
+     "time": "6:25 AM",
+     "headline": "Cyber Monday kitchen deals are here: Save up to 50% on Breville, Stanley and InstantPot",
+     "summary": "Brands like Keurig, Ninja, Breville and Instant Pot are dropping prices on kitchen appliances this Cyber Monday. Shop coffee makers, blenders and more.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds",
-       "url": "https://www.pbs.org/newshour/world/the-international-criminal-court-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "3:36 PM",
-     "headline": "A new law aims to help retirees decide when to claim Social Security benefits. Here's what to know",
-     "summary": "President Donald Trump has signed into law a bill that aims to help Social Security recipients understand they can get larger monthly benefits by waiting longer to claim them",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "A new law aims to help retirees decide when to claim Social Security benefits. Here's what to know",
-       "url": "https://abcnews.com/US/wireStory/new-law-aims-retirees-decide-claim-social-security-138518362",
+       "outlet": "NBC News",
+       "title": "Cyber Monday kitchen deals are here: Save up to 50% on Breville, Stanley and InstantPot",
+       "url": "https://www.nbcnews.com/select/shopping/cyber-monday-kitchen-deals-2026-rcna611865",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:58 PM",
-     "headline": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
-     "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
+     "date": "2026-11-30",
+     "time": "6:20 AM",
+     "headline": "47+ can’t-miss Cyber Monday sneaker deals",
+     "summary": "Discover the best 2026 Cyber Monday deals on shoes and sneakers from brands like Hoka, Adidas, and more.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "47+ can’t-miss Cyber Monday sneaker deals",
+       "url": "https://www.nbcnews.com/select/shopping/cyber-monday-shoe-deals-2026-rcna611895",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:08 AM",
+     "headline": "Iran threatens to inflict \"greatest economic crisis\" of century",
+     "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
-       "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+       "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:41 PM",
-     "headline": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-     "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sen. Chris Van Hollen and former CDC director Mandy Cohen join Nancy Cordes.",
+     "date": "2026-11-30",
+     "time": "6:06 AM",
+     "headline": "Cyber Monday streaming deals from Hulu, YouTube and more",
+     "summary": "Cyber Monday has the best streaming deals. Score discounts from Hulu, AppleTV, YouTube and more.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-       "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/",
-       "bias": 0
+       "outlet": "NBC News",
+       "title": "Cyber Monday streaming deals from Hulu, YouTube and more",
+       "url": "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:13 PM",
-     "headline": "Van Hollen: No \"big disagreement on the first 100 days\" with Schumer",
-     "summary": "Sen. Chris Van Hollen, who is challenging Sen. Chuck Schumer to lead Senate Democrats, said the big differences between them will be in \"the next 631 days.\"",
+     "date": "2026-11-30",
+     "time": "6:02 AM",
+     "headline": "Spain’s right triumphs, cheering Trump and sending shockwaves across Europe",
+     "summary": "Hailed in the White House and by the global right, the triumph of conservative and far-right parties in Spain’s election sent shockwaves across Europe on Monday.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Van Hollen: No \"big disagreement on the first 100 days\" with Schumer",
-       "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
-       "bias": 0
+       "outlet": "NBC News",
+       "title": "Spain’s right triumphs, cheering Trump and sending shockwaves across Europe",
+       "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:06 PM",
-     "headline": "Restrictions on hemp-based THC drinks and gummies are coming. Here's what to know",
-     "summary": "For years THC edibles and drinks have been sold in many states where marijuana remains illegal by taking advantage of the federal definition of hemp. But last year Congress closed that loophole and changes are set to take effect Dec. 11.",
+     "date": "2026-11-30",
+     "time": "6:02 AM",
+     "headline": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+     "summary": "Week 12 of the NFL season featured a massive showdown in the NFC West between the San Francisco 49ers and Seattle Seahawks, plus multiple comebacks came down to the wire.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Restrictions on hemp-based THC drinks and gummies are coming. Here's what to know",
-       "url": "https://www.pbs.org/newshour/health/restrictions-on-hemp-based-thc-drinks-and-gummies-are-coming-heres-what-to-know",
-       "bias": 0
+       "outlet": "NBC News",
+       "title": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+       "url": "https://www.nbcnews.com/sports/nfl/nfl-week-12-recap-result-san-francisco-49ers-new-york-giants-rcna611875",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:00 PM",
-     "headline": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop",
-     "summary": "Returning Alabama Rep.-elect Jerry Carl shares lessons from the Pelosi-era House minority, urges GOP unity under Jim Jordan and questions post-election gas prices.",
+     "date": "2026-11-30",
+     "time": "6:00 AM",
+     "headline": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
+     "summary": "President Donald Trump's D.C. crime crackdown has topped 20,000 arrests, with 46 homicide suspects and 2,400 illegal firearms seized, per the White House.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop",
-       "url": "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop",
+       "title": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
+       "url": "https://www.foxnews.com/politics/trumps-dc-crime-crackdown-tops-20000-arrests-more-americans-say-capital-safe",
        "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "5:45 AM",
+     "headline": "Shawn Fain, 2028’s dark horse?",
+     "summary": "Shawn Fain, 2028’s dark horse? lead image",
+     "sources": [
+      {
+       "outlet": "Politico",
+       "title": "Shawn Fain, 2028’s dark horse?",
+       "url": "https://www.politico.com/video/2026/11/30/shawn-fain-2028s-dark-horse-2238443",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "5:00 AM",
+     "headline": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+     "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+       "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+       "bias": -1
       }
      ]
     }
@@ -488,211 +470,211 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-11-29",
-     "time": "5:19 PM",
-     "headline": "3 killed, 1 injured in Colorado McDonald’s shooting; suspect found dead",
-     "summary": "Three people were killed and a fourth was injured in a shooting at a McDonald’s restaurant in Colorado on Sunday, authorities said.",
+     "date": "2026-11-30",
+     "time": "6:51 AM",
+     "headline": "Sunshine returns this week with comfortable temps in Carolinas",
+     "summary": "Highs are forecast to reach the lower 60s in Charlotte on Monday.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "3 killed, 1 injured in Colorado McDonald’s shooting; suspect found dead",
-       "url": "https://www.wbtv.com/2026/11/29/3-killed-1-injured-colorado-mcdonalds-shooting-suspect-found-dead/",
+       "title": "Sunshine returns this week with comfortable temps in Carolinas",
+       "url": "https://www.wbtv.com/2026/11/30/sunshine-returns-this-week-with-comfortable-temps-carolinas/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:19 PM",
-     "headline": "Deputies search for suspect following stabbing in Kannapolis",
-     "summary": "A stabbing took place in Kannapolis early Saturday morning.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Deputies search for suspect following stabbing in Kannapolis",
-       "url": "https://www.wsoctv.com/news/local/deputies-search-suspect-following-stabbing-kannapolis/EHYI27BV3BHGHJGO6CXFIRXHNE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "3:24 PM",
-     "headline": "Woman indicted for death by distribution in Catawba County",
-     "summary": "A grand jury in Catawba County has indicted a woman for death by distribution.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Woman indicted for death by distribution in Catawba County",
-       "url": "https://www.wsoctv.com/news/local/woman-indicted-death-by-distribution-catawba-county/SBOR6IQ5JJA7JDLNRYZOJUYJXQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "3:10 PM",
-     "headline": "Deputies search for man accused of stabbing woman in Rowan County",
-     "summary": "Deputies said they found a woman with multiple severe injuries.",
+     "date": "2026-11-30",
+     "time": "6:07 AM",
+     "headline": "2 boys accused of trying to set unhoused woman on fire by throwing lit matchbooks on blanket",
+     "summary": "Police say a 9-year-old boy acted as a lookout during the attack but will not be charged because of his age.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Deputies search for man accused of stabbing woman in Rowan County",
-       "url": "https://www.wbtv.com/2026/11/29/deputies-search-man-accused-stabbing-woman-rowan-county/",
+       "title": "2 boys accused of trying to set unhoused woman on fire by throwing lit matchbooks on blanket",
+       "url": "https://www.wbtv.com/2026/11/30/2-boys-accused-trying-set-unhoused-woman-fire-by-throwing-lit-matchbooks-blanket/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "2:49 PM",
-     "headline": "Week Ahead in Washington: November 29",
-     "summary": "The Nvidia scandal finds its way to Capitol Hill, and lawmakers race to avoid another government shutdown. This is your Week Ahead in Washington for the week of November 29.",
+     "date": "2026-11-30",
+     "time": "6:00 AM",
+     "headline": "Corporate takeovers of mobile home parks in NC are stretching budgets of low-income residents",
+     "summary": "When Julia Hughes moved to Idlewild Acres Mobile Home Park in Morganton, North Carolina, nearly three decades ago, she paid $110 a month to rent a lot for her mobile home.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Week Ahead in Washington: November 29",
-       "url": "https://www.wbtv.com/2026/11/29/week-ahead-washington-november-29/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "1:15 PM",
-     "headline": "Seven hospitalized, including three children, after car crashes into home",
-     "summary": "Seven people, including three children, were taken to the hospital, and one was booked after a car crashed into a South Omaha home.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Seven hospitalized, including three children, after car crashes into home",
-       "url": "https://www.wbtv.com/2026/11/29/seven-hospitalized-including-three-children-after-car-crashes-into-home/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "12:44 PM",
-     "headline": "Two vintage military bombs found on NC beach after storm passes",
-     "summary": "A North Carolina beach had to be closed over the Thanksgiving holiday weekend after two vintage military bombs emerged from the sand, according to officials at Bald Head Island.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Two vintage military bombs found on NC beach after storm passes",
-       "url": "https://www.wsoctv.com/news/local/two-vintage-military-bombs-found-nc-beach-after-storm-passes/HR7ITXXUFJA35P32Z6EQM7V4RQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "12:39 PM",
-     "headline": "Dogs euthanized after deadly attack in west Charlotte",
-     "summary": "Two dogs believed to be involved in a deadly attack in west Charlotte have been euthanized.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Dogs euthanized after deadly attack in west Charlotte",
-       "url": "https://www.wbtv.com/2026/11/29/dogs-euthanized-after-deadly-attack-west-charlotte/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "12:26 PM",
-     "headline": "One person killed, another hurt in Uptown shooting early Sunday morning",
-     "summary": "Charlotte-Mecklenburg Police Department says one person is dead from a shooting in Uptown Charlotte.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "One person killed, another hurt in Uptown shooting early Sunday morning",
-       "url": "https://www.wsoctv.com/news/local/one-person-killed-another-hurt-uptown-shooting-early-sunday-morning/NH5NAKHQLBEBPAOLUARDH5ITFA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "11:23 AM",
-     "headline": "Sheriff warns parents about GTA6",
-     "summary": "He’s urging parents to watch what kids play behind closed doors.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Sheriff warns parents about GTA6",
-       "url": "https://www.wbtv.com/2026/11/29/sheriff-warns-parents-about-gta6/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "10:24 AM",
-     "headline": "Charlotte FC advances to first conference semifinal, will face FC Cincinnati",
-     "summary": "Charlotte FC defeated Chicago Fire and is heading to the Eastern Conference semifinals for the first time in club history.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Charlotte FC advances to first conference semifinal, will face FC Cincinnati",
-       "url": "https://www.wsoctv.com/news/local/charlotte-fc-advances-first-conference-semifinal/VF7OEY3LKNBSZEP72A554BYEZA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "10:06 AM",
-     "headline": "As 2026 draws to a close, a discussion with Mecklenburg Co. Commission Chair Mark Jerrell",
-     "summary": "With one month until the new year, Charlotte Talks takes a moment to look back on events in Mecklenburg County from the controversy at CMS and subsequent investigations to how the results of the midterms might impact the county.",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "As 2026 draws to a close, a discussion with Mecklenburg Co. Commission Chair Mark Jerrell",
-       "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-11-29/as-2026-draws-to-a-close-a-discussion-with-mecklenburg-co-commission-chair-mark-jerrell",
+       "outlet": "NC Newsline",
+       "title": "Corporate takeovers of mobile home parks in NC are stretching budgets of low-income residents",
+       "url": "https://ncnewsline.com/2026/11/30/corporate-takeovers-of-mobile-home-parks-in-nc-are-stretching-budgets-of-low-income-residents/",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "9:42 AM",
-     "headline": "The Crown Club releases holiday bundles supporting Safe Alliance",
-     "summary": "The Crown Club, an independent Charlotte Hornets fan club, has introduced its Buzz Bundle holiday gift package.",
+     "date": "2026-11-30",
+     "time": "5:51 AM",
+     "headline": "Final suspect in Mary Collins murder case scheduled for court",
+     "summary": "The final suspect charged in the murder of Mary Collins is expected in court Monday.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "The Crown Club releases holiday bundles supporting Safe Alliance",
-       "url": "https://www.wsoctv.com/news/local/crown-club-releases-holiday-bundles-supporting-safe-alliance/C646P5LX2BC25GWJOTCVBGDYLY/",
+       "title": "Final suspect in Mary Collins murder case scheduled for court",
+       "url": "https://www.wsoctv.com/news/local/final-suspect-mary-collins-murder-case-scheduled-court/2ALRMFCT25FUZFRBVSEXIP7FMM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "5:42 AM",
+     "headline": "EPA releases more test results on lead levels in air after Iowa detonation",
+     "summary": "The EPA has released a new set of test results days after the U.S. Army’s controlled detonation of lead azide in Iowa.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "EPA releases more test results on lead levels in air after Iowa detonation",
+       "url": "https://www.wbtv.com/2026/11/30/epa-releases-test-results-lead-levels-air-after-iowa-detonation/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "5:14 AM",
+     "headline": "FORECAST: Drying out but breezy winds remain",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Drying out but breezy winds remain",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-drying-out-breezy-winds-remain/6D6HUEDDPFA5PGWKYX456ZTIOM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "5:14 AM",
+     "headline": "Latin American Coalition's new CEO Paula Cole shares vision to support Latino community",
+     "summary": "The Latin American Coalition has named Paula Cole its new CEO. The nonprofit serves Latino families in the Charlotte area through legal, workforce and wellness programs.",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "Latin American Coalition's new CEO Paula Cole shares vision to support Latino community",
+       "url": "https://www.wfae.org/race-equity/2026-11-30/latin-american-coalitions-new-ceo-paula-cole-shares-vision-to-support-latino-community",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "2:13 AM",
+     "headline": "Dad of 2 driving for Uber on Thanksgiving shot, killed by man who tried to carjack him, police say",
+     "summary": "The 18-year-old suspect is facing several charges, including murder and carjacking.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Dad of 2 driving for Uber on Thanksgiving shot, killed by man who tried to carjack him, police say",
+       "url": "https://www.wbtv.com/2026/11/30/dad-2-driving-uber-thanksgiving-shot-killed-by-man-who-tried-carjack-him-police-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "12:07 AM",
+     "headline": "‘Humanity at its finest’: Flight crew helps mom with sleeping kids during nationwide ground stop",
+     "summary": "The story of a flight crew helping a mom who was traveling with her three young kids during the nationwide ground stop is touching hearts.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘Humanity at its finest’: Flight crew helps mom with sleeping kids during nationwide ground stop",
+       "url": "https://www.wbtv.com/2026/11/30/humanity-its-finest-flight-crew-helps-mom-with-sleeping-kids-during-nationwide-ground-stop/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-11-29",
-     "time": "9:19 AM",
-     "headline": "One hurt in northwest Charlotte house fire",
-     "summary": "It happened Saturday morning on Carol Leigh Drive.",
+     "time": "11:44 PM",
+     "headline": "Cybersecurity expert offers tips you can use to prepare for outages, disruptions in technology",
+     "summary": "When the systems people rely on fail, the consequences can reach far beyond the office.",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "One hurt in northwest Charlotte house fire",
-       "url": "https://www.wsoctv.com/news/local/one-hurt-northwest-charlotte-house-fire/OLJKEFQLMFHIHLSY4MTKM6WH7E/",
+       "outlet": "WBTV",
+       "title": "Cybersecurity expert offers tips you can use to prepare for outages, disruptions in technology",
+       "url": "https://www.wbtv.com/2026/11/30/cybersecurity-expert-offers-tips-you-can-use-prepare-outages-disruptions-technology/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-11-29",
-     "time": "9:00 AM",
-     "headline": "Mike Love, founding member of The Beach Boys, dies at 85",
-     "summary": "Mike Love, who co-founded The Beach Boys in 1961, helped define an iconic 60s California pop sound, and wrote some of the group’s most iconic hits, has died.",
+     "time": "10:36 PM",
+     "headline": "How old photos tossed in Hawaii were returned to relatives in Chicago",
+     "summary": "A Honolulu woman found discarded photo albums and used clues inside to track down a Chicago family, preserving memories they didn’t know were missing.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "How old photos tossed in Hawaii were returned to relatives in Chicago",
+       "url": "https://www.wbtv.com/2026/11/30/how-old-photos-tossed-hawaii-were-returned-relatives-chicago/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "9:01 PM",
+     "headline": "Dozens participate in annual Gaston County Toys for Tots Motorcycle Ride",
+     "summary": "Bikers are revving up for a good cause this holiday season.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Mike Love, founding member of The Beach Boys, dies at 85",
-       "url": "https://www.wsoctv.com/news/local/mike-love-founding-member-beach-boys-dies-85/I4Q5RI4ZWVDQXHZL7YRRBQIUQU/",
+       "title": "Dozens participate in annual Gaston County Toys for Tots Motorcycle Ride",
+       "url": "https://www.wsoctv.com/news/local/dozens-participate-annual-gaston-county-toys-tots-motorcycle-ride/QHOYPM5HGVDSFN7CXUWD2UP7TE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "8:47 PM",
+     "headline": "Rain moves out and sunshine returns to kick off the workweek",
+     "summary": "Brisk wind and cold temperatures will keep things chilly around Charlotte.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Rain moves out and sunshine returns to kick off the workweek",
+       "url": "https://www.wbtv.com/2026/11/29/next-round-rain-wind-way-sunday-night-charlotte-forecast/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "8:19 PM",
+     "headline": "‘An overwhelming devastation’: Missouri police officer killed during standoff",
+     "summary": "Cpl. Joshua Kerr, a U.S. Army veteran and Raytown police officer, died after being shot during a standoff, police said.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘An overwhelming devastation’: Missouri police officer killed during standoff",
+       "url": "https://www.wbtv.com/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "time": "8:16 PM",
+     "headline": "Senate Bill 177 to take effect without Gov. Stein’s signature",
+     "summary": "A major adjustment to North Carolina’s state budget will happen on Monday without Gov. Josh Stein’s signature.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Senate Bill 177 to take effect without Gov. Stein’s signature",
+       "url": "https://www.wsoctv.com/news/local/senate-bill-177-take-effect-without-gov-steins-signature/KKZY2Q6IG5BIRCYSLL2NBENAJQ/",
        "bias": 0
       }
      ]
@@ -704,211 +686,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-11-29",
-     "time": "7:01 PM",
-     "headline": "Watch: Match of the Day",
-     "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+     "date": "2026-11-30",
+     "time": "7:09 AM",
+     "headline": "Deshaun Watson injury: Browns quarterback suffered 'significant' knee injury",
+     "summary": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Cleveland Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Deshaun Watson injury: Browns quarterback suffered 'significant' knee injury",
+       "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "6:47 AM",
+     "headline": "Seattle crossed line with wife insults - Juszczyk",
+     "summary": "San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players \"crossed the line\" with derogatory comments about his wife.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Watch: Match of the Day",
-       "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
+       "title": "Seattle crossed line with wife insults - Juszczyk",
+       "url": "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:34 PM",
-     "headline": "'Serial losers to winners' - O'Kane hails Dunloy heroes",
-     "summary": "Dunloy camogie manager Gary O'Kane pays tribute to his team who have transformed from \"serial losers to serial winners\" to reach their first All-Ireland Club camogie final.",
+     "date": "2026-11-30",
+     "time": "6:42 AM",
+     "headline": "Where are the British riders in MotoGP?",
+     "summary": "With no British riders set to compete in MotoGP next season, as has been the case since 2021, BBC Sport assesses why that is - and what is being done to change that.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "'Serial losers to winners' - O'Kane hails Dunloy heroes",
-       "url": "https://www.bbc.co.uk/sport/articles/cwm25l9e7enno?at_medium=RSS&at_campaign=rss",
+       "title": "Where are the British riders in MotoGP?",
+       "url": "https://www.bbc.co.uk/sport/motorsport/articles/cqe9k3p974x4o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "5:29 PM",
-     "headline": "Yankees add Luis Arraez on three-year, $45 million deal: What that means for New York's infield alignment",
-     "summary": "Arraez's installation likely shifts Anthony Volpe or George Lombard Jr. around the dirt",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Yankees add Luis Arraez on three-year, $45 million deal: What that means for New York's infield alignment",
-       "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:27 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Browns vs. Raiders, NFL Sunday Night Football picks",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on all of Sunday's NFL Week 12 action",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Browns vs. Raiders, NFL Sunday Night Football picks",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-score-55-bonus-browns-raiders-nfl-sunday-night-football-picks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:18 PM",
-     "headline": "Miami star WR Malachi Toney 'a go' for ACC Championship Game vs. Wake Forest",
-     "summary": "Hurricanes fans got some good news from coach Mario Cristobal on Sunday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Miami star WR Malachi Toney 'a go' for ACC Championship Game vs. Wake Forest",
-       "url": "https://www.cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:15 PM",
-     "headline": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass, Browns-Raiders, Sunday Night Football",
-     "summary": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for NFL betting on Sunday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass, Browns-Raiders, Sunday Night Football",
-       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-browns-raiders-sunday-night-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:13 PM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Browns vs. Raiders, Sunday Night Football betting",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Browns vs. Raiders, Sunday Night Football betting",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-browns-raiders-sunday-night-football-betting/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:08 PM",
-     "headline": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
-     "summary": "Chisholm was an All-Star for the Yankees in 2025 but his offensive production slipped badly in 2026",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
-       "url": "https://www.cbssports.com/mlb/news/blue-jays-jazz-chisholm-free-agency-contract/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "5:00 PM",
-     "headline": "2026-27 MLB free agent tracker: Yankees add Luis Arraez; Arozarena, King, more still available before lockout",
-     "summary": "Where will the best players in free agency wind up? Follow along as we keep track of all the moves from an unusual offseason",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026-27 MLB free agent tracker: Yankees add Luis Arraez; Arozarena, King, more still available before lockout",
-       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:46 PM",
-     "headline": "2026 college football coaching carousel: Tracking hirings and firings",
-     "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026 college football coaching carousel: Tracking hirings and firings",
-       "url": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:46 PM",
-     "headline": "109-year-old Sirius win Swedish title for first time on dramatic final day",
-     "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+     "date": "2026-11-30",
+     "time": "6:30 AM",
+     "headline": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
+     "summary": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
+       "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:42 PM",
-     "headline": "Bundesliga",
-     "summary": "Watch highlights from matchday 11 in the Bundesliga.",
+     "date": "2026-11-30",
+     "time": "6:03 AM",
+     "headline": "Jordie Barrett named world player of the year",
+     "summary": "New Zealand centre Jordie Barrett is named World Rugby's men's 15s player of the year.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Bundesliga",
-       "url": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
+       "title": "Jordie Barrett named world player of the year",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:41 PM",
-     "headline": "Tomorrow's Top 25 Today: Louisville, Duke back in top 10; UConn, UCLA drop in college basketball rankings",
-     "summary": "The Cardinals are expected to take the biggest jump of any team this week after a 4-0 showing in Las Vegas",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Tomorrow's Top 25 Today: Louisville, Duke back in top 10; UConn, UCLA drop in college basketball rankings",
-       "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-poll-prediction-duke-louisville-uconn-ucla/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-29",
-     "time": "4:39 PM",
-     "headline": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
-     "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+     "date": "2026-11-30",
+     "time": "4:13 AM",
+     "headline": "'What is going on?' - Matt Weston's royal fan",
+     "summary": "Matt Weston won two Winter Olympic gold medals and countless new fans in 2026. He never expected one of those new fans to be the future King.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+       "title": "'What is going on?' - Matt Weston's royal fan",
+       "url": "https://www.bbc.co.uk/sport/videos/cmqj5ej5729lo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-11-29",
-     "time": "4:38 PM",
-     "headline": "NFL DFS, Raiders vs. Browns: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
-     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Raiders vs. Browns on 'Sunday Night Football'",
+     "date": "2026-11-30",
+     "time": "3:54 AM",
+     "headline": "Flaky Scotland bookend year with soft moments",
+     "summary": "Scotland are experiencing an inescapable feeling of running to stand still, writes Tom English.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Flaky Scotland bookend year with soft moments",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqm2j7lr1jpdo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:44 AM",
+     "headline": "Sawe's sub-two-hour marathon wins moment of year",
+     "summary": "Sabastian Sawe's extraordinary sub-two-hour world record time at the London Marathon in April is named World Athletics' Moment of the Year.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Sawe's sub-two-hour marathon wins moment of year",
+       "url": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:41 AM",
+     "headline": "Fantasy Baseball: Shake-up in San Diego as Seiya Suzuki signing shifts Fernando Tatis back to shortstop",
+     "summary": "The Padres brought in a massive free agent haul Sunday that included a marquee outfielder, starting pitcher and relief pitcher",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL DFS, Raiders vs. Browns: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
-       "url": "https://www.cbssports.com/betting/news/nfl-dfs-raiders-browns-daily-fantasy-picks-lineups-advice-fanduel-draftkings-sunday-night-football/",
+       "title": "Fantasy Baseball: Shake-up in San Diego as Seiya Suzuki signing shifts Fernando Tatis back to shortstop",
+       "url": "https://www.cbssports.com/fantasy/baseball/news/fantasy-baseball-shake-up-in-san-diego-as-seiya-suzuki-signing-shifts-fernando-tatis-back-to-shortstop/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:38 AM",
+     "headline": "Fantasy Baseball Offseason Tracker: Padres go big with Seiya Suzuki, Michael King, Ty France and two others",
+     "summary": "One offshoot of the signing frenzy is that Fernando Tatis could play shortstop again",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy Baseball Offseason Tracker: Padres go big with Seiya Suzuki, Michael King, Ty France and two others",
+       "url": "https://www.cbssports.com/fantasy/baseball/news/fantasy-baseball-offseason-tracker-padres-go-big-with-seiya-suzuki-michael-king-ty-france-and-two-others/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:15 AM",
+     "headline": "Trio shortlisted for Young Sports Personality of the Year",
+     "summary": "Erin Boothman, Mia Brookes and Filip Nowacki are shortlisted for BBC Young Sports Personality of the Year.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Trio shortlisted for Young Sports Personality of the Year",
+       "url": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:07 AM",
+     "headline": "Brazil legend Neymar passes 500 career goals",
+     "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Brazil legend Neymar passes 500 career goals",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "3:06 AM",
+     "headline": "Farrell eyes big 2027 after 'great year for growth'",
+     "summary": "Ireland head coach Andy Farrell challenges his team to come back ready for a big 2027 after ending a \"great year for growth\" with an impressive autumn campaign.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Farrell eyes big 2027 after 'great year for growth'",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62pl440e60o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "2:52 AM",
+     "headline": "Flop or fly? How did Nations Championship fare in debut year?",
+     "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Flop or fly? How did Nations Championship fare in debut year?",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "2:37 AM",
+     "headline": "In-form McBurnie leading 'surprise package' Hull's rise",
+     "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
