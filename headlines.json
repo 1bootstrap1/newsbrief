@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:12:17Z",
+ "generated_at": "2026-11-30T17:14:44Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -61,6 +61,20 @@
     },
     {
      "date": "2026-11-30",
+     "time": "12:12 PM",
+     "headline": "Iran threatens to inflict \"greatest economic crisis\" of century",
+     "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
      "time": "12:05 PM",
      "headline": "Burnham says he wants global agreement on AI controls – UK politics live",
      "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence…",
@@ -104,6 +118,20 @@
     {
      "date": "2026-11-30",
      "time": "11:49 AM",
+     "headline": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+     "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "11:49 AM",
      "headline": "Trump family’s crypto venture under pressure after main token loses over half its value",
      "summary": "World Liberty Financial’s crypto token (WLFI) declined to a record low of $0.015 per token over the weekend World Liberty Financial, the Trump family’s crypto venture , is under pressure after its main token lost more than half of its value over the weekend.",
      "sources": [
@@ -139,20 +167,6 @@
        "outlet": "CBS News",
        "title": "As Trump lauds Spain's election results, what might change?",
        "url": "https://www.cbsnews.com/news/spain-election-results-trump-israel-reax-what-might-come-next/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "time": "11:39 AM",
-     "headline": "Iran threatens to inflict \"greatest economic crisis\" of century",
-     "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
        "bias": 0
       }
      ]
@@ -223,20 +237,6 @@
        "outlet": "Al Jazeera",
        "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "time": "11:04 AM",
-     "headline": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
-     "summary": "Education secretary wants greater emphasis on practical skills and less reliance on written, theory-based tests Teaching GCSE topics younger risks turning schools into ‘early exam factories’, Powell warns The amount of time pupils spend sitting GCSE exams is…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
-       "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
        "bias": -1
       }
      ]
@@ -330,6 +330,20 @@
        "title": "A new law aims to help retirees decide when to claim Social Security benefits. Here's what to know",
        "url": "https://abcnews.com/US/wireStory/new-law-aims-retirees-decide-claim-social-security-138518362",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "time": "12:12 PM",
+     "headline": "Iran threatens to inflict \"greatest economic crisis\" of century",
+     "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+       "bias": 0
       }
      ]
     },
@@ -447,20 +461,6 @@
     },
     {
      "date": "2026-11-30",
-     "time": "11:39 AM",
-     "headline": "Iran threatens to inflict \"greatest economic crisis\" of century",
-     "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
      "time": "11:33 AM",
      "headline": "Fort Hood shooter is in court asking to delay his death sentence",
      "summary": "Former Army Maj. Nidal Hasan, who was convicted of killing 13 people in the 2009 shooting at Fort Hood, is back in federal court seeking to halt his execution.",
@@ -495,6 +495,20 @@
    "items": [
     {
      "date": "2026-11-30",
+     "time": "12:12 PM",
+     "headline": "Final suspect pleads guilty in Mary Collins’ killing",
+     "summary": "The final suspect charged in the murder of Mary Collins pleaded guilty to two charges in court on court Monday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Final suspect pleads guilty in Mary Collins’ killing",
+       "url": "https://www.wsoctv.com/news/local/final-suspect-mary-collins-murder-case-scheduled-court/2ALRMFCT25FUZFRBVSEXIP7FMM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-11-30",
      "time": "12:06 PM",
      "headline": "NC unemployment rate holds at two-year low",
      "summary": "North Carolina’s unemployment rate remained at a two-year low in October as employers added thousands of jobs across several industries.",
@@ -517,20 +531,6 @@
        "outlet": "WSOC",
        "title": "Two Avery County schools switch to remote learning after mold findings",
        "url": "https://www.wsoctv.com/news/local/two-avery-county-schools-switch-remote-learning-after-mold-findings/VTEEN5XZCVFLZOJPMHLRYZR7NI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-11-30",
-     "time": "11:57 AM",
-     "headline": "Final suspect pleads guilty in Mary Collins’ killing",
-     "summary": "The final suspect charged in the murder of Mary Collins pleaded guilty to two charges in court on court Monday.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Final suspect pleads guilty in Mary Collins’ killing",
-       "url": "https://www.wsoctv.com/news/local/final-suspect-mary-collins-murder-case-scheduled-court/2ALRMFCT25FUZFRBVSEXIP7FMM/",
        "bias": 0
       }
      ]
