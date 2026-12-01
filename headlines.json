@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-01T23:51:48Z",
+ "generated_at": "2026-12-01T23:55:07Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -250,12 +248,12 @@
     {
      "date": "2026-12-01",
      "time": "6:31 PM",
-     "headline": "Warren Buffett, legendary investor and billionaire, dies at age 96",
-     "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+     "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+     "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Warren Buffett, legendary investor and billionaire, dies at age 96",
+       "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
        "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
        "bias": 0
       },
@@ -375,6 +373,20 @@
     },
     {
      "date": "2026-12-01",
+     "time": "6:49 PM",
+     "headline": "MLB lockout expected over salary cap dispute",
+     "summary": "Major League Baseball is expected to enter its second lockout in the past five years on Tuesday night. The league and players are at odds over a proposed salary cap. CBS Sports writer Matt Snyder has more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "MLB lockout expected over salary cap dispute",
+       "url": "https://www.cbsnews.com/video/mlb-lockout-expected-over-salary-cap-dispute/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
      "time": "6:47 PM",
      "headline": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
      "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
@@ -383,6 +395,20 @@
        "outlet": "CBS News",
        "title": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
        "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:45 PM",
+     "headline": "News Wrap: Powerful storm brings flash floods to Southern California",
+     "summary": "In our news wrap Tuesday, a powerful storm caused flash flooding in parts of Southern California, the head of the FAA said a poorly installed router on a flawed fiber optic line was to blame for the nationwide ground stop last month and Estonia closed its…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "News Wrap: Powerful storm brings flash floods to Southern California",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-storm-brings-flash-floods-to-southern-california",
        "bias": 0
       }
      ]
@@ -468,34 +494,6 @@
        "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
        "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "6:27 PM",
-     "headline": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
-     "summary": "Rama Duwaji, wife of NYC Mayor Zohran Mamdani, is launching a paid Substack newsletter for her art, reportedly charging readers for exclusive content.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
-       "url": "https://www.foxnews.com/politics/zohran-mamdani-wife-rama-duwaji-starts-paid-newsletter-defended-private-person",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "6:23 PM",
-     "headline": "19-year-old hunter suffers severe facial damage in bear attack",
-     "summary": "Dawson Hoaglin underwent eight hours of surgery to reconstruct his face and skull, his family said.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "19-year-old hunter suffers severe facial damage in bear attack",
-       "url": "https://www.cbsnews.com/news/montana-bear-attack-hunter-dawson-hoaglin/",
-       "bias": 0
       }
      ]
     }
@@ -723,6 +721,26 @@
    "items": [
     {
      "date": "2026-12-01",
+     "time": "5:16 PM",
+     "headline": "Japanese MMA fighter Sekihara, 35, dies after slam knockout",
+     "summary": "Sho Sekihara, a Japanese flyweight MMA fighter, has died at age 35 from injuries he suffered in a legal slam knockout in his debut for the Rizin 55 promotion.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Japanese MMA fighter Sekihara, 35, dies after slam knockout",
+       "url": "https://www.espn.com/mma/story/_/id/50655525/japanese-mma-fighter-sho-sekihara-35-dies-being-kod",
+       "bias": 0
+      },
+      {
+       "outlet": "BBC Sport",
+       "title": "MMA fighter dies after slam knockout",
+       "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
      "time": "6:48 PM",
      "headline": "'A long way to go in my recovery' - Allen wins on return",
      "summary": "Former world number one Mark Allen admits he has \"a long way to go in my recovery\" from mental health issues but says he was \"back where I belong\" as he makes a successful return to snooker.",
@@ -745,6 +763,62 @@
        "outlet": "BBC Sport",
        "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
        "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:40 PM",
+     "headline": "Padres reach 6-year, $83M extension with dominant closer Miller",
+     "summary": "The Padres and closer Mason Miller, who had 38 saves this season, have reached a six-year contract extension that is worth $83 million, sources told ESPN.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Padres reach 6-year, $83M extension with dominant closer Miller",
+       "url": "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:27 PM",
+     "headline": "Will Man United get relegated? What the data and history tell us",
+     "summary": "Let's crunch the numbers on Man United's season to see if relegation out of the Premier League is as likely as it feels.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Will Man United get relegated? What the data and history tell us",
+       "url": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:27 PM",
+     "headline": "Ian Darke's 10 Premier League breakouts, from Gross to Ngumoha",
+     "summary": "We're obsessed with bonafide superstars in world soccer, but Ian Darke has picked out 10 breakout players in the Premier League this season who deserve more of your attention.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Ian Darke's 10 Premier League breakouts, from Gross to Ngumoha",
+       "url": "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:17 PM",
+     "headline": "NHL Tonight: Devils-Sharks, Bruins-Avs get us roaring into December",
+     "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "NHL Tonight: Devils-Sharks, Bruins-Avs get us roaring into December",
+       "url": "https://www.espn.com/nhl/story/_/id/50644682/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
        "bias": 0
       }
      ]
@@ -793,6 +867,20 @@
     },
     {
      "date": "2026-12-01",
+     "time": "5:59 PM",
+     "headline": "State of Michigan football an 'immediate' priority for new president",
+     "summary": "In the wake of Michigan's disappointing 6-6 regular season, the university said Tuesday the program's struggles are an \"immediate\" priority for new president C. Cybele Raver.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "State of Michigan football an 'immediate' priority for new president",
+       "url": "https://www.espn.com/college-football/story/_/id/50655548/state-michigan-football-immediate-priority-new-president",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
      "time": "5:58 PM",
      "headline": "Florida women's basketball star Kiyomi McMiller, two others dismissed from program",
      "summary": "McMiller, one of the nation's leading scorers, was playing for her third school in three seasons",
@@ -807,6 +895,34 @@
     },
     {
      "date": "2026-12-01",
+     "time": "5:56 PM",
+     "headline": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
+     "summary": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
+       "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:56 PM",
+     "headline": "'9/10': Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
+     "summary": "The star quarterback has had some extra time on his hands this fall after his season with the Ducks was ended prematurely due to a concussion.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "'9/10': Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
+       "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
      "time": "5:54 PM",
      "headline": "Thomas-Asante double earns Coventry win over Ipswich",
      "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
@@ -815,118 +931,6 @@
        "outlet": "BBC Sport",
        "title": "Thomas-Asante double earns Coventry win over Ipswich",
        "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:51 PM",
-     "headline": "Bayern still want Ngumoha deal - Wednesday's gossip",
-     "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:47 PM",
-     "headline": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
-     "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
-       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-raptors-vs-rockets-texas-vs-louisville-and-more/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:47 PM",
-     "headline": "What did we learn from NI's friendlies against Greece?",
-     "summary": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "What did we learn from NI's friendlies against Greece?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:45 PM",
-     "headline": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
-     "summary": "SportsLine's model reveals its New York Knicks vs. Chicago Bulls NBA best bets on Tuesday night",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
-       "url": "https://www.cbssports.com/betting/news/knicks-bulls-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-1/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:43 PM",
-     "headline": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
-     "summary": "With the College Football Playoff field almost set, Kalshi's CFP make/miss prices reveal Iowa as the bubble team to beat over Alabama and USC.",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
-       "url": "https://www.cbssports.com/prediction/news/college-football-playoff-odds-heres-what-prediction-markets-say-about-alabama-iowa-usc-making-it/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:42 PM",
-     "headline": "Use FanDuel promo code to get $200 bonus bets on Louisville-Texas, Clemson-Auburn, NBA Tuesday",
-     "summary": "Sign up with the latest FanDuel promo code to get your bonus bets when you wager on Tuesday's top games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use FanDuel promo code to get $200 bonus bets on Louisville-Texas, Clemson-Auburn, NBA Tuesday",
-       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-on-louisville-texas-clemson-auburn-nba-tuesday/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:37 PM",
-     "headline": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-     "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "5:35 PM",
-     "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
-     "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
-       "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
