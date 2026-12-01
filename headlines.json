@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:08:36Z",
+ "generated_at": "2026-12-01T23:51:48Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,41 +15,21 @@
    "items": [
     {
      "date": "2026-12-01",
-     "time": "12:53 PM",
-     "headline": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-     "summary": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+     "time": "1:47 PM",
+     "headline": "Chile arrests French athletes for desecrating archaeological site",
+     "summary": "French athletes from Shinzo Paris were arrested in Chile's Atacama Desert after footage allegedly showed them at the Atacama Giant geoglyph site.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-       "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "Chile arrests French athletes for desecrating archaeological site",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
+       "bias": -1
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "Michael Caine, Oscar-winning British actor, dies aged 93",
-       "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:47 PM",
-     "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-     "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-       "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "UN: Israel committed war crimes in Lebanon",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss",
-       "bias": -1
+       "outlet": "Fox News",
+       "title": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
+       "url": "https://www.foxnews.com/world/chile-arrests-14-french-athletes-accused-desecrating-protected-archaeological-site",
+       "bias": 1
       }
      ]
     },
@@ -95,13 +75,13 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:52 PM",
-     "headline": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area – live updates",
-     "summary": "Parts of southern California already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district said in a…",
+     "time": "6:38 PM",
+     "headline": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
+     "summary": "A 72-year-old man who went missing after a debris flow swept through his residence in Ventura county is presumed dead, officials told ABC 7 Powerful storm threatens ‘significant flooding’ across southern California The Los Angeles Unified Schools district…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area – live updates",
+       "title": "Powerful storm pummels southern California with extreme rainfall and flooding; at least one person presumed dead – live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
        "bias": -1
       }
@@ -109,69 +89,27 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:51 PM",
-     "headline": "Can Duterte’s ICC trial set precedent for international justice?",
-     "summary": "Former Philippine president faces crimes against humanity charges at The Hague.",
+     "time": "6:34 PM",
+     "headline": "Two Texas mosques hit by fires in suspected arson",
+     "summary": "Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Can Duterte’s ICC trial set precedent for international justice?",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/12/1/can-dutertes-icc-trial-set-a-precedent-for-international-justice?traffic_source=rss",
+       "title": "Two Texas mosques hit by fires in suspected arson",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:47 PM",
-     "headline": "‘It puts us back in the game’: meat exporter says EU reset to save firm £1.3m a year",
-     "summary": "Toby Ovens of Broughton Transport tells MPs new deal to cut paperwork from five hours to two minutes A British meat exporter has told MPs that Andy Burnham’s EU reset deal will cut his paperwork from five hours to two minutes for every truck of beef he sends…",
+     "time": "6:30 PM",
+     "headline": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
+     "summary": "Mike Johnson says bill, championed by Donald Trump, will fix ‘broken’ federal permitting; vote passes 249 to 176, including 46 Democrats who voted with Republicans US House votes to pass sweeping reforms of federal permitting rules Sign up for the Breaking…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘It puts us back in the game’: meat exporter says EU reset to save firm £1.3m a year",
-       "url": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:46 PM",
-     "headline": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
-     "summary": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she was on the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary by politicians who haven’t seen it – UK politics live",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:43 PM",
-     "headline": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-     "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:41 PM",
-     "headline": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-     "summary": "Democratic senator from New York fends off challenge from progressive Chris Van Hollen to serve as majority leader for second time Democrats pick Schumer for Senate leader despite progressive challenge Sign up for the Breaking News US email As Chuck Schumer…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+       "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
        "bias": -1
       }
@@ -179,173 +117,91 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:37 PM",
-     "headline": "United Nations accuses Israel of committing war crimes in Lebanon",
-     "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "United Nations accuses Israel of committing war crimes in Lebanon",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:30 PM",
-     "headline": "Al Jazeera visits Tehran market as currency hits record low",
-     "summary": "Iran's currency has hit a record low of 3 million against the US dollar.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Al Jazeera visits Tehran market as currency hits record low",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:27 PM",
-     "headline": "Chuck Schumer promised Democrats would remain “united” to fight for the Ame",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Chuck Schumer promised Democrats would remain “united” to fight for the Ame",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-promised-democrats-would-remain-united-to-fight-for-the-ame?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:24 PM",
-     "headline": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-     "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-       "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:18 PM",
-     "headline": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-     "summary": "Mayor forced to order removal of unslightly festive displays in Brazil’s largest city as prosecutors investigate Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in…",
+     "time": "6:20 PM",
+     "headline": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+     "summary": "Son Howard Buffett says: ‘Berkshire and the world lost a man who meant so much to so many’ Warren Buffett, the famed investor and philanthropist, died Tuesday at 96, Berkshire Hathaway announced in a statement. He died “peacefully”, the statement said.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-       "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-       "bias": -1
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "national",
-   "name": "Regional & National",
-   "items": [
-    {
-     "date": "2026-12-01",
-     "time": "12:14 PM",
-     "headline": "Christa Pike’s attorneys seek to end her isolation as she recovers from failed execution",
-     "summary": "After surviving a failed execution attempt, Christa Pike has returned to a Tennessee prison, but is cut off from other incarcerated women there",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Christa Pike’s attorneys seek to end her isolation as she recovers from failed execution",
-       "url": "https://www.nbcnews.com/news/us-news/christa-pikes-attorneys-seek-end-isolation-recovers-failed-execution-rcna612165",
-       "bias": -1
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Christa Pike's attorneys say she is being kept in isolation after failed execution",
-       "url": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-isolation-after-tennessee-failed-execute-138556896",
+       "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+       "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "1:02 PM",
-     "headline": "Florida UPS worker accused of stealing $46,000 in Pokémon cards",
-     "summary": "Matthew Mazur, a 40-year-old Florida resident, allegedly swiped the cards at the UPS facility where he worked and then sold them to a card dealer, authorities said.",
+     "time": "6:17 PM",
+     "headline": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+     "summary": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Florida UPS worker accused of stealing $46,000 in Pokémon cards",
-       "url": "https://www.cbsnews.com/news/pokemon-cards-florida-ups-worker-theft/",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+       "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "1:00 PM",
-     "headline": "Legal group rates Trump judicial nominee as \"not qualified\"",
-     "summary": "The American Bar Association said it had \"specific and credible information\" that a judicial nominee engaged in a \"disturbing physical altercation with a staff member in а professional setting.\"",
+     "time": "6:15 PM",
+     "headline": "Lawyers release audio call after Georgia teen shot and killed by police",
+     "summary": "FaceTime audio captures aftermath of Tyrie Howse’s killing as family attorneys push for release of bodycam footage Attorneys for the family of a 16-year-old honors student shot dead by police in Georgia released on Tuesday a recording of a call capturing the…",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Legal group rates Trump judicial nominee as \"not qualified\"",
-       "url": "https://www.cbsnews.com/news/american-bar-association-james-sullivan-not-qualified-trump-nominee/",
-       "bias": 0
+       "outlet": "The Guardian",
+       "title": "Lawyers release audio call after Georgia teen shot and killed by police",
+       "url": "https://www.theguardian.com/us-news/2026/dec/01/georgia-teen-killed-police-audio",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:57 PM",
-     "headline": "USAID documents reveal big push under Biden administration to combat \"disinformation\"",
-     "summary": "Documents on the U.S. Agency for International Development, or USAID, which was gutted by the Trump administration, reveal efforts under President Biden to combat \"disinformation.\" Anna Schecter reports.",
+     "time": "6:13 PM",
+     "headline": "One person missing and many others rescued as powerful storm hits southern California",
+     "summary": "Firefighters rescue several people trapped by rising waters as torrential downpour sparks flash floods across LA region An older man was missing and feared dead, and multiple people were rescued from flood waters, as a massive rainstorm pounded the Los…",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "USAID documents reveal big push under Biden administration to combat \"disinformation\"",
-       "url": "https://www.cbsnews.com/video/usaid-documents-reveal-big-push-under-biden-administration/",
-       "bias": 0
+       "outlet": "The Guardian",
+       "title": "One person missing and many others rescued as powerful storm hits southern California",
+       "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:55 PM",
-     "headline": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers",
-     "summary": "Nvidia CEO Jensen Huang insisted during closed-door testimony Tuesday that he did not think Alice Huang was \"a Chinese intelligence asset or a spy\" during their affair and \"never received what is known as a defensive intelligence briefing about her from the…",
+     "time": "5:58 PM",
+     "headline": "Yemeni government forces attack Houthi-held territory as battles spread",
+     "summary": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers",
-       "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "Yemeni government forces attack Houthi-held territory as battles spread",
+       "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:55 PM",
-     "headline": "Macron sends Trump pointed warning as Europe’s political winds shift to the right",
-     "summary": "French President Emmanuel Macron told Donald Trump to stay out of France's presidential election as Marine Le Pen leads polls on an immigration crackdown.",
+     "time": "5:45 PM",
+     "headline": "Channel 4 withdraws Huw Edwards documentary",
+     "summary": "Channel pulls programme shortly before broadcast after ‘unprecedented representations’ by child abuse survivors and campaigners Late retreat on Huw Edwards documentary will not spare Channel 4 bosses hard questions Channel 4 was thrown into crisis after a…",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "Macron sends Trump pointed warning as Europe’s political winds shift to the right",
-       "url": "https://www.foxnews.com/politics/macron-sends-trump-pointed-warning-europes-political-winds-shift-right",
-       "bias": 1
+       "outlet": "The Guardian",
+       "title": "Channel 4 withdraws Huw Edwards documentary",
+       "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-withdraws-huw-edwards-documentary",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:53 PM",
+     "time": "5:34 PM",
      "headline": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
      "summary": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
      "sources": [
@@ -359,21 +215,167 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:50 PM",
-     "headline": "Michael Caine, who won 2 Oscars and starred in more than 160 films, dies at 93",
-     "summary": "Sir Michael Caine, a two-time Oscar winner whose career spanned more than six decades, has died at 93. CBS News' Jared Ochacher has more.",
+     "time": "5:32 PM",
+     "headline": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Michael Caine, who won 2 Oscars and starred in more than 160 films, dies at 93",
-       "url": "https://www.cbsnews.com/video/michael-caine-a-2-time-oscar-winner-who-starred-in-more-than-160-films-over-6-decades/",
+       "outlet": "BBC News",
+       "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+       "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:47 PM",
+     "time": "5:28 PM",
+     "headline": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+     "summary": "A suspicious package at RAF Molesworth tested positive for a chemical substance, officials said, and the U.S. and NATO intelligence hub remains on alert.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+       "url": "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals",
+       "bias": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "national",
+   "name": "Regional & National",
+   "items": [
+    {
+     "date": "2026-12-01",
+     "time": "6:31 PM",
+     "headline": "Warren Buffett, legendary investor and billionaire, dies at age 96",
+     "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Warren Buffett, legendary investor and billionaire, dies at age 96",
+       "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "Legendary investor Warren Buffett dies",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+       "bias": -1
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
+       "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:24 PM",
+     "headline": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+     "summary": "Warren Buffett, the former chairman and CEO of Berkshire Hathaway who was dubbed the \"Oracle of Omaha\" for his ability to predict the movement of financial markets, has died at 96. Buffett was the world’s eighth wealthiest person.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+       "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Warren Buffett, founder of Berkshire Hathaway, dies at 96",
+       "url": "https://www.nbcnews.com/video/warren-buffett-founder-of-berkshire-hathaway-dies-at-96-274458181806",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:23 PM",
+     "headline": "House overwhelmingly passes bill to compel the release of more Epstein records",
+     "summary": "It's the second time in just over a year that lawmakers have been able to maneuver around Speaker Mike Johnson's control of the House floor and force a vote on the release of the Epstein files.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
+       "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "House overwhelmingly passes new bill on Epstein files",
+       "url": "https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:23 PM",
+     "headline": "House passes permitting reform bill that divided Democrats",
+     "summary": "The legislation would shorten the timeline to start big energy projects and make sure data centers pay for the energy they use.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "House passes permitting reform bill that divided Democrats",
+       "url": "https://www.cbsnews.com/news/house-permitting-reform-bill/",
+       "bias": 0
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "WATCH: House passes sweeping energy and permitting reform bill",
+       "url": "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:05 PM",
+     "headline": "Orange County officials vote to strip John Wayne's name from airport over actor's racist comments",
+     "summary": "The push to oust Wayne from the airport's name centered around his statements against Black people, Native Americans and the LGBTQ+ community in a 1971 Playboy magazine interview.",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "John Wayne’s name stripped from California airport over actor’s racist comments",
+       "url": "https://abcnews.com/US/wireStory/officials-removing-john-waynes-california-airport-actors-racist-138555334",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Orange County officials vote to strip John Wayne's name from airport over actor's racist comments",
+       "url": "https://www.pbs.org/newshour/nation/orange-county-officials-vote-to-strip-john-waynes-name-from-airport-over-actors-racist-comments",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "4:11 PM",
+     "headline": "Christa Pike's attorneys say she is being kept in isolation after failed execution",
+     "summary": "Christa Pike's attorneys will ask a federal judge on Tuesday to allow her to interact with other women in a Tennessee prison, where they say she has been held in isolation after the state's failed attempt to execute her.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Christa Pike's attorneys say she is being kept in isolation after failed execution",
+       "url": "https://www.pbs.org/newshour/nation/christa-pikes-attorneys-say-she-is-being-kept-in-isolation-after-failed-execution",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Christa Pike's attorneys say she is being kept in isolation after failed execution",
+       "url": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-isolation-after-tennessee-failed-execute-138556896",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:47 PM",
      "headline": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
      "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
      "sources": [
@@ -387,84 +389,112 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:41 PM",
-     "headline": "WATCH: Ilhan Omar brushes off Comer's prediction of looming indictment",
-     "summary": "James Comer says an indictment is coming as a federal grand jury weighs evidence in the DOJ and DHS probe of Ilhan Omar's alleged immigration fraud.",
+     "time": "6:40 PM",
+     "headline": "Israeli opposition leader says bloc ready to form new government",
+     "summary": "The leader of the Israeli opposition says he and his bloc are ready to form the country's next government, getting them one step closer to removing Benjamin Netanyahu as prime minister.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Israeli opposition leader says bloc ready to form new government",
+       "url": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:38 PM",
+     "headline": "Dialogue coach who worked with Michael Cain on his legacy",
+     "summary": "Bo Petersen, an actor and dialogue coach who worked with Sir Michael Cain on his 1997 film \"Mandela and de Klerk,\" joins \"The Daily Report\" to remember his career.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Dialogue coach who worked with Michael Cain on his legacy",
+       "url": "https://www.cbsnews.com/video/dialogue-coach-who-worked-with-michael-cain-on-his-legacy/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:36 PM",
+     "headline": "Michael Caine revisits the London neighborhood where he grew up | 60 Minutes Archive",
+     "summary": "Michael Caine grew up in a rough neighborhood in London. He said he spent his time reading in the library and going to the cinema \"just to escape.\" Caine died at 93, his agent said.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Michael Caine revisits the London neighborhood where he grew up | 60 Minutes Archive",
+       "url": "https://www.cbsnews.com/video/michael-caine-revisits-the-london-neighborhood-where-he-grew-up-60-minutes-archive/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:35 PM",
+     "headline": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
+     "summary": "Israeli settlers burned a church and monastery in the occupied West Bank on Tuesday. The attacks are part of a wider pattern of violence by extremist settlers against Palestinian communities.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Palestinian Americans in West Bank describe violence and threats from Israeli settlers",
+       "url": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:34 PM",
+     "headline": "Trump says Huang's rehiring \"stopped market collapse,\" blames Nvidia scandal on Biden",
+     "summary": "President Trump offered more thoughts on the Nvidia scandal and Jensen Huang's reinstatement as CEO on Tuesday, as the tech leader testified before Congress in a closed-door hearing. CBS News' Nancy Cordes and Nikole Killion report.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump says Huang's rehiring \"stopped market collapse,\" blames Nvidia scandal on Biden",
+       "url": "https://www.cbsnews.com/video/trump-says-huangs-rehiring-stopped-market-collapse/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:33 PM",
+     "headline": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+     "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:27 PM",
+     "headline": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
+     "summary": "Rama Duwaji, wife of NYC Mayor Zohran Mamdani, is launching a paid Substack newsletter for her art, reportedly charging readers for exclusive content.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "WATCH: Ilhan Omar brushes off Comer's prediction of looming indictment",
-       "url": "https://www.foxnews.com/politics/watch-ilhan-omar-brushes-off-comers-prediction-looming-indictment",
+       "title": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
+       "url": "https://www.foxnews.com/politics/zohran-mamdani-wife-rama-duwaji-starts-paid-newsletter-defended-private-person",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:40 PM",
-     "headline": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, dies at 93",
-     "summary": "Sir Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in \"Alfie,\" \"Educating Rita\" and dozens of other films, has died at 93.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, dies at 93",
-       "url": "https://www.pbs.org/newshour/arts/michael-caine-oscar-winning-actor-whose-career-spanned-nearly-8-decades-dies-at-93",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:37 PM",
-     "headline": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
-     "summary": "President Donald Trump had his first conversation with Eisenkot and the two discussed Iran, Hamas and other issues, Eisenkot's party said.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
-       "url": "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:37 PM",
-     "headline": "United Nations accuses Israel of committing war crimes in Lebanon",
-     "summary": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+     "time": "6:23 PM",
+     "headline": "19-year-old hunter suffers severe facial damage in bear attack",
+     "summary": "Dawson Hoaglin underwent eight hours of surgery to reconstruct his face and skull, his family said.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "United Nations accuses Israel of committing war crimes in Lebanon",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:35 PM",
-     "headline": "Schumer reacts after winning bid for Senate Democratic leader",
-     "summary": "Senators Chuck Schumer and Chris Van Hollen addressed the media after Schumer won the election for Senate Democratic leader. Alex Gangitano, a POLITICO reporter, has more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Schumer reacts after winning bid for Senate Democratic leader",
-       "url": "https://www.cbsnews.com/video/schumer-speaks-after-winning-senate-democratic-leader/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:32 PM",
-     "headline": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu sought permission from the U.S. to strike Iran this week but was discouraged from doing so by the Trump administration, officials from two Middle Eastern countries said Monday.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
-       "url": "https://www.pbs.org/newshour/world/ap-report-netanyahu-backed-off-from-striking-iran-after-failing-to-get-u-s-support-officials-say",
+       "title": "19-year-old hunter suffers severe facial damage in bear attack",
+       "url": "https://www.cbsnews.com/news/montana-bear-attack-hunter-dawson-hoaglin/",
        "bias": 0
       }
      ]
@@ -477,83 +507,7 @@
    "items": [
     {
      "date": "2026-12-01",
-     "time": "8:41 AM",
-     "headline": "Drivers brace for higher prices as North Carolina gas tax pause ends",
-     "summary": "North Carolina motorists will feel a little more pain at the pump the next time they fill their tank. The state’s 41-cent per gallon gas tax returns on Tuesday, Dec. 1.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Drivers brace for higher prices as North Carolina gas tax pause ends",
-       "url": "https://www.wbtv.com/2026/12/01/everybody-will-be-crying-north-carolina-gas-tax-pause-ending-drivers-brace-higher-prices/",
-       "bias": 0
-      },
-      {
-       "outlet": "NC Newsline",
-       "title": "North Carolina’s gas tax suspension ends, driving prices higher for motorists",
-       "url": "https://ncnewsline.com/2026/11/30/north-carolinas-gas-tax-suspension-ends-driving-prices-higher-for-motorists/",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "1:03 PM",
-     "headline": "Charlotte man held without bond after robbing 2 SouthPark mall stores",
-     "summary": "A Charlotte man is being held without bond after police said he robbed two stores at SouthPark mall.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Charlotte man held without bond after robbing 2 SouthPark mall stores",
-       "url": "https://www.wsoctv.com/news/local/charlotte-man-held-without-bond-after-robbing-2-southpark-mall-stores/RXCB4IXIPBBVFMDWPHFU2Z75FY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "1:02 PM",
-     "headline": "Richard Drummie of 80s pop duo Go West dies, bandmate says",
-     "summary": "Richard Drummie, guitarist and co-founder of the popular ’80s band Go West, has died at the age of 71.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Richard Drummie of 80s pop duo Go West dies, bandmate says",
-       "url": "https://www.wbtv.com/2026/12/01/richard-drummie-80s-pop-duo-go-west-dies-bandmate-says/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:48 PM",
-     "headline": "Police investigate shooting in east Charlotte",
-     "summary": "Police were at a QuikTrip in east Charlotte Tuesday morning for a shooting investigation, officials said.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Police investigate shooting in east Charlotte",
-       "url": "https://www.wsoctv.com/news/local/police-investigate-shooting-east-charlotte-qt/DSBKKI4ESJH3HPCGGFOXLW24VA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:40 PM",
-     "headline": "Sir Michael Caine dies at 93",
-     "summary": "An actor known for roles spanning “The Cider House Rules,” “Batman Begins,” and “The Muppet Christmas Carol” has died.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Sir Michael Caine dies at 93",
-       "url": "https://www.wsoctv.com/news/trending/sir-michael-caine-dies-93/M4OOSYNBB5FNPE55ODIK4QOV2U/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:33 PM",
+     "time": "6:45 PM",
      "headline": "Free store supports teachers and students at Garinger High School",
      "summary": "Many teachers make sacrifices to serve their kids. This often means reaching into their pockets to buy school supplies when needed. But assistant teacher Kendall Miller and his colleagues at Garinger High School no longer have to do that thanks to a free…",
      "sources": [
@@ -567,126 +521,196 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:14 PM",
-     "headline": "Judge lowers bond for mother charged after daughter found alone in Charlotte",
-     "summary": "A judge reduced the bond for a mother charged with misdemeanor child abuse after her 4-year-old daughter was found alone in Midtown Charlotte over the weekend.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Judge lowers bond for mother charged after daughter found alone in Charlotte",
-       "url": "https://www.wsoctv.com/news/local/judge-lowers-bond-mother-charged-after-daughter-found-alone-charlotte/LCYJRG23A5BUFPGIEMXTKVMSNE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:11 PM",
-     "headline": "Beloved actor Michael Caine dead at 93, reports say",
-     "summary": "Beloved actor Michael Caine died Tuesday, according to reports. He was 93.",
+     "time": "6:37 PM",
+     "headline": "Police: Suspected human remains found in vehicle, storage unit after road rage arrest",
+     "summary": "Authorities say no evidence connects the remains to ongoing missing persons cases.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Beloved actor Michael Caine dead at 93, reports say",
-       "url": "https://www.wbtv.com/2026/12/01/beloved-actor-michael-caine-dead-93-reports-say/",
+       "title": "Police: Suspected human remains found in vehicle, storage unit after road rage arrest",
+       "url": "https://www.wbtv.com/2026/12/01/police-suspected-human-remains-found-vehicle-storage-unit-after-road-rage-arrest/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "12:10 PM",
-     "headline": "Dave Fenton, ‘Turning Japanese’ singer, quits The Vapors over his Parkinson’s battle",
-     "summary": "The singer was originally diagnosed with Parkinson's in 2022.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Dave Fenton, ‘Turning Japanese’ singer, quits The Vapors over his Parkinson’s battle",
-       "url": "https://www.wsoctv.com/news/trending/dave-fenton-turning-japanese-singer-quits-vapors-over-parkinsons-battle/5U23ZDCIINBRJDBNOWETMDEZLE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:03 PM",
-     "headline": "FORECAST: Chilly start to the month with highs in the mid-50s",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "FORECAST: Chilly start to the month with highs in the mid-50s",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-chilly-start-month-with-highs-mid-50s/FSVQNGIJPZBK3DJQDPD6M3OI34/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:01 PM",
-     "headline": "AI-generated ‘rage bait’ posts are designed to profit from anger, expert says",
-     "summary": "Social media posts made to stoke online anger are being created with artificial intelligence to profit from the increased attention, according to an expert.",
+     "time": "6:28 PM",
+     "headline": "Warren Buffett, legendary investor and Berkshire Hathaway leader, dies at 96",
+     "summary": "“Today, our family lost a father, grandfather, and great-grandfather,” said Buffet’s son",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "AI-generated ‘rage bait’ posts are designed to profit from anger, expert says",
-       "url": "https://www.wbtv.com/2026/12/01/ai-generated-rage-bait-posts-are-designed-profit-anger-expert-says/",
+       "title": "Warren Buffett, legendary investor and Berkshire Hathaway leader, dies at 96",
+       "url": "https://www.wbtv.com/2026/12/01/warren-buffett-legendary-investor-berkshire-hathaway-leader-dies-96/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "11:58 AM",
-     "headline": "CATS Holiday Bus returns with free rides",
-     "summary": "The Charlotte Area Transit System (CATS) is bringing back its annual Holiday Bus, offering free rides to passengers throughout the holiday season.",
+     "time": "6:24 PM",
+     "headline": "Lancaster County sued after nixing plans for mosque in Indian Land",
+     "summary": "Lancaster County is facing a federal lawsuit months after saying no to plans for a mosque in Indian Land.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "CATS Holiday Bus returns with free rides",
-       "url": "https://www.wsoctv.com/news/local/cats-holiday-bus-returns-with-free-rides/J2JX2RTUHJCSTEXVOOASCQBVZY/",
+       "title": "Lancaster County sued after nixing plans for mosque in Indian Land",
+       "url": "https://www.wsoctv.com/news/local/lancaster-county-sued-after-nixing-plans-mosque-indian-land/AIPAS6CGL5HL7NZEGG7YJET2TU/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "11:55 AM",
-     "headline": "Schumer defeats Van Hollen in closed-door vote for US Senate majority leader",
-     "summary": "WASHINGTON — New York U.S. Sen. Chuck Schumer won the race to become the chamber’s next majority leader during a closed-door vote Tuesday, fending off a challenge from Maryland’s Chris Van Hollen.",
+     "time": "6:23 PM",
+     "headline": "Woman charged with murder in crash that killed 2 men",
+     "summary": "A woman accused of hitting and killing two men along Dallas-Cherryville Highway is now facing a second-degree murder charge.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Woman charged with murder in crash that killed 2 men",
+       "url": "https://www.wsoctv.com/news/local/woman-charged-with-murder-crash-that-killed-2-men/KQQAXDCVXBCJJPOFKD46ZXN7PM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:20 PM",
+     "headline": "Small businesses and nonprofits in Mecklenburg County to receive transit aid",
+     "summary": "Mecklenburg County is launching a new program to help small businesses and nonprofits prepare for transportation and infrastructure projects that could affect their operations.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Small businesses and nonprofits in Mecklenburg County to receive transit aid",
+       "url": "https://www.wsoctv.com/news/local/small-businesses-nonprofits-mecklenburg-county-receive-transit-aid/EFODV4ZP3VG3NMSGAJEMJQG6XI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:17 PM",
+     "headline": "Renowned investor Warren Buffett dies",
+     "summary": "Renowned investor Warren E. Buffett has died at the age of 96.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Renowned investor Warren Buffett dies",
+       "url": "https://www.wsoctv.com/news/local/renowned-investor-warren-buffett-dies/T57MG5AOLVF6BJVVPLT6WIW5RQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:16 PM",
+     "headline": "Dogs spotted day before deadly Charlotte attack, CMPD says",
+     "summary": "Charlotte-Mecklenburg police are asking for the public’s help identifying the owners of two dogs that attacked two people in west Charlotte on Saturday, killing one person and severely injuring another.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Dogs spotted day before deadly Charlotte attack, CMPD says",
+       "url": "https://www.wsoctv.com/news/local/cmpd-searches-owners-dogs-deadly-charlotte-attack/SJVT4ZBLONGMXJCB57HUFHV4L4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:07 PM",
+     "headline": "Greenville neighborhood residents meet with police, council member over concert noise",
+     "summary": "",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Greenville neighborhood residents meet with police, council member over concert noise",
+       "url": "https://www.wbtv.com/2026/12/01/greenville-neighborhood-residents-meet-with-police-council-member-over-concert-noise/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:56 PM",
+     "headline": "18-year-olds in foster care face shortage of housing options",
+     "summary": "Every year in North Carolina, 500 young people age out of foster care with no family or safety net to fall back on. In Cabarrus County, The Open Door House provides housing and support for these young adults, but the organization is working to expand and…",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "18-year-olds in foster care face shortage of housing options",
+       "url": "https://www.wsoctv.com/news/local/18-year-olds-foster-care-face-shortage-housing-options/A3C3OI6UCZG2ZFLUBMJDJXIPXQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:49 PM",
+     "headline": "U.S. business bankruptcies rose 13% in 2026 amid high borrowing costs",
+     "summary": "Agricultural bankruptcies jumped 23% in 2026 as businesses face mounting financial pressure and high interest rates.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "U.S. business bankruptcies rose 13% in 2026 amid high borrowing costs",
+       "url": "https://www.wsoctv.com/news/local/us-business-bankruptcies-rose-13-2026-amid-high-borrowing-costs/NYPO7OZIMRDB7DCTUHTEL7A4XA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:45 PM",
+     "headline": "Charlotte man held without bond after robbing 2 SouthPark mall stores",
+     "summary": "A Charlotte man is being held without bond after police said he robbed two stores at SouthPark mall.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Charlotte man held without bond after robbing 2 SouthPark mall stores",
+       "url": "https://www.wsoctv.com/news/local/charlotte-man-held-without-bond-after-robbing-2-southpark-mall-stores/RXCB4IXIPBBVFMDWPHFU2Z75FY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:33 PM",
+     "headline": "FBI confirms investigation at south Charlotte home",
+     "summary": "The FBI confirmed Tuesday that agents were conducting an investigation at a home in south Charlotte.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FBI confirms investigation at south Charlotte home",
+       "url": "https://www.wsoctv.com/news/local/fbi-confirms-investigation-south-charlotte-home/SXQ7ZI426NBWJI6Y23FD27FWU4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:30 PM",
+     "headline": "North Carolina governor favors ABC model for cannabis legalization",
+     "summary": "The North Carolina Advisory Council on Cannabis will hold its final meeting of the year Dec. 15 to vote on a series of recommendations for possible cannabis legalization. It’ll be up to state lawmakers next year to decide whether to pursue the idea.",
      "sources": [
       {
        "outlet": "NC Newsline",
-       "title": "Schumer defeats Van Hollen in closed-door vote for US Senate majority leader",
-       "url": "https://ncnewsline.com/2026/12/01/repub/schumer-defeats-van-hollen-in-closed-door-vote-for-us-senate-majority-leader/",
+       "title": "North Carolina governor favors ABC model for cannabis legalization",
+       "url": "https://ncnewsline.com/2026/12/01/north-carolina-governor-favors-abc-model-for-cannabis-legalization/",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-01",
-     "time": "11:49 AM",
-     "headline": "Here are the North Carolina laws taking effect Tuesday, Dec. 1",
-     "summary": "Here’s what they do and who they affect.",
+     "time": "5:25 PM",
+     "headline": "Beloved actor Michael Caine dead at 93, family says",
+     "summary": "Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in “Alfie,” “Educating Rita” and dozens of other films, has died at 93.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Here are the North Carolina laws taking effect Tuesday, Dec. 1",
-       "url": "https://www.wbtv.com/2026/12/01/here-are-north-carolina-laws-taking-effect-tuesday-dec-1/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "11:31 AM",
-     "headline": "‘Straight up Grinch behavior’: Dozens of Christmas trees stolen from lot",
-     "summary": "More than 40 Christmas trees were stolen from a Scout troop’s Oregon lot. Portland police are investigating, and the troop estimates a $4,000 loss.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Straight up Grinch behavior’: Dozens of Christmas trees stolen from lot",
-       "url": "https://www.wbtv.com/2026/12/01/straight-up-grinch-behavior-dozens-christmas-trees-stolen-lot/",
+       "title": "Beloved actor Michael Caine dead at 93, family says",
+       "url": "https://www.wbtv.com/2026/12/01/beloved-actor-michael-caine-dead-93-reports-say/",
        "bias": 0
       }
      ]
@@ -699,105 +723,7 @@
    "items": [
     {
      "date": "2026-12-01",
-     "time": "1:03 PM",
-     "headline": "Week 13 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 25-1",
-     "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 13 NFL parlay",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 13 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 25-1",
-       "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-week-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "1:02 PM",
-     "headline": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
-     "summary": "As CFP bubble teams like Alabama, Iowa and Indiana await their fate, bowl games are making a ton of moves behind the scenes ahead of the last college football postseason as we know it",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
-       "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "1:00 PM",
-     "headline": "North Carolina vs. Arkansas prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model",
-     "summary": "SportsLine model reveals its SEC/ACC Challenge college basketball picks for Arkansas vs. UNC from The Dean E. Smith Center in Chapel Hill, N.C., on Tuesday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "North Carolina vs. Arkansas prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model",
-       "url": "https://www.cbssports.com/betting/news/north-carolina-arkansas-prediction-odds-time-2026-sec-acc-challenge-picks-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:57 PM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, college basketball, NFL betting on Tuesday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-knicks-vs-bulls-syracuse-vs-oklahoma-tuesday/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:52 PM",
-     "headline": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NBA, college basketball, NFL betting on Tuesday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
-       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-knicks-vs-bulls-duke-vs-florida-nba-betting-tuesday/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:52 PM",
-     "headline": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
-     "summary": "SportsLine's model has revealed its college football picks for Championship Week featuring matchups such as Texas vs. Georgia, Indiana vs. UCLA and Miami vs. Wake Forest",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
-       "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-bets-championship-week-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:48 PM",
-     "headline": "Woods on 'the good side' as he prepares to make comeback",
-     "summary": "Tiger Woods says he is \"trying to continue getting better\" as he prepares to play competitive golf for the first time since being arrested in March.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Woods on 'the good side' as he prepares to make comeback",
-       "url": "https://www.bbc.co.uk/sport/golf/articles/ckz74nwdwjx9o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:46 PM",
+     "time": "6:48 PM",
      "headline": "'A long way to go in my recovery' - Allen wins on return",
      "summary": "Former world number one Mark Allen admits he has \"a long way to go in my recovery\" from mental health issues but says he was \"back where I belong\" as he makes a successful return to snooker.",
      "sources": [
@@ -811,98 +737,196 @@
     },
     {
      "date": "2026-12-01",
-     "time": "12:43 PM",
-     "headline": "Ron Rivera hired as next Cal coach: Bears GM, ex-NFL coach will fill role vacated by Tosh Lupoi firing",
-     "summary": "After the firing of Lupoi following just one season, the veteran coach will take on a new role with the Bears program",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Ron Rivera hired as next Cal coach: Bears GM, ex-NFL coach will fill role vacated by Tosh Lupoi firing",
-       "url": "https://www.cbssports.com/college-football/news/ron-rivera-cal-coach-gm-tosh-lupoi-firing/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:41 PM",
-     "headline": "Serie A Power Rankings: AS Roma still at the top; Inter, AC Milan and Lazio chasing",
-     "summary": "Gian Piero Gasperini's side are proving to be the strongest team, but Lazio remain at the top of the table",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Serie A Power Rankings: AS Roma still at the top; Inter, AC Milan and Lazio chasing",
-       "url": "https://www.cbssports.com/soccer/news/serie-a-power-rankings-as-roma-still-at-the-top-inter-ac-milan-and-lazio-chasing/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:41 PM",
-     "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model",
-     "summary": "SportsLine's model reveals its Week 13 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-lineup-advice-sleeper-picks-week-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:40 PM",
-     "headline": "2026-27 MLB free agent tracker: Frenzy continues for Dodgers, Phillies, more as lockout nears",
-     "summary": "Where will the best players in free agency wind up? Follow along as we keep track of all the moves from an unusual offseason",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026-27 MLB free agent tracker: Frenzy continues for Dodgers, Phillies, more as lockout nears",
-       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:36 PM",
-     "headline": "SportsLine Newsletter Tuesday, December 1, 2026",
-     "summary": "Today's best bets + Parlay of the Day + SEC/ACC Challenge + Wild-Ducks",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "SportsLine Newsletter Tuesday, December 1, 2026",
-       "url": "https://www.cbssports.com/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:32 PM",
-     "headline": "Trotter's Trends: What November revealed about each of college basketball's NIL spending tiers",
-     "summary": "Who have been the best (or worst) teams from the $20 million+ club? Plus, the teams that are doing more with less",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Trotter's Trends: What November revealed about each of college basketball's NIL spending tiers",
-       "url": "https://www.cbssports.com/college-basketball/news/nil-spending-tiers-illinois-kentucky-unc-virginia/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "12:29 PM",
-     "headline": "'This is where I belong' - Allen after winning return to UK Championships",
-     "summary": "Mark Allen secures a 6-3 victory over China's Yuan Sijun in the first round of the UK Championships, marking only his second competitive match in seven months.",
+     "time": "6:44 PM",
+     "headline": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+     "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "'This is where I belong' - Allen after winning return to UK Championships",
-       "url": "https://www.bbc.co.uk/sport/snooker/videos/cw62pl74q938o?at_medium=RSS&at_campaign=rss",
+       "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:14 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Timberwolves-Blazers, Louisville-Texas, NBA on Tuesday",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Timberwolves-Blazers, Louisville-Texas, NBA on Tuesday",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-timberwolves-blazers-louisville-texas-nba-tuesday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:08 PM",
+     "headline": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+     "summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:07 PM",
+     "headline": "North Carolina vs. Arkansas odds, SEC/ACC Challenge picks: Use Polymarket promo code CBSSPORTS for $25 bonus",
+     "summary": "North Carolina vs. Arkansas takes center stage in the SEC/ACC Challenge on Tuesday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "North Carolina vs. Arkansas odds, SEC/ACC Challenge picks: Use Polymarket promo code CBSSPORTS for $25 bonus",
+       "url": "https://www.cbssports.com/prediction/news/north-carolina-vs-arkansas-odds-secacc-challenge-picks-use-polymarket-promo-code-cbssports-for-25-bonus/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:58 PM",
+     "headline": "Florida women's basketball star Kiyomi McMiller, two others dismissed from program",
+     "summary": "McMiller, one of the nation's leading scorers, was playing for her third school in three seasons",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Florida women's basketball star Kiyomi McMiller, two others dismissed from program",
+       "url": "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:54 PM",
+     "headline": "Thomas-Asante double earns Coventry win over Ipswich",
+     "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Thomas-Asante double earns Coventry win over Ipswich",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:51 PM",
+     "headline": "Bayern still want Ngumoha deal - Wednesday's gossip",
+     "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:47 PM",
+     "headline": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
+     "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
+       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-raptors-vs-rockets-texas-vs-louisville-and-more/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:47 PM",
+     "headline": "What did we learn from NI's friendlies against Greece?",
+     "summary": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "What did we learn from NI's friendlies against Greece?",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:45 PM",
+     "headline": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
+     "summary": "SportsLine's model reveals its New York Knicks vs. Chicago Bulls NBA best bets on Tuesday night",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
+       "url": "https://www.cbssports.com/betting/news/knicks-bulls-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-1/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:43 PM",
+     "headline": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
+     "summary": "With the College Football Playoff field almost set, Kalshi's CFP make/miss prices reveal Iowa as the bubble team to beat over Alabama and USC.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
+       "url": "https://www.cbssports.com/prediction/news/college-football-playoff-odds-heres-what-prediction-markets-say-about-alabama-iowa-usc-making-it/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:42 PM",
+     "headline": "Use FanDuel promo code to get $200 bonus bets on Louisville-Texas, Clemson-Auburn, NBA Tuesday",
+     "summary": "Sign up with the latest FanDuel promo code to get your bonus bets when you wager on Tuesday's top games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use FanDuel promo code to get $200 bonus bets on Louisville-Texas, Clemson-Auburn, NBA Tuesday",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-on-louisville-texas-clemson-auburn-nba-tuesday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:37 PM",
+     "headline": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+     "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-13-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "5:35 PM",
+     "headline": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
+     "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
