@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:15:55Z",
+ "generated_at": "2026-12-01T13:17:55Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,32 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-01",
+     "time": "7:54 AM",
+     "headline": "Kim Jong Un arrives in China for state visit",
+     "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as…",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Kim Jong Un arrives in China for state visit",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+       "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+       "bias": -1
+      },
+      {
+       "outlet": "NPR World",
+       "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+       "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-01",
      "time": "8:10 AM",
@@ -137,6 +163,20 @@
     },
     {
      "date": "2026-12-01",
+     "time": "8:01 AM",
+     "headline": "Arsenal handball VAR controversy: Man City boss Maresca says answers needed",
+     "summary": "Manchester City boss believes it is important for football to clear up VAR's handball rejection in 2-2 draw at Arsenal.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Arsenal handball VAR controversy: Man City boss Maresca says answers needed",
+       "url": "https://www.aljazeera.com/sports/2026/12/1/arsenal-handball-var-controversy-man-city-boss-maresca-says-answers-needed?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
      "time": "7:55 AM",
      "headline": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
      "summary": "Russia has launched a wave of deadly attacks on Ukrainian cities Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously…",
@@ -218,34 +258,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "7:32 AM",
-     "headline": "British factories boosted by spending on AI and defence, survey shows - business live",
-     "summary": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years and inflation in the bloc falls to 3.7% In the eurozone, manufacturing activity grew at its fastest rate in four-and-a-half years in…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-       "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "7:32 AM",
-     "headline": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
-     "summary": "Israeli Prime Minister Benjamin Netanyahu shelved strikes on Iran after failing to secure U.S. backing, officials say, with Israel a step away from war.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
-       "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
-       "bias": 1
-      }
-     ]
     }
    ]
   },
@@ -269,20 +281,6 @@
        "outlet": "NPR",
        "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
        "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "8:13 AM",
-     "headline": "As multiple sex abuse cases hit Amish country, women urge leaders to protect victims",
-     "summary": "In central Ohio, the nation's second-largest Amish community is undergoing a reckoning over issues of sexual abuse and domestic violence",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "As multiple sex abuse cases hit Amish country, women urge leaders to protect victims",
-       "url": "https://abcnews.com/US/wireStory/multiple-sex-abuse-cases-hit-amish-country-women-138559136",
        "bias": -1
       }
      ]
@@ -468,6 +466,20 @@
        "bias": -1
       }
      ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "6:30 AM",
+     "headline": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+     "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+       "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+       "bias": -1
+      }
+     ]
     }
    ]
   },
@@ -475,6 +487,34 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-01",
+     "time": "8:16 AM",
+     "headline": "NC opens energy aid applications for seniors, disabled citizens",
+     "summary": "The federally funded program assists low-income households by issuing a one-time payment directly to their heating vendor to offset the cost of warming homes during the winter months.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "NC opens energy aid applications for seniors, disabled citizens",
+       "url": "https://www.wsoctv.com/news/local/nc-opens-energy-aid-applications-seniors-disabled-citizens/25HCCWEGTVHLJI4WA2TJH7B73I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "time": "8:14 AM",
+     "headline": "North Carolina bans lithium-ion batteries from landfills starting Dec. 1",
+     "summary": "Starting Dec. 1, a North Carolina law will prohibit the disposal of lithium-ion batteries in landfills.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "North Carolina bans lithium-ion batteries from landfills starting Dec. 1",
+       "url": "https://www.wsoctv.com/news/local/north-carolina-bans-lithium-ion-batteries-landfills-starting-dec-1/ZWSE2YG225EWLN6R5SA6MMKGAU/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-01",
      "time": "8:00 AM",
@@ -654,34 +694,6 @@
        "title": "Thomas Noguchi, controversial ‘Coroner to the Stars,’ dies at 99",
        "url": "https://www.wsoctv.com/news/trending/thomas-noguchi-controversial-coroner-stars-dies-99/UAPC6UBNNFBI3IQR3WISROO6DI/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "6:00 AM",
-     "headline": "Data centers’ electricity use is soaring — especially in these states",
-     "summary": "This story was originally published by Grist. Sign up for Grist’s weekly newsletter here. It takes a lot of electricity to power the sprawling computing campuses undergirding the artificial intelligence boom: a lot for servers, a lot for cooling the chips, a…",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Data centers’ electricity use is soaring — especially in these states",
-       "url": "https://ncnewsline.com/2026/12/01/data-centers-electricity-use-is-soaring-especially-in-these-states/",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "time": "6:00 AM",
-     "headline": "Commentary: Some advice for Democratic legislators as they prepare for the 2027 NC General Assembly",
-     "summary": "When state legislators convene in Raleigh next month to take their oaths of office and commence the process of shaping a new General Assembly, the environment in the capital city will be dramatically different than it has been in many years.",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Commentary: Some advice for Democratic legislators as they prepare for the 2027 NC General Assembly",
-       "url": "https://ncnewsline.com/2026/12/01/some-advice-for-democratic-legislators-as-they-prepare-for-the-2027-general-assembly/",
-       "bias": -1
       }
      ]
     }
