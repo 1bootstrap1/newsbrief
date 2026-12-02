@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-02T17:59:26Z",
+ "generated_at": "2026-12-02T18:02:13Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -299,27 +301,21 @@
     },
     {
      "date": "2026-12-02",
-     "time": "7:18 AM",
-     "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-     "summary": "Warren Buffett, legendary businessman, philanthropist and one of the most successful and respected investors of all time, died on Tuesday at the age of 96. NBC’s Christine Romans reports for TODAY.",
+     "time": "12:56 PM",
+     "headline": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+     "summary": "As another winter approaches, Russia has stepped up its attacks on population centers, energy facilities, ports and other transportation infrastructure.",
      "sources": [
       {
-       "outlet": "NBC News",
-       "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
-       "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589",
-       "bias": -1
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-       "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
-       "bias": 0
-      },
-      {
        "outlet": "PBS NewsHour",
-       "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-       "url": "https://www.pbs.org/newshour/show/warren-buffett-legendary-investor-and-philanthropist-dies-at-96",
+       "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+       "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
        "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Russian attacks on Kyiv and Kharkiv have killed 14 people on Wednesday, Ukrainian officials say",
+       "url": "https://abcnews.com/US/wireStory/russian-attacks-kyiv-kharkiv-killed-14-people-wednesday-138603061",
+       "bias": -1
       }
      ]
     },
@@ -339,6 +335,26 @@
        "outlet": "PBS NewsHour",
        "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
        "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "7:18 AM",
+     "headline": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+     "summary": "Warren Buffett, legendary businessman, philanthropist and one of the most successful and respected investors of all time, died on Tuesday at the age of 96. NBC’s Christine Romans reports for TODAY.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+       "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589",
+       "bias": -1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+       "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
        "bias": 0
       }
      ]
@@ -388,20 +404,6 @@
        "title": "Rubio warns Democratic effort to defund Iran operations puts US troops in danger",
        "url": "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger",
        "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "12:49 PM",
-     "headline": "Russian attacks on Kyiv and Kharkiv have killed 14 people on Wednesday, Ukrainian officials say",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Russian attacks on Kyiv and Kharkiv have killed 14 people on Wednesday, Ukrainian officials say",
-       "url": "https://abcnews.com/US/wireStory/russian-attacks-kyiv-kharkiv-killed-14-people-wednesday-138603061",
-       "bias": -1
       }
      ]
     },
@@ -755,48 +757,6 @@
     },
     {
      "date": "2026-12-02",
-     "time": "12:27 PM",
-     "headline": "'9/10': Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
-     "summary": "The star quarterback has had some extra time on his hands this fall after his season with the Ducks was ended prematurely due to a concussion.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "'9/10': Oregon QB Dante Moore beat GTA VI within 2 weeks of release",
-       "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "12:27 PM",
-     "headline": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
-     "summary": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
-       "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "12:22 PM",
-     "headline": "Wetzel: Governor is part of what irks SEC about 'outlaw' LSU",
-     "summary": "A critical mass of SEC schools might be ready to teach LSU a lesson for \"pushing limits,\" Dan Wetzel says.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Wetzel: Governor is part of what irks SEC about 'outlaw' LSU",
-       "url": "https://www.espn.com/college-sports/story/_/id/50658005/governor-part-irks-sec-outlaw-lsu",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
      "time": "12:21 PM",
      "headline": "Parker thought career was over after positive drugs test",
      "summary": "Former world heavyweight champion Joseph Parker says he thought his career was over after he was suspended following a positive test for cocaine.",
@@ -931,6 +891,48 @@
        "outlet": "CBS Sports",
        "title": "Raptors coach Darko Rajaković shreds officials after loss to Rockets: 'I think this is complete BS'",
        "url": "https://www.cbssports.com/nba/news/raptors-coach-darko-rajakovic-officials-rockets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "11:56 AM",
+     "headline": "Golazo 12/2/26",
+     "summary": "Elsewhere on the Golazo Starting XI newsletter",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Golazo 12/2/26",
+       "url": "https://www.cbssports.com/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "11:55 AM",
+     "headline": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
+     "summary": "With business now shut down by the owners' lockout, let's do some final accounting",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
+       "url": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "11:51 AM",
+     "headline": "Edwards in Six Nations race as Ospreys seek cover",
+     "summary": "Ospreys coach Mark Jones says he is looking at signing short-term cover for his injured Wales fly-half Dan Edwards who is facing a Six nations fitness race.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Edwards in Six Nations race as Ospreys seek cover",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgrmjmldxdo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
