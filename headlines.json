@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-02T13:16:54Z",
+ "generated_at": "2026-12-02T13:20:02Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -705,14 +707,42 @@
     },
     {
      "date": "2026-12-02",
-     "time": "8:13 AM",
-     "headline": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
-     "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament.",
+     "time": "8:10 AM",
+     "headline": "2026 NFL playoff picture: One reason for hope for bubble teams currently on outside looking in",
+     "summary": "Each bubble team is capable of grabbing a playoff spot over the next six weeks",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
-       "url": "https://www.espn.com/soccer/story/_/id/50660121/uswnt-shock-loss-jamaica-womens-world-cup-radically-shifted-hopes",
+       "outlet": "CBS Sports",
+       "title": "2026 NFL playoff picture: One reason for hope for bubble teams currently on outside looking in",
+       "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-hope-for-bubble-teams/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "8:02 AM",
+     "headline": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+     "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-13-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "7:57 AM",
+     "headline": "Which NFL contenders can you actually trust? Sorting 19 playoff hopefuls into eight different tiers",
+     "summary": "The standings are one thing, but how much we trust those teams is completely different",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Which NFL contenders can you actually trust? Sorting 19 playoff hopefuls into eight different tiers",
+       "url": "https://www.cbssports.com/nfl/news/which-nfl-contenders-can-you-trust-19-playoff-hopefuls/",
        "bias": 0
       }
      ]
@@ -720,69 +750,13 @@
     {
      "date": "2026-12-02",
      "time": "7:54 AM",
-     "headline": "Matchup rankings for Week 13: Upgrade San Darnold, downgrade Rhamondre Stevenson",
-     "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+     "headline": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
+     "summary": "SportsLine's model has revealed its college football picks for Championship Week featuring matchups such as Texas vs. Georgia, Indiana vs. UCLA and Miami vs. Wake Forest",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Matchup rankings for Week 13: Upgrade San Darnold, downgrade Rhamondre Stevenson",
-       "url": "https://www.espn.com/fantasy/football/story/_/id/50660984/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:54 AM",
-     "headline": "Free agents: Can you trust Joe Milton to repeat Week 12's success?",
-     "summary": "Eric Karabell lists the top available players worth adding for the week ahead.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Free agents: Can you trust Joe Milton to repeat Week 12's success?",
-       "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:53 AM",
-     "headline": "From twin to singular star: Inside Olivia Babcock's fourth NCAA title bid",
-     "summary": "The best player in NCAA volleyball might also be its most selfless. But to win it all, Pitt may need Olivia Babcock to embrace her own greatness.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "From twin to singular star: Inside Olivia Babcock's fourth NCAA title bid",
-       "url": "https://www.espn.com/college-sports/story/_/id/50635509/ncaa-volleyball-tournament-pitt-olivia-babcock-title",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:53 AM",
-     "headline": "NCAA women's volleyball tournament: Schedule and more for each game",
-     "summary": "The NCAA women's volleyball tournament is a few days away. Here's a list of all the first-round matchups.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "NCAA women's volleyball tournament: Schedule and more for each game",
-       "url": "https://www.espn.com/college-sports/story/_/id/50627866/2026-ncaa-womens-volleyball-tournament-schedule-scores",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:50 AM",
-     "headline": "Betting on Tiger's return to golf? Here are two bets to make and one to fade",
-     "summary": "Pamela Maldonado explains how to bet Tiger Wood's return to golf this week at the Hero World Challenge in the Bahamas.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Betting on Tiger's return to golf? Here are two bets to make and one to fade",
-       "url": "https://www.espn.com/betting/golf/story/_/id/50661491/bets-make-tiger-woods-pga-return",
+       "outlet": "CBS Sports",
+       "title": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
+       "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-predictions-best-bets-championship-week-2026/",
        "bias": 0
       }
      ]
@@ -797,34 +771,6 @@
        "outlet": "BBC Sport",
        "title": "Australia beat England in T20 marked by two spectacular collapses",
        "url": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:47 AM",
-     "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-     "summary": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-       "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "7:47 AM",
-     "headline": "Nikola Jokic, the struggling Nuggets and the 'elephant in the room'",
-     "summary": "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Nikola Jokic, the struggling Nuggets and the 'elephant in the room'",
-       "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
        "bias": 0
       }
      ]
@@ -873,28 +819,84 @@
     },
     {
      "date": "2026-12-02",
-     "time": "7:44 AM",
-     "headline": "Sorry, baseball fans, the lockout is here and it's going to last a while",
-     "summary": "Struggling to find reason for optimism in baseball's ugly labor battle? So are we.",
+     "time": "7:35 AM",
+     "headline": "NFL Week 13 upset alert: Why these five home underdogs could lose, including Steelers and Giants",
+     "summary": "Plus, Tennessee could shock the Commanders in Nashville",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sorry, baseball fans, the lockout is here and it's going to last a while",
-       "url": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
+       "outlet": "CBS Sports",
+       "title": "NFL Week 13 upset alert: Why these five home underdogs could lose, including Steelers and Giants",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-02",
-     "time": "7:42 AM",
-     "headline": "10 conference championships, 10 bets: Predictions, odds and more for every game",
-     "summary": "Let's break down the numbers behind every conference championship game, from the Power 4 to the Group of 6.",
+     "time": "7:30 AM",
+     "headline": "NFL Week 13 expert picks, best bets: Vikings cool off Panthers, Titans and Steelers pull off upsets",
+     "summary": "Tyler Sullivan picks every game on the Week 13 schedule, including five locks against the spread",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "10 conference championships, 10 bets: Predictions, odds and more for every game",
-       "url": "https://www.espn.com/espn/betting/story/_/id/50646841/cfp-conference-championship-games-odds-picks-bets-2026",
+       "outlet": "CBS Sports",
+       "title": "NFL Week 13 expert picks, best bets: Vikings cool off Panthers, Titans and Steelers pull off upsets",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-best-bets-vikings-panthers-titans-steelers-upsets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "7:15 AM",
+     "headline": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+     "summary": "Dek goes here",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+       "url": "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "7:03 AM",
+     "headline": "American dream: The growing MLS influence in the Championship",
+     "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "American dream: The growing MLS influence in the Championship",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:53 AM",
+     "headline": "USWNT shock loss to Jamaica: How many times will Emma Hayes' side have to learn the same lessons?",
+     "summary": "Jamaica's historic upset marks the Americans' first Concacaf defeat since 2010 and raises fresh concerns over Emma Hayes' ability to solve recurring issues before the 2027 World Cup",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "USWNT shock loss to Jamaica: How many times will Emma Hayes' side have to learn the same lessons?",
+       "url": "https://www.cbssports.com/soccer/news/uswnt-lose-concacaf-w-championship-semifinal-whats-next-lessons/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:38 AM",
+     "headline": "Boy, 10, removed from stadium over alleged racial abuse",
+     "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester City.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Boy, 10, removed from stadium over alleged racial abuse",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
