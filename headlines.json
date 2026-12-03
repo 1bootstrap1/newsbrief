@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:05:50Z",
+ "generated_at": "2026-12-03T13:25:47Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,224 +14,212 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-02",
-     "time": "3:37 PM",
-     "headline": "Rubio warns Russia's war in Ukraine could \"metastasize\"",
-     "summary": "Secretary of State Marco Rubio told a gathering of NATO foreign ministers that the longer Russia's war in Ukraine drags on, the greater the risk of it spilling beyond Ukraine's borders.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Rubio: Russia-Ukraine war could spread across the globe",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Rubio warns Russia's war in Ukraine could \"metastasize\"",
-       "url": "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "2:10 PM",
-     "headline": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-     "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-       "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-       "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:54 PM",
-     "headline": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-     "summary": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:52 PM",
-     "headline": "Prince Harry reportedly denied taxpayer-funded UK police protection",
-     "summary": "Home Office understood to have deemed Duke of Sussex’s current level of protection to be ‘proportionate’ The Duke of Sussex has reportedly been denied taxpayer-funded police protection.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Prince Harry reportedly denied taxpayer-funded UK police protection",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/02/prince-harry-denied-taxpayer-funded-uk-police-protection-duke-sussex",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:48 PM",
-     "headline": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-     "summary": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-       "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:41 PM",
-     "headline": "Rubio warns Ukraine war risks spreading into other countries",
-     "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Rubio warns Ukraine war risks spreading into other countries",
-       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:37 PM",
-     "headline": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
-     "summary": "Last-minute retreat stops government’s flagship Northern Ireland legacy bill from being derailed Conservative peers have backed down at the last minute on what had been condemned as a threat to effectively derail the government’s flagship Northern Ireland…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/02/tories-withdraw-amendment-threatening-to-scupper-northern-ireland-troubles-legislation",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:31 PM",
-     "headline": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
-     "summary": "Health secretary and USDA seek more protein, less sugar and fewer ultra-processed foods in overhaul of 9bn meals Donald Trump’s administration has proposed new nutritional standards for school meals that would encourage more protein, stricter limits on added…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
-       "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:30 PM",
-     "headline": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
-     "summary": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "David Hore awarded Victoria Cross for entering ‘intense enemy fire’ in Afghanistan to reach wounded soldier",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:28 PM",
-     "headline": "Pentagon defends handling of strike that killed 6 soldiers",
-     "summary": "CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+     "date": "2026-12-03",
+     "time": "8:08 AM",
+     "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+     "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Pentagon defends handling of strike that killed 6 soldiers",
-       "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:18 PM",
-     "headline": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
-     "summary": "After Mississippi grand jury declined to bring charges, family and Congress members double down on fight “My son was found on property that belongs to the United States, and that makes his death the business of the United States,” said Elmore Wonsley, the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
-       "url": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:01 PM",
-     "headline": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-     "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-       "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:58 PM",
-     "headline": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
-     "summary": "Harvey Barnes double seals win as Mauricio Pochettino makes worst start by United manager in 105 years.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Newcastle beat Manchester United 2-1 as Premier League relegation woes grow",
-       "url": "https://www.aljazeera.com/sports/2026/12/2/newcastle-beat-manchester-united-2-1-as-premier-league-relegation-woe-grows?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:56 PM",
-     "headline": "Syrian ex-general accused over chemical weapons use held in France",
-     "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Syrian ex-general accused over chemical weapons use held in France",
-       "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:33 PM",
-     "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
-     "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump says U.S. doesn't need a deal with Iran to end the war",
+       "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
        "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:03 AM",
+     "headline": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+     "summary": "Huang will address lawmakers after nearly 12 hours of closed-door questioning by House lawmakers on Tuesday Nvidia’s Jensen Huang to be grilled by US lawmakers Sign up for the Breaking News US email US commerce secretary Howard Lutnick will testify before the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Nvidia CEO Jensen Huang to testify publicly at Senate committee over affair with alleged Chinese spy - US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:03 AM",
+     "headline": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+     "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+       "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:02 AM",
+     "headline": "Reform UK received 89% of all private political donations in last quarter, figures show – UK politics live",
+     "summary": "The £72m given to the party by just two people was more than all political donations in 2025 Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Reform UK received 89% of all private political donations in last quarter, figures show – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:01 AM",
+     "headline": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
+     "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email , free app or daily news podcast Workers who have been spied on by their bosses via…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:01 AM",
+     "headline": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+     "summary": "Months out from state election, New South Wales follows Victoria and Western Australia in banning state hardwood forest harvesting Get our breaking news email , free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:00 AM",
+     "headline": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+     "summary": "The state passed one of the most aggressive moratoriums in the US, yet hasn’t ruled on its impact on a major project When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
+       "url": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:49 AM",
+     "headline": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+     "summary": "Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, will say he is “deeply sorry” as he testifies publicly for the first time since becoming embroiled in what US…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy",
+       "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:47 AM",
+     "headline": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+     "summary": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+       "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:43 AM",
+     "headline": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+     "summary": "App capitalises on popularity of pre-loved clothes shopping as it takes on eBay and Facebook Marketplace ‘Give every item a long life’: Vinted boss on how the site is moving beyond fashion Business live – latest updates Vinted, the secondhand sales app…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+       "url": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:41 AM",
+     "headline": "Body with gold ring found trapped in ice for 70 years in the Alps",
+     "summary": "Money and other personal effects were found on the body, which allowed police to conclude the man had died between 1925 and the mid-1950s.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Body with gold ring found trapped in ice for 70 years in the Alps",
+       "url": "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:38 AM",
+     "headline": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+     "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+       "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:37 AM",
+     "headline": "Russian diesel tankers blocked from entering New Jersey port",
+     "summary": "New Jersey turns away two Russian diesel tankers as the governor blasts Trump's deal with Putin to ship the fuel \"corrupt and illegal.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Russian diesel tankers blocked from entering New Jersey port",
+       "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:31 AM",
+     "headline": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+     "summary": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+       "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:30 AM",
+     "headline": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+     "summary": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+       "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
+       "bias": -1
       }
      ]
     }
@@ -242,206 +230,130 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-02",
-     "time": "6:16 PM",
-     "headline": "Fort Hood shooter's execution can proceed, appeals court rules",
-     "summary": "A federal appeals court Wednesday again cleared the way for former Army Maj. Nidal Hasan to die by firing squad over a deadly 2009 attack at Fort Hood, overturning a judge's order that had blocked the U.S. military's first scheduled execution in decades.",
+     "date": "2026-12-03",
+     "time": "8:05 AM",
+     "headline": "Nvidia CEO Jensen Huang testifying at public Senate hearing",
+     "summary": "Nvidia CEO Jensen Huang testifies in a highly anticipated open Senate hearing. Watch the stream here and give us your thoughts as the hearing unfolds.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
+       "url": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing",
+       "bias": 1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Nvidia CEO Jensen Huang testifying at public Senate hearing",
+       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:22 AM",
+     "headline": "Longtime NPR host Diane Rehm plans medically assisted death",
+     "summary": "Longtime radio host Diane Rehm, whose show aired on National Public Radio, says she plans to end her life with the help of a doctor after discovering she has a rare form of cancer",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Fort Hood shooter's execution can proceed, appeals court rules",
-       "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
+       "title": "Longtime NPR host Diane Rehm plans medically assisted death",
+       "url": "https://www.cbsnews.com/news/diane-rehm-plans-medically-assisted-death-cancer-diagnosis/",
        "bias": 0
       },
       {
-       "outlet": "PBS NewsHour",
-       "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-       "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
-       "bias": 0
+       "outlet": "ABC News",
+       "title": "Longtime radio host Diane Rehm plans medically assisted death after cancer diagnosis",
+       "url": "https://abcnews.com/US/wireStory/longtime-radio-host-diane-rehm-plans-medically-assisted-138613552",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "4:38 AM",
+     "headline": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+     "summary": "Fort Hood shooter Nidal Hasan has lodged a last-minute emergency appeal with the Supreme Court to delay his execution by firing squad, hours after the military rescheduled it for Saturday.",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+       "url": "https://abcnews.com/US/wireStory/fort-hood-gunman-nidal-hasans-execution-firing-squad-138615269",
+       "bias": -1
       },
       {
        "outlet": "NBC News",
-       "title": "Appeals court rules execution of Fort Hood shooter can continue tomorrow",
+       "title": "Fort Hood gunman appeals to Supreme Court after Army delays execution to Saturday",
        "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "5:45 PM",
-     "headline": "Lead azide detonation in Iowa shows no toxic plume, says independent team",
-     "summary": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal government.",
+     "date": "2026-12-03",
+     "time": "1:55 AM",
+     "headline": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+     "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+       "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+       "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:25 AM",
+     "headline": "Huang's testimony contrasts with past remarks on China and chips",
+     "summary": "Here's what Nvidia CEO Jensen Huang is saying now and what he said then about China, chip smuggling, U.S. national security and more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Lead azide detonation in Iowa shows no toxic plume, says independent team",
-       "url": "https://www.cbsnews.com/news/university-iowa-independent-sampling-lead-azide-detonation-army-explosion/",
-       "bias": 0
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team",
-       "url": "https://www.pbs.org/newshour/nation/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-research-team",
+       "title": "Huang's testimony contrasts with past remarks on China and chips",
+       "url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "12:56 PM",
-     "headline": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-     "summary": "As another winter approaches, Russia has stepped up its attacks on population centers, energy facilities, ports and other transportation infrastructure.",
+     "date": "2026-12-03",
+     "time": "8:23 AM",
+     "headline": "3 credit card debt mistakes to fix in 2027",
+     "summary": "Managing credit card debt is tough, and it will only get tougher if you're making these common mistakes.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-       "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Russian attacks on Kyiv and Kharkiv have killed 14 people on Wednesday, Ukrainian officials say",
-       "url": "https://abcnews.com/US/wireStory/russian-attacks-kyiv-kharkiv-killed-14-people-wednesday-138603061",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "12:48 PM",
-     "headline": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
-     "summary": "The bill, which was approved by the House on Tuesday, now goes to President Donald Trump. It's unclear whether he will sign it. His Justice Department has criticized the legislation as deeply flawed.",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Senate passes bill allowing states and victims to sue for Epstein files, sending to Trump",
-       "url": "https://abcnews.com/US/wireStory/senate-passes-bill-allowing-states-victims-sue-epstein-138605157",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
-       "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
+       "outlet": "CBS News",
+       "title": "3 credit card debt mistakes to fix in 2027",
+       "url": "https://www.cbsnews.com/news/credit-card-debt-mistakes-to-fix-in-2027/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:55 PM",
-     "headline": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
-     "summary": "A day after lawmakers accused Jensen Huang of \"willful blindness\" to national security concerns during his testimony, congressional investigators continued looking at whether Nvidia exposed the U.S. to Chinese spying.",
+     "date": "2026-12-03",
+     "time": "8:23 AM",
+     "headline": "Why a high-yield savings account makes sense for 2027",
+     "summary": "Considering a high-yield savings account for 2027? Here are three reasons why it could be worth opening.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
-       "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
+       "outlet": "CBS News",
+       "title": "Why a high-yield savings account makes sense for 2027",
+       "url": "https://www.cbsnews.com/news/why-high-yield-savings-account-makes-sense-for-2027/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:52 PM",
-     "headline": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
-     "summary": "Fires at two mosques are under investigation in Texas",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Fires at 2 Texas mosques prompt investigation and $20,000 reward",
-       "url": "https://abcnews.com/US/wireStory/fires-2-texas-mosques-prompt-investigation-20000-reward-138616569",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:50 PM",
-     "headline": "Southern California assess damage from powerful storm and floods",
-     "summary": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Southern California assess damage from powerful storm and floods",
-       "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:46 PM",
-     "headline": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone strike that killed 6 soldiers, Army says",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone strike that killed 6 soldiers, Army says",
-       "url": "https://abcnews.com/US/wireStory/effort-made-prevent-casualties-undetected-iranian-drone-strike-138614952",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:46 PM",
-     "headline": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat",
-     "summary": "Election officials in an Ohio county have found themselves in the hot seat after they discovered that the votes from more than 2,500 ballots were never included in the final tally of results",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat",
-       "url": "https://abcnews.com/US/wireStory/ohio-county-discovers-results-2500-ballots-uncounted-flipping-138615661",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:46 PM",
-     "headline": "Watchdog finds ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree",
-     "summary": "The Department of Homeland Security moved too quickly to hire and train immigration officers after President Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve expansion targets",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Watchdog finds ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree",
-       "url": "https://abcnews.com/US/wireStory/watchdog-finds-ice-weakened-officer-readiness-sharply-cutting-138615849",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:46 PM",
-     "headline": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader",
-     "summary": "President Donald Trump called Sen. Chuck Schumer Tuesday evening to congratulate him on his reelection as Democratic leader",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader",
-       "url": "https://abcnews.com/US/wireStory/trump-calls-sen-chuck-schumer-congratulate-reelection-democratic-138616387",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:45 PM",
-     "headline": "News Wrap: Congress approves bill to force release of more Epstein records",
-     "summary": "In our news wrap Wednesday, the House and Senate have passed a bill to force the release of more Epstein records by giving states and victims the ability to sue the federal government, Transportation Secretary Sean Duffy made his plea for an additional $50…",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "News Wrap: Congress approves bill to force release of more Epstein records",
-       "url": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:45 PM",
+     "date": "2026-12-03",
+     "time": "8:17 AM",
      "headline": "Chi McBride, \"Boston Public\" and \"Hawaii Five-0\" actor, dies at 65",
      "summary": "A cause of death was not immediately provided.",
      "sources": [
@@ -454,30 +366,100 @@
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:43 PM",
-     "headline": "Details on Supreme Court arguments over AR-15 bans",
-     "summary": "The Supreme Court heard arguments Wednesday over whether AR-15 style rifles can lawfully be banned by states. CBS News chief legal correspondent Jan Crawford has more.",
+     "date": "2026-12-03",
+     "time": "8:08 AM",
+     "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+     "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Details on Supreme Court arguments over AR-15 bans",
-       "url": "https://www.cbsnews.com/video/details-on-supreme-court-arguments-over-ar-15-bans/",
+       "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:40 PM",
-     "headline": "What justices signaled as Supreme Court hears case on AR-15 bans",
-     "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons. Over two hours of arguments, the justices appeared divided over the government's authority to restrict access to those firearms.",
+     "date": "2026-12-03",
+     "time": "8:06 AM",
+     "headline": "Officer, 2 children killed in Ocean County; suspect dead in police shootout",
+     "summary": "A violent spree across Stafford, Barnegat and Lacey townships left two children and a police officer dead, four officers injured and the suspect killed in a police shootout.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-       "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+       "outlet": "CBS News",
+       "title": "Officer, 2 children killed in Ocean County; suspect dead in police shootout",
+       "url": "https://www.cbsnews.com/news/officer-shot-barnegat-township-new-jersey/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:41 AM",
+     "headline": "Body with gold ring found trapped in ice for 70 years in the Alps",
+     "summary": "Money and other personal effects were found on the body, which allowed police to conclude the man had died between 1925 and the mid-1950s.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Body with gold ring found trapped in ice for 70 years in the Alps",
+       "url": "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:37 AM",
+     "headline": "Russian diesel tankers blocked from entering New Jersey port",
+     "summary": "New Jersey turns away two Russian diesel tankers as the governor blasts Trump's deal with Putin to ship the fuel \"corrupt and illegal.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Russian diesel tankers blocked from entering New Jersey port",
+       "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:24 AM",
+     "headline": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+     "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+       "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:05 AM",
+     "headline": "Shopping mall and opera house hit as Russia unleashes daytime attacks on Kyiv",
+     "summary": "KYIV, Ukraine — Russia has unleashed an intense new wave of daylight attacks on Ukraine’s capital and across the country.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Shopping mall and opera house hit as Russia unleashes daytime attacks on Kyiv",
+       "url": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:01 AM",
+     "headline": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+     "summary": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+       "bias": -1
       }
      ]
     }
@@ -488,211 +470,217 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-02",
-     "time": "7:01 PM",
-     "headline": "North Carolina gang investigators support new law targeting gang activity",
-     "summary": "The North Carolina Gang Investigators Association is applauding the enactment of House Bill 1173, known as Jaleeyah’s Law, saying the legislation strengthens the state’s response to gang-related crime.",
+     "date": "2026-12-03",
+     "time": "6:56 AM",
+     "headline": "Chi McBride, ‘Boston Public,’ ‘Hawaii Five-0′ star, dies at 65",
+     "summary": "The actor landed his first big role as a surly janitor on “The John Larroquette Show.\"",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "North Carolina gang investigators support new law targeting gang activity",
-       "url": "https://www.wsoctv.com/news/local/north-carolina-gang-investigators-support-new-law-targeting-gang-activity/E75S75XAABEABMWFHBFY3BKCF4/",
+       "title": "Chi McBride, ‘Boston Public,’ ‘Hawaii Five-0′ star, dies at 65",
+       "url": "https://www.wsoctv.com/news/trending/chi-mcbride-boston-public-hawaii-five-0-star-dies-65/KF2NYGX57BBDFKQNIACOXTS3OE/",
+       "bias": 0
+      },
+      {
+       "outlet": "WBTV",
+       "title": "‘Hawaii Five-0′ actor Chi McBride dies at 65, reports say",
+       "url": "https://www.wbtv.com/2026/12/03/hawaii-five-0-actor-chi-mcbride-dies-65-reports-say/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:41 PM",
-     "headline": "16 injured, including inmates, in Tennessee jail kitchen explosion",
-     "summary": "Sixteen people were hurt, including two critically, in an explosion in a kitchen inside a penal farm in Tennessee.",
+     "date": "2026-12-03",
+     "time": "8:16 AM",
+     "headline": "Weather record broken in November; did it years earlier than expected",
+     "summary": "Climate scientists call recent record-breaking temperatures horrifying as they soar past the Paris Agreement limits.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Weather record broken in November; did it years earlier than expected",
+       "url": "https://www.wsoctv.com/news/trending/weather-record-broken-november-did-it-years-earlier-than-expected/UVD37FDLRRBUBETOY2XDSSVXEI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:10 AM",
+     "headline": "School bus carrying 16 students overturns along Burke County road",
+     "summary": "A school bus crashed and overturned in Burke County Thursday morning.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "School bus carrying 16 students overturns along Burke County road",
+       "url": "https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "8:08 AM",
+     "headline": "Sherry Alberoni, early ‘Mickey Mouse Club’ Mouseketeer, dies at 79",
+     "summary": "She became a Mouseketeer during the second season of \"The Mickey Mouse Club\" and appeared in 73 episodes in 1956-57.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Sherry Alberoni, early ‘Mickey Mouse Club’ Mouseketeer, dies at 79",
+       "url": "https://www.wsoctv.com/news/trending/sherry-alberoni-early-mickey-mouse-club-mouseketeer-dies-79/WFDZI5PCUJFOHILV55DZMUYZCA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:41 AM",
+     "headline": "NY firm pays $114.7M for second South End property",
+     "summary": "A Buffalo, New York-based company has acquired its second South End multifamily property in less than a month.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "NY firm pays $114.7M for second South End property",
+       "url": "https://www.wsoctv.com/news/local/ny-firm-pays-1147m-second-south-end-property/HAC4LJHTEJGIJJ6XYI7JWFZXQY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:38 AM",
+     "headline": "What NC bank gains in its latest acquisition",
+     "summary": "Days after First Citizens BancShares Inc.⁠ stepped in to acquire failed Indiana lender United Fidelity Bank, new regulatory filings offer a clearer picture of how the transaction will unfold and why analysts believe it could provide an immediate financial…",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "What NC bank gains in its latest acquisition",
+       "url": "https://www.wsoctv.com/news/local/what-nc-bank-gains-its-latest-acquisition/O6KVQZDYIBE2BMFPO5C6XDZHKY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:25 AM",
+     "headline": "Small plane crashes into carport of Texas home",
+     "summary": "A Beechwood Baron plane crashed into the carport of the home, and fire caused by the crash spread to the rest of the residence.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Small plane crashes into carport of Texas home",
+       "url": "https://www.wsoctv.com/news/trending/small-plane-crashes-into-carport-texas-home/BOMVTH2XHRGYHGUYUNM6MV3XPE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:21 AM",
+     "headline": "Burrito, pizza spot opens as staple shuts doors",
+     "summary": "The Charlotte area added several fast-casual dining spots and a new entertainment venue in November.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Burrito, pizza spot opens as staple shuts doors",
+       "url": "https://www.wsoctv.com/news/local/burrito-pizza-spot-opens-staple-shuts-doors/BL3VJZL2RFHGDJ3N7P672XT6KE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:04 AM",
+     "headline": "State votes to dissolve North Carolina town amid ‘impossible’ circumstances",
+     "summary": "The town of Rowland is set to be dissolved in Robeson County.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "16 injured, including inmates, in Tennessee jail kitchen explosion",
-       "url": "https://www.wbtv.com/2026/12/02/16-injured-including-inmates-tennessee-jail-kitchen-explosion/",
+       "title": "State votes to dissolve North Carolina town amid ‘impossible’ circumstances",
+       "url": "https://www.wbtv.com/2026/12/03/state-votes-dissolve-north-carolina-town-amid-impossible-circumstances/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:41 PM",
-     "headline": "Nolan Wells’ family and Congress members seek a federal probe",
-     "summary": "Nolan Wells' mother, attorney Ben Crump, Rep. Bennie Thompson, and other members of Congress called for a federal investigation into the 18-year-old's death.",
+     "date": "2026-12-03",
+     "time": "6:54 AM",
+     "headline": "South Carolina baker loses dozens of loaves to sourdough explosion",
+     "summary": "A South Carolina baker’s sourdough accidentally exploded in her fridge.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "South Carolina baker loses dozens of loaves to sourdough explosion",
+       "url": "https://www.wsoctv.com/news/local/south-carolina-baker-loses-dozens-loaves-sourdough-explosion/RDP5KHZ4IVDV3ATPJZQY6YQN6E/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:49 AM",
+     "headline": "Rain coming as temperatures challenge records in Carolinas: Here’s when",
+     "summary": "Charlotte’s next rain chance will come Friday afternoon and night.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Nolan Wells’ family and Congress members seek a federal probe",
-       "url": "https://www.wbtv.com/2026/12/02/nolan-wells-family-congress-members-seek-federal-probe/",
+       "title": "Rain coming as temperatures challenge records in Carolinas: Here’s when",
+       "url": "https://www.wbtv.com/2026/12/03/rain-coming-temperatures-challenge-records-carolinas-heres-when/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:38 PM",
-     "headline": "MLB’s lockout is here. Here is where Braves’ roster stands",
-     "summary": "The Braves cannot sign major league free agents or trade for locked-out players while the lockout persists.",
+     "date": "2026-12-03",
+     "time": "6:46 AM",
+     "headline": "Delta Air Lines IT disruption causes early morning flight delays",
+     "summary": "Delta Air Lines says it delayed a small number of flights after a brief IT system disruption early Thursday morning.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "MLB’s lockout is here. Here is where Braves’ roster stands",
-       "url": "https://www.wbtv.com/2026/12/02/mlbs-lockout-is-here-here-is-where-braves-roster-stands/",
+       "outlet": "WSOC",
+       "title": "Delta Air Lines IT disruption causes early morning flight delays",
+       "url": "https://www.wsoctv.com/news/local/delta-air-lines-it-disruption-causes-early-morning-flight-delays/ODW3CM6MANB6RK3PJIGOLOAYTU/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:30 PM",
-     "headline": "Tech, textbooks and disability services: NC Board of Education highlights budget needs for 2027",
-     "summary": "The state Board of Education is sharpening its list of budget priorities ahead of the 2027 legislative session. Included in the top tier of recommendations is $300 million each year of the biennium for high-quality instructional materials for literacy and…",
+     "date": "2026-12-03",
+     "time": "6:25 AM",
+     "headline": "Execution of Fort Hood mass shooter Nidal Hasan rescheduled for Saturday",
+     "summary": "A federal appeals court overturned a lower court’s decision; attorneys for the former major filed an appeal with the Supreme Court.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Execution of Fort Hood mass shooter Nidal Hasan rescheduled for Saturday",
+       "url": "https://www.wsoctv.com/news/trending/execution-fort-hood-mass-shooter-nidal-hasan-rescheduled-saturday/NBZLEQOYSVAQDFHQZUYBNQXZRM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:00 AM",
+     "headline": "Commentary: Why North Carolina’s countryside pharmacies are still in danger",
+     "summary": "In the past decade, Selma and Tryon each lost their only local, independent pharmacy. Residents there still have prescriptions to fill and health needs to meet — they just have to drive farther now.",
      "sources": [
       {
        "outlet": "NC Newsline",
-       "title": "Tech, textbooks and disability services: NC Board of Education highlights budget needs for 2027",
-       "url": "https://ncnewsline.com/2026/12/02/tech-textbooks-and-disability-services-nc-board-of-education-highlights-budget-needs-for-2027/",
+       "title": "Commentary: Why North Carolina’s countryside pharmacies are still in danger",
+       "url": "https://ncnewsline.com/2026/12/03/why-north-carolinas-countryside-pharmacies-are-still-in-danger/",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:23 PM",
-     "headline": "Officers appear in court for alleged traffic ticket scheme in South Carolina",
-     "summary": "A South Carolina judge is considering whether criminal charges will move forward against former McBee Mayor Glenn Odom and three former police officers accused of running a traffic ticket scheme.",
+     "date": "2026-12-03",
+     "time": "5:34 AM",
+     "headline": "FORECAST: Another pleasant day before downpours return",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Officers appear in court for alleged traffic ticket scheme in South Carolina",
-       "url": "https://www.wsoctv.com/news/local/officers-appear-court-alleged-traffic-ticket-scheme-south-carolina/AU7FHGYM3NHEBICT6VIGXMHDPY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:13 PM",
-     "headline": "Man accused of child sex crimes following south Charlotte FBI investigation",
-     "summary": "A Charlotte man is facing five felony child sex crime charges.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Man accused of child sex crimes following south Charlotte FBI investigation",
-       "url": "https://www.wsoctv.com/news/local/charlotte-church-leader-accused-child-sex-crimes/RHDZYNOV5NGDDBZY3G7BJ3Q3LY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:11 PM",
-     "headline": "Lancaster family honors son with Christmas gifts for hospitalized children",
-     "summary": "A Lancaster family is approaching its first Christmas without their little boy, who died just days before his first birthday. Now, a holiday project in his memory has grown beyond anything his parents expected.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Lancaster family honors son with Christmas gifts for hospitalized children",
-       "url": "https://www.wsoctv.com/news/local/lancaster-family-honors-son-with-christmas-gifts-hospitalized-children/I2UX362I2FDCVKI75BBCDGVBRA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:10 PM",
-     "headline": "State board weighs Catawba County school merger",
-     "summary": "The North Carolina State Board of Education will review a plan on Wednesday to merge three school districts in Catawba County into one, a move that would impact approximately 22,000 students.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "State board weighs Catawba County school merger",
-       "url": "https://www.wsoctv.com/news/local/state-reviews-plan-merge-three-catawba-county-school-districts/6UDFET2FBNG6RJCLLHMBBWPJ5U/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:09 PM",
-     "headline": "Local hemp businesses prepare for federal ban",
-     "summary": "Local hemp business owners are preparing for a federal ban set to take effect Dec. 11, even as they deal with banking problems, supply issues, and police raids.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Local hemp businesses prepare for federal ban",
-       "url": "https://www.wsoctv.com/news/local/local-hemp-businesses-prepare-federal-ban/U7E2QG4V4ZGB3DJZ22DPUDTAAQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:04 PM",
-     "headline": "Mecklenburg County approves pay raises for 239 MEDIC employees",
-     "summary": "Hundreds of MEDIC employees will receive pay raises after Mecklenburg County commissioners approved $1.2 million in funding Tuesday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Mecklenburg County approves pay raises for 239 MEDIC employees",
-       "url": "https://www.wsoctv.com/news/local/mecklenburg-county-approves-pay-raises-239-medic-employees/5CU5DFZOQ5HOVOWB4RSYGCAMLE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:01 PM",
-     "headline": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, federal appeals court rules",
-     "summary": "Appeals court order overturns Monday ruling that blocked the execution",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, federal appeals court rules",
-       "url": "https://www.wbtv.com/2026/12/02/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-federal-appeals-court-rules/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:51 PM",
-     "headline": "Flock to eliminate hundreds of positions. Here are the severance details",
-     "summary": "The surveillance company said layoffs will affect more than a quarter of its current staff.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Flock to eliminate hundreds of positions. Here are the severance details",
-       "url": "https://www.wbtv.com/2026/12/02/flock-lay-off-hundreds-workers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:46 PM",
-     "headline": "CMS board must submit state-mandated assignments, next due Dec. 8",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "CMS board must submit state-mandated assignments, next due Dec. 8",
-       "url": "https://www.wbtv.com/2026/12/02/cms-board-must-submit-state-mandated-assignments-next-due-dec-8/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:32 PM",
-     "headline": "Concord businesses reflect on Netflix spotlight as ‘The Hunting Wives’ moves on",
-     "summary": "From celebrity sightings to visits from fans, filming “The Hunting Wives” brought excitement to downtown Concord. Now, local businesses are celebrating their community’s appearance in the Netflix series while hoping future productions will bring that…",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Concord businesses reflect on Netflix spotlight as ‘The Hunting Wives’ moves on",
-       "url": "https://www.wsoctv.com/news/local/concord-businesses-reflect-netflix-spotlight-hunting-wives-moves/JFNECOXQAFENTMOVLPBA6B4NL4/",
+       "title": "FORECAST: Another pleasant day before downpours return",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-another-pleasant-day-before-downpours-return/2D426SOET5DPBFIAJG2HLRKGEQ/",
        "bias": 0
       }
      ]
@@ -704,211 +692,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-02",
-     "time": "6:59 PM",
-     "headline": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
-     "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+     "date": "2026-12-03",
+     "time": "8:16 AM",
+     "headline": "How Genk goalkeepers became envy of Europe",
+     "summary": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
-       "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+       "title": "How Genk goalkeepers became envy of Europe",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:59 PM",
-     "headline": "Are Man Utd genuinely one of the worst three teams in the league?",
-     "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
+     "date": "2026-12-03",
+     "time": "8:15 AM",
+     "headline": "I can do better when racing Leclerc, says Hamilton",
+     "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Are Man Utd genuinely one of the worst three teams in the league?",
-       "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+       "title": "I can do better when racing Leclerc, says Hamilton",
+       "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:58 PM",
-     "headline": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-     "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:38 PM",
-     "headline": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-     "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:29 PM",
-     "headline": "Crystal Palace 'deserved three points' against Chelsea - Frank",
-     "summary": "Crystal Palace head coach Thomas Frank believes his side deserved more after they suffered a stoppage time defeat against Chelsea in the Premier League.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Crystal Palace 'deserved three points' against Chelsea - Frank",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cqlyj14ze7rdo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:21 PM",
-     "headline": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
-     "summary": "Xabi Alonso reacts to Chelsea's dramatic late win against Crystal Palace at Stamford Bridge in the Premier League.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:13 PM",
-     "headline": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
-     "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:09 PM",
-     "headline": "Bournemouth's 11-game winning streak ends against Brighton",
-     "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Bournemouth's 11-game winning streak ends against Brighton",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:05 PM",
-     "headline": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-     "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents…",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:04 PM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Nuggets-76ers, Alabama-Miami, NBA Wednesday",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, college basketball, NFL betting on Wednesday",
+     "date": "2026-12-03",
+     "time": "8:00 AM",
+     "headline": "College football conference title bets: Miami, Texas Tech part of expert's parlays for favorites, underdogs",
+     "summary": "SportsLine football expert Mike Tierney locks in his best parlay bets for college football's conference championship games",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Nuggets-76ers, Alabama-Miami, NBA Wednesday",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-nuggets-76ers-alabama-miami-nba-wednesday/",
+       "title": "College football conference title bets: Miami, Texas Tech part of expert's parlays for favorites, underdogs",
+       "url": "https://www.cbssports.com/betting/news/college-football-conference-title-bets-miami-texas-tech-part-of-experts-parlays-for-favorites-underdogs/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:02 PM",
-     "headline": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
-     "summary": "Watson's knee injury ends any chance of returning to Cleveland in 2027, but a post-June 1 release leaves the Browns with an $86 million dead cap hit",
+     "date": "2026-12-03",
+     "time": "8:00 AM",
+     "headline": "It wouldn't shock me if ... for NFL Week 13: Sam Darnold bounces back in big way vs. Cowboys",
+     "summary": "Our five bold calls for Week 13 include more struggles for Chiefs' kicking game and a sluggish showing from Joe Burrow",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
-       "url": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/",
+       "title": "It wouldn't shock me if ... for NFL Week 13: Sam Darnold bounces back in big way vs. Cowboys",
+       "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-nfl-week-13-sam-darnold-bounces-back/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:01 PM",
-     "headline": "O'Sullivan beats Robertson to reach UK quarter-finals",
-     "summary": "Ronnie O'Sullivan moves into the quarter-finals of the UK Championship for the 21st time with a 6-3 victory over Neil Robertson.",
+     "date": "2026-12-03",
+     "time": "7:44 AM",
+     "headline": "Pro Ref admit Viktor Gyokeres incident vs. Manchester City should have resulted in on-field review",
+     "summary": "Sunday's Arsenal vs. Manchester City game sparked controversy when the Swedish striker appeared to stop a potential game-winning goal with his hands",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Pro Ref admit Viktor Gyokeres incident vs. Manchester City should have resulted in on-field review",
+       "url": "https://www.cbssports.com/soccer/news/pro-ref-admit-viktor-gyokeres-incident-manchester-city-should-have-review-handball/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:40 AM",
+     "headline": "Players call for voting rights on Fifa Council",
+     "summary": "More than 40 current and former footballers call for a Players' Council to have permanent voting rights within the Fifa Council to allow the \"voices of players and fans\" to help shape the future of football.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "O'Sullivan beats Robertson to reach UK quarter-finals",
-       "url": "https://www.bbc.co.uk/sport/snooker/articles/cm8e092d23gpo?at_medium=RSS&at_campaign=rss",
+       "title": "Players call for voting rights on Fifa Council",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-02",
-     "time": "6:01 PM",
-     "headline": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
-     "summary": "Cesc Fabregas' Como crashed out of the Coppa Italia with a home loss to Serie B side Cremonese",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
-       "url": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:00 PM",
-     "headline": "Kentucky vs. Virginia odds, picks, prediction: 2026 SEC/ACC Challenge betting preview, best bets for Dec. 2",
-     "summary": "Here's everything bettors need to know for Kentucky vs. Virginia in the 2026 SEC/ACC Challenge on Wednesday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Kentucky vs. Virginia odds, picks, prediction: 2026 SEC/ACC Challenge betting preview, best bets for Dec. 2",
-       "url": "https://www.cbssports.com/betting/news/kentucky-vs-virginia-odds-picks-prediction-2026-secacc-challenge-betting-preview-best-bets-for-dec-2/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:00 PM",
-     "headline": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-     "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+     "date": "2026-12-03",
+     "time": "7:38 AM",
+     "headline": "Cardiff boss sickened by racist abuse of Cabango",
+     "summary": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
+       "title": "Cardiff boss sickened by racist abuse of Cabango",
+       "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:30 AM",
+     "headline": "Week 13 NFL odds, lines, totals, spreads for every game, including Chiefs-Rams, Bengals-Browns, Jaguars-Bears",
+     "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Chiefs-Rams, Steelers-Texans and Seahawks-Cowboys.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Chiefs-Rams, Bengals-Browns, Jaguars-Bears",
+       "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-odds-lines-totals-spreads/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:22 AM",
+     "headline": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+     "summary": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+       "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:15 AM",
+     "headline": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
+     "summary": "Gibbs has a chance to have an historic season that could disrupt the MVP norm",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
+       "url": "https://www.cbssports.com/nfl/news/2026-nfl-mvp-chase-jahmyr-gibbs-looking-to-make-history-in-more-ways-than-one/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:03 AM",
+     "headline": "One-quarter of players say Tests most important format",
+     "summary": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "One-quarter of players say Tests most important format",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:00 AM",
+     "headline": "Week 13 Super Bowl stock report: Rams run game fuels win streak, Seahawks endure QB turmoil",
+     "summary": "We assess the NFL title race after Week 12 and identify three upcoming games that could reshape the Super Bowl picture",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 13 Super Bowl stock report: Rams run game fuels win streak, Seahawks endure QB turmoil",
+       "url": "https://www.cbssports.com/nfl/news/week-13-super-bowl-stock-report-rams-run-game-fuels-win-streak-seahawks-endure-qb-turmoil/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "7:00 AM",
+     "headline": "2026 Hero World Challenge TV schedule, coverage: Where to watch Tiger Woods' return to the course",
+     "summary": "Tiger Woods and 19 of the world's best tee it up in the Bahamas this week",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2026 Hero World Challenge TV schedule, coverage: Where to watch Tiger Woods' return to the course",
+       "url": "https://www.cbssports.com/golf/news/hero-world-challenge-2026-tv-schedule-coverage-where-to-watch-tee-times/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:43 AM",
+     "headline": "Ex-England wicketkeeper Prior to become Sussex president",
+     "summary": "Former England wicketkeeper Matt Prior is recommended by the Sussex board to become the county's new president.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Ex-England wicketkeeper Prior to become Sussex president",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:40 AM",
+     "headline": "Former Warwickshire & England bowler Brown dies",
+     "summary": "Former Warwickshire captain and team manager and England fast bowler David Brown dies, at the age of 84.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Former Warwickshire & England bowler Brown dies",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
