@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:09:51Z",
+ "generated_at": "2026-12-03T23:54:34Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,10 +15,16 @@
    "items": [
     {
      "date": "2026-12-03",
-     "time": "12:18 PM",
+     "time": "2:37 PM",
      "headline": "Norway ousts Nobel Peace Prize chair in rare move",
      "summary": "Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour…",
      "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+       "bias": -1
+      },
       {
        "outlet": "The Guardian",
        "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
@@ -35,69 +41,55 @@
     },
     {
      "date": "2026-12-03",
-     "time": "1:02 PM",
-     "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-     "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
+     "time": "6:38 PM",
+     "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
+     "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:54 PM",
-     "headline": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
-     "summary": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf , the party’s home affairs spokesperson, are holding a press conference now.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+       "outlet": "Al Jazeera",
+       "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:39 PM",
-     "headline": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-     "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks…",
+     "time": "6:31 PM",
+     "headline": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+     "summary": "Justice delivers blow to country’s largest supermarket chain, finding it contravened consumer law Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-       "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+       "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+       "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:38 PM",
-     "headline": "Leeds tram system could cost up to £5.1bn, double previous estimates",
-     "summary": "Independent review warns ‘risk of nugatory spend is high’ as West Yorkshire mayor defends mass transit plan The Leeds tram could cost up to £5.1bn, double previous estimates, according to figures laid out in a full business case drawn up by the West Yorkshire…",
+     "time": "6:15 PM",
+     "headline": "Burnham revives idea of levy on all households to replace BBC licence fee",
+     "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Leeds tram system could cost up to £5.1bn, double previous estimates",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/03/leeds-tram-system-could-cost-up-to-51bn-double-previous-estimates-report-finds",
+       "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+       "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:37 PM",
-     "headline": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-     "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about affair with alleged spy Sign up for the Breaking News US email…",
+     "time": "6:15 PM",
+     "headline": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+     "summary": "Chuck Schumer promises further investigations after Republican and Democratic senators attack Huang, who dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+       "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
        "bias": -1
       }
@@ -105,126 +97,140 @@
     },
     {
      "date": "2026-12-03",
-     "time": "12:37 PM",
-     "headline": "Jared Kushner sues after book alleged ties to secret bank accounts funded by Gulf states",
-     "summary": "Trump son-in-law condemns ‘categorically false allegations’ of financial links published in Princes and Thieves book Jared Kushner, Donald Trump’s son-in-law and US special envoy, has filed a defamation lawsuit after a book included allegations connecting him…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Jared Kushner sues after book alleged ties to secret bank accounts funded by Gulf states",
-       "url": "https://www.theguardian.com/us-news/2026/dec/03/jared-kushner-lawsuit-book-princes-and-thieves",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:36 PM",
-     "headline": "US lawmakers accuse Jensen Huang of lying about affair with alleged Chinese spy",
-     "summary": "Asked why Nvidia first claimed relationship with Alice Huang was ‘not unusual’, CEO says: ‘I did not share that I had sex with Alice’ Jensen Huang testimony – live The Nvidia CEO Jensen Huang faced probing questions as he testified publicly for the first time…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "US lawmakers accuse Jensen Huang of lying about affair with alleged Chinese spy",
-       "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:34 PM",
-     "headline": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-     "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-       "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:33 PM",
-     "headline": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-     "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-       "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:27 PM",
-     "headline": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-     "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-       "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:25 PM",
-     "headline": "Five hundred international troops to deploy to Gaza ‘within two months’",
-     "summary": "The UN-mandated 'stabilisation' force will include troops from several countries.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-       "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:23 PM",
-     "headline": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-     "summary": "The agency’s leader faces questions on the widening measles outbreak and loss of US measles elimination status An online tool to look up vaccines hasn’t worked since mid-2025 – but Erica Schwartz, director of the US Centers for Disease Control and Prevention…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-       "url": "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:17 PM",
-     "headline": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-     "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+     "time": "6:15 PM",
+     "headline": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+     "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+       "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+       "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:11 PM",
-     "headline": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-     "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
+     "time": "6:10 PM",
+     "headline": "US Muslim groups report bomb threat against mosques in North Carolina",
+     "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
+       "title": "US Muslim groups report bomb threat against mosques in North Carolina",
+       "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:06 PM",
+     "headline": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+     "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
+       "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:02 PM",
+     "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:00 PM",
+     "headline": "Russell Brand to appeal against conviction for rape and sexual assault",
+     "summary": "Disgraced comedian also lodges notice to appeal against his 10-and-a-half-year prison sentence, Metropolitan police say Russell Brand has lodged notice of an appeal against his conviction and prison sentence for rape and sexual assault.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Russell Brand to appeal against conviction for rape and sexual assault",
+       "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:59 PM",
+     "headline": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+     "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+       "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:58 PM",
+     "headline": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+     "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+       "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:45 PM",
+     "headline": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+     "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+       "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:35 PM",
+     "headline": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+     "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:27 PM",
+     "headline": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
+     "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
+       "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
        "bias": -1
       }
      ]
@@ -237,235 +243,247 @@
    "items": [
     {
      "date": "2026-12-03",
-     "time": "12:18 PM",
-     "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-     "summary": "Claims have remained at historically low levels so far this year, never topping 230,000 in a single week. They've hovered around 200,000 a week since mid-September.",
+     "time": "6:28 PM",
+     "headline": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+     "summary": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-       "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+       "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
        "bias": 0
       },
+      {
+       "outlet": "NBC News",
+       "title": "6 takeaways from the Senate’s fiery hearing with Nvidia CEO Jensen Huang",
+       "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+       "bias": -1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://www.cbsnews.com/video/recapping-nvidia-ceo-jensen-huangs-senate-testimony/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:37 PM",
+     "headline": "Huang takes the hot seat",
+     "summary": "In today’s edition, Scott Wong looks at how Jensen Huang’s Capitol Hill hearing provided an opportunity for 2028 hopefuls in both parties. And speaking of potential presidential contenders, Andrea Mitchell shares more from her interview with Marco Rubio in…",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Huang in the hot seat: From the Politics Desk",
+       "url": "https://www.nbcnews.com/politics/politics-news/huang-hot-seat-politics-desk-rcna612731",
+       "bias": -1
+      },
+      {
+       "outlet": "Politico",
+       "title": "Huang takes the hot seat",
+       "url": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "1:10 PM",
+     "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+     "summary": "Claims have remained at historically low levels so far this year, never topping 230,000 in a single week. They've hovered around 200,000 a week since mid-September.",
+     "sources": [
       {
        "outlet": "ABC News",
        "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
        "url": "https://abcnews.com/US/wireStory/us-unemployment-claims-tumble-181000-lowest-1969-layoffs-138629499",
        "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+       "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "8:05 AM",
-     "headline": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
-     "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+     "time": "6:22 AM",
+     "headline": "Longtime NPR host Diane Rehm plans medically assisted death",
+     "summary": "Longtime radio host Diane Rehm, whose show aired on National Public Radio, says she plans to end her life with the help of a doctor after discovering she has a rare form of cancer",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
-       "url": "https://www.foxnews.com/politics/live-chat-nvidias-jensen-huang-testifies-public-senate-hearing",
-       "bias": 1
+       "outlet": "CBS News",
+       "title": "Longtime NPR host Diane Rehm plans medically assisted death",
+       "url": "https://www.cbsnews.com/news/diane-rehm-plans-medically-assisted-death-cancer-diagnosis/",
+       "bias": 0
       },
       {
-       "outlet": "NPR",
-       "title": "WATCH LIVE: Nvidia CEO Jensen Huang testifies to Senate committee",
-       "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+       "outlet": "ABC News",
+       "title": "Longtime radio host Diane Rehm plans medically assisted death after cancer diagnosis",
+       "url": "https://abcnews.com/US/wireStory/longtime-radio-host-diane-rehm-plans-medically-assisted-138613552",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "7:26 AM",
-     "headline": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-     "summary": "The convicted Fort Hood shooter is now set to die by firing squad on Saturday after an appeals court overturned a lower court’s ruling to pause his execution. His attorneys are making a last-minute emergency appeal with the Supreme Court for another delay.",
+     "time": "6:45 PM",
+     "headline": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+     "summary": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:40 PM",
+     "headline": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+     "summary": "Major technology firms issued a joint warning urging companies to move toward implementing new encryption standards to protect against powerful AI hacking capabilities.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+       "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:34 PM",
+     "headline": "Spotify Wrapped for Congress: Here's what lawmakers listened to this year",
+     "summary": "Major Garrett speaks with Washington Sun reporter Oriana Gonzalez about what lawmakers were listening to this year on Capitol Hill.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Spotify Wrapped for Congress: Here's what lawmakers listened to this year",
+       "url": "https://www.cbsnews.com/video/spotify-wrapped-for-congress-heres-what-lawmakers-listened-to-this-year/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:21 PM",
+     "headline": "Fort Hood shooter set to be executed by firing squad Saturday",
+     "summary": "The Fort Hood shooter, Nidal Hasan, is now facing execution by firing squad on Saturday after a legal back and forth temporarily stayed his execution. Hasan was sentenced to death in 2013 after he killed 13 people in a 2009 shooting at the Army base.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Fort Hood shooter set to be executed by firing squad Saturday",
+       "url": "https://www.cbsnews.com/video/fort-hood-shooter-set-to-be-executed-by-firing-squad-saturday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:07 PM",
+     "headline": "Troy Aikman won’t return to ESPN after this NFL season, his agent says",
+     "summary": "Troy Aikman, the color commentator for ESPN’s “Monday Night Football,” will not be returning to the network after the conclusion of the current NFL season, his agent told Bloomberg.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Appeals Court Rules Execution of Fort Hood Gunman Can Proceed",
-       "url": "https://www.today.com/video/firing-squad-execution-of-fort-hood-shooter-set-for-saturday-274568773687",
+       "title": "Troy Aikman won’t return to ESPN after this NFL season, his agent says",
+       "url": "https://www.nbcnews.com/sports/nfl/troy-aikman-wont-return-espn-nfl-season-agent-says-joe-buck-rcna612709",
        "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-       "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
-       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "1:55 AM",
-     "headline": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
-     "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-       "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
-       "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "1:02 PM",
-     "headline": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-     "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
+     "time": "5:54 PM",
+     "headline": "1 in 3 Americans skip medical care because of costs, survey finds",
+     "summary": "Millions of Americans are forced into difficult trade-offs, such as cutting back on food or skipping bill payments, to afford health care, a recent poll suggests.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+       "title": "1 in 3 Americans skip medical care because of costs, survey finds",
+       "url": "https://www.cbsnews.com/news/health-care-costs-gallup-west-health-survey/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:58 PM",
-     "headline": "GOP senators clash in public hearing: 'You're not going to keep your word'",
-     "summary": "Republican Sen. Josh Hawley of Missouri and outgoing GOP Sen. Bill Cassidy of Louisiana sparred during a heated argument in a Senate committee hearing.",
+     "time": "5:52 PM",
+     "headline": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
+     "summary": "Nvidia lobbyists sought senators' questions before CEO Jensen Huang faced the Senate Banking Committee, and Elizabeth Warren called it \"outrageous.\"",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "GOP senators clash in public hearing: 'You're not going to keep your word'",
-       "url": "https://www.foxnews.com/politics/gop-senators-clash-public-hearing-youre-not-going-keep-your-word",
+       "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
+       "url": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:57 PM",
-     "headline": "What happens when a 0% balance transfer ends and you still have debt?",
-     "summary": "The end of a 0% balance transfer offer can be costly, but there are ways to keep your remaining debt in check.",
+     "time": "5:44 PM",
+     "headline": "Trump calls for strong investigation of Nvidia, but says Huang should be left alone if nothing found",
+     "summary": "President Trump kept close tabs on Nvidia CEO Jensen Huang's nearly four-hour-long hearing on Capitol Hill Thursday. CBS News' Weijia Jiang has more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "What happens when a 0% balance transfer ends and you still have debt?",
-       "url": "https://www.cbsnews.com/news/what-happens-when-0-balance-transfer-ends-you-still-have-debt/",
+       "title": "Trump calls for strong investigation of Nvidia, but says Huang should be left alone if nothing found",
+       "url": "https://www.cbsnews.com/video/trump-calls-for-strong-investigation-of-nvidia-but-says-huang-should-be-left-alone-if-nothing-found/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:51 PM",
-     "headline": "Senator presses Jensen Huang on timeline of his relationship with Alice Huang",
-     "summary": "Democratic Sen. Ruben Gallego of Arizona pressed Nvidia CEO Jensen Huang about the timeline of his relationship with Alice Huang, the alleged Chinese spy with whom he had an affair.",
+     "time": "5:22 PM",
+     "headline": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
+     "summary": "Nvidia CEO Jensen Huang sat for a Senate hearing on Thursday, taking questions about his affair with an alleged Chinese spy. CBS News contributor Patrick McGee and Dan Ives, a partner at Yorkville Ives, discuss what we've gleaned from the hearing.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Senator presses Jensen Huang on timeline of his relationship with Alice Huang",
-       "url": "https://www.cbsnews.com/video/senator-presses-jensen-huang-on-timeline-of-his-relationship-with-alice-huang/",
+       "title": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
+       "url": "https://www.cbsnews.com/video/lawmakers-fell-short-questioning-jensen-huang-tech-writer-says/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:51 PM",
-     "headline": "Watch Live: Nvidia's Huang faces tough questions at Senate hearing",
-     "summary": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Watch Live: Nvidia's Huang faces tough questions at Senate hearing",
-       "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:51 PM",
-     "headline": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
-     "summary": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse, because nuns and priests take vows of obedience to their superiors and are often financially…",
+     "time": "5:11 PM",
+     "headline": "3 things to know about ultraprocessed food",
+     "summary": "Most Americans don't go a day — or often a single meal — without eating ultraprocessed foods.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
-       "url": "https://www.pbs.org/newshour/world/vatican-finds-exploding-caseload-of-nuns-and-friars-in-religious-orders-abused-by-superiors",
+       "title": "3 things to know about ultraprocessed food",
+       "url": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:50 PM",
-     "headline": "Family's decades-long search for missing daughter focuses on 3 classmates",
-     "summary": "A Utah family has spent more than three decades searching for their missing daughter Kiplyn Davis. They believe three of her classmates may hold the key to what happened to her. Peter Van Sant reports this weekend for \"48 Hours.\"",
+     "time": "5:02 PM",
+     "headline": "Lutnick impeded probes into Nvidia chip smuggling, insiders say",
+     "summary": "Investigations into suspicious Nvidia chip exports last year were stymied by Commerce Secretary Howard Lutnick and his deputies, sources say. CBS News' Josh Boswell has more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Family's decades-long search for missing daughter focuses on 3 classmates",
-       "url": "https://www.cbsnews.com/video/kplyn-davis-familys-decades-long-search-for-missing-daughter-focuses-on-3-classmates/",
+       "title": "Lutnick impeded probes into Nvidia chip smuggling, insiders say",
+       "url": "https://www.cbsnews.com/video/howard-lutnick-nvidia-jensen-huang-commerce/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:48 PM",
-     "headline": "Under scrutiny, Smithsonian announces new director of African American museum",
-     "summary": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-       "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:44 PM",
-     "headline": "Telegram announcing Pearl Harbor attack recovered 85 years later",
-     "summary": "The message sent from Pearl Harbor to Washington, D.C. is just nine words long and marked \"URGENT.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Telegram announcing Pearl Harbor attack recovered 85 years later",
-       "url": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:37 PM",
-     "headline": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
-     "summary": "The survey showed that about half of U.S. adults have made financial sacrifices to pay for care in the past year, including cutting back on everyday necessities like gas and groceries, paying bills late, or dipping into savings or retirement funds.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
-       "url": "https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:34 PM",
-     "headline": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-     "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-       "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-       "bias": -1
       }
      ]
     }
@@ -477,7 +495,133 @@
    "items": [
     {
      "date": "2026-12-03",
-     "time": "12:31 PM",
+     "time": "6:44 PM",
+     "headline": "YouTube TV is raising its prices, with notifications going out as early as this week, reports say",
+     "summary": "YouTube TV is reportedly raising the price of its base subscription plan due to an increase in programming costs.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "YouTube TV is raising its prices, with notifications going out as early as this week, reports say",
+       "url": "https://www.wbtv.com/2026/12/03/youtube-tv-is-raising-its-prices-with-notifications-going-out-early-this-week-reports-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:30 PM",
+     "headline": "NC maternal and infant deaths and illness have financial as well as human costs, report says",
+     "summary": "The illness or death of a new mother or a baby not only devastates families — it also carries huge financial costs for families, governments, and businesses. A new report from Nurture NC puts a dollar sign on those expenses.",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "NC maternal and infant deaths and illness have financial as well as human costs, report says",
+       "url": "https://ncnewsline.com/2026/12/03/nc-maternal-and-infant-deaths-and-illness-have-financial-as-well-as-human-costs-report-says/",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:18 PM",
+     "headline": "Missed detainer lets North Carolina murder defendant walk free",
+     "summary": "Release highlights communication issues when a defendant moves between county jails, state custody",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Missed detainer lets North Carolina murder defendant walk free",
+       "url": "https://www.wbtv.com/2026/12/01/missed-detainer-lets-murder-defendant-walk-free/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:00 PM",
+     "headline": "Parents demand action on delayed safety signal near Charlotte school",
+     "summary": "Parents at a northeast Charlotte elementary school are demanding answers after waiting years for a pedestrian safety signal that would help children cross a busy road.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Parents demand action on delayed safety signal near Charlotte school",
+       "url": "https://www.wsoctv.com/news/local/parents-demand-action-delayed-safety-signal-near-charlotte-school/WZDXIUTKSZBPPGDTNZKZUCV6SA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:57 PM",
+     "headline": "NASCAR team eyes $34.5M HQ move to Mooresville that would create dozens of jobs",
+     "summary": "Statesville-based Legacy Motor Club⁠ plans to spend $34.5 million to relocate its corporate headquarters and NASCAR⁠ racing manufacturing operations in Iredell County.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "NASCAR team eyes $34.5M HQ move to Mooresville that would create dozens of jobs",
+       "url": "https://www.wsoctv.com/news/local/nascar-team-eyes-345m-hq-move-mooresville-that-would-create-dozens-jobs/OPGNQXXJZJDSVLFXAF2AS2QEMQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:57 PM",
+     "headline": "2 years after unsolved arson, Charlotte condo owner ‘frustrated’ with HOA’s handling of reconstruction",
+     "summary": "Owner faces foreclosure as insurance benefits run out",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "2 years after unsolved arson, Charlotte condo owner ‘frustrated’ with HOA’s handling of reconstruction",
+       "url": "https://www.wbtv.com/2026/12/03/2-years-after-unsolved-arson-charlotte-condo-owner-frustrated-with-hoas-handling-reconstruction/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:56 PM",
+     "headline": "Huntersville commissioners approve taxpayer-funded health coverage",
+     "summary": "Huntersville town commissioners voted 5-1 to allow elected officials to receive health insurance coverage through the town, a benefit that could cost taxpayers if commissioners choose to enroll.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Huntersville commissioners approve taxpayer-funded health coverage",
+       "url": "https://www.wsoctv.com/news/local/huntersville-commissioners-approve-taxpayer-funded-health-coverage/L3SXGFL67VDM5NR6Z6UVPFO6IY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:52 PM",
+     "headline": "Flu hospitalizations surge in South Carolina",
+     "summary": "Flu cases and hospitalizations are climbing in South Carolina, with the state reporting 416 flu-related hospitalizations last week, up from 245 the previous week.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Flu hospitalizations surge in South Carolina",
+       "url": "https://www.wsoctv.com/news/local/flu-hospitalizations-surge-south-carolina/TTKY4NPPMVCDNAWETHC3XUU35I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:50 PM",
+     "headline": "CMS board members criticized in emails involving outside consultant",
+     "summary": "Emails released this week by Charlotte-Mecklenburg Schools reveal that several school board members were described as “wishy-washy,” “misogynistic,” and “emotionally unregulated” in communications involving a consulting group whose contracts have come under…",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMS board members criticized in emails involving outside consultant",
+       "url": "https://www.wsoctv.com/news/local/cms-board-members-criticized-emails-involving-outside-consultant/G7G6B2BV3NG3TIHMMVG5PESUGM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:50 PM",
      "headline": "School bus carrying 15 students overturns along Burke County road",
      "summary": "A school bus crashed and overturned in Burke County Thursday morning.",
      "sources": [
@@ -486,208 +630,76 @@
        "title": "School bus carrying 15 students overturns along Burke County road",
        "url": "https://www.wsoctv.com/news/local/school-bus-carrying-16-students-overturns-along-burke-county-road/Y3BMEZK7ZNDDDCDWV2HGDGXSSI/",
        "bias": 0
-      },
-      {
-       "outlet": "WBTV",
-       "title": "Principal crashes school bus carrying 15 students in Burke County, officials say",
-       "url": "https://www.wbtv.com/2026/12/03/principal-crashes-school-bus-carrying-15-students-burke-county-officials-say/",
-       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "1:02 PM",
-     "headline": "Charlotte detective urges businesses, shoppers to take precautions against holiday retail theft",
-     "summary": "A Charlotte-Mecklenburg Crime Stoppers detective is warning businesses and shoppers to take steps to stay safe during the holiday shopping season.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte detective urges businesses, shoppers to take precautions against holiday retail theft",
-       "url": "https://www.wbtv.com/2026/12/03/charlotte-detective-urges-businesses-shoppers-take-precautions-against-holiday-retail-theft/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:57 PM",
-     "headline": "Near cat-astrophe: Feline travels hundreds of miles after being sealed in Amazon return box",
-     "summary": "Blueberry the cat hid in a box -- and her owner sealed it and shipped it hundreds of miles away before it was discovered by a UPS worker.",
+     "time": "5:49 PM",
+     "headline": "North Carolina man’s lawsuit against Harris Teeter heads to trial",
+     "summary": "A North Carolina man’s lawsuit against Harris Teeter will go to trial following a ruling by the state Court of Appeals.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Near cat-astrophe: Feline travels hundreds of miles after being sealed in Amazon return box",
-       "url": "https://www.wsoctv.com/news/trending/near-cat-astrophe-feline-travels-hundreds-miles-after-being-sealed-amazon-return-box/RSVIN5GI35BGZC6M5UHSYUBJU4/",
+       "title": "North Carolina man’s lawsuit against Harris Teeter heads to trial",
+       "url": "https://www.wsoctv.com/news/local/north-carolina-mans-lawsuit-against-harris-teeter-heads-trial/AFITYHGRPJFKDC6PZXIUKHLPVM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:50 PM",
-     "headline": "Suspect sought after stealing car with 15-year-old passenger in Lancaster",
-     "summary": "The Lancaster Police Department is asking for the public’s help to identify a suspect who stole a vehicle with a 15-year-old passenger inside outside a local pharmacy Wednesday afternoon.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Suspect sought after stealing car with 15-year-old passenger in Lancaster",
-       "url": "https://www.wsoctv.com/news/local/suspect-sought-after-stealing-car-with-15-year-old-passenger-lancaster/KVINKBZGYZDJHAARJ3OK2GTEZI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:40 PM",
-     "headline": "Christmas parade to close downtown Rock Hill streets",
-     "summary": "Multiple road closures will take effect across Old Town Rock Hill, for the arrival and start of ChristmasVille.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Christmas parade to close downtown Rock Hill streets",
-       "url": "https://www.wsoctv.com/news/local/christmas-parade-close-downtown-rock-hill-streets/V2ZYUUJDSRDEVNDWJBRL5LTHBU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:38 PM",
-     "headline": "Father seeks sole custody after daughter found alone in Charlotte",
-     "summary": "A Maryland father is fighting for sole custody of his 4-year-old daughter after learning she had been missing for two days before anyone called the police.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Father seeks sole custody after daughter found alone in Charlotte",
-       "url": "https://www.wsoctv.com/news/local/father-seeks-sole-custody-after-daughter-found-alone-charlotte/KKF4DDJVSBHX3OXCCNRPY4FD6Q/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:34 PM",
-     "headline": "Union County senator tapped to lead NC Senate",
-     "summary": "A state senator from Union County is poised to become one of the most powerful lawmakers in North Carolina.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Union County senator tapped to lead NC Senate",
-       "url": "https://www.wsoctv.com/news/local/union-county-senator-tapped-lead-nc-senate/PF64IWHWIRFM3EMPDGPGXA4374/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:28 PM",
-     "headline": "FORECAST: Another pleasant day before downpours return",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "FORECAST: Another pleasant day before downpours return",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-another-pleasant-day-before-downpours-return/2D426SOET5DPBFIAJG2HLRKGEQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:20 PM",
-     "headline": "‘Like a bomb waiting to go off’: Lawnmower battery sparks house fire",
-     "summary": "Firefighters are hoping to raise awareness about the risks posed by lithium-ion batteries.",
+     "time": "5:33 PM",
+     "headline": "Jensen Huang receives bipartisan lashing in Senate hearing",
+     "summary": "Jensen Huang answered “I don’t recall” and “I don’t know” often as lawmakers from both parties pressed him on his technology finding its way around U.S. export controls.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "‘Like a bomb waiting to go off’: Lawnmower battery sparks house fire",
-       "url": "https://www.wbtv.com/2026/12/03/like-bomb-waiting-go-off-lawnmower-battery-sparks-house-fire/",
+       "title": "Jensen Huang receives bipartisan lashing in Senate hearing",
+       "url": "https://www.wbtv.com/2026/12/03/jensen-huang-receives-bipartisan-lashing-senate-hearing/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:15 PM",
-     "headline": "Recall alert: 13K Harppa 4-in-1 convertible high chairs recalled",
-     "summary": "A new CPSC recall targets Harppa 4-in-1 high chairs sold via Amazon. Disassemble yours and contact the brand for help.",
+     "time": "5:29 PM",
+     "headline": "‘In their crosshairs’: Homeowner fighting HOA over Christmas display",
+     "summary": "A Waxhaw homeowner is taking his HOA to court over his massive Christmas light display, saying new neighborhood rules are targeting him and could put other homeowners in the crosshairs.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Recall alert: 13K Harppa 4-in-1 convertible high chairs recalled",
-       "url": "https://www.wsoctv.com/news/trending/recall-alert-13k-harppa-4-in-1-convertible-high-chairs-recalled/IVLK2N6EGFC4DFINWSXCPIC5HM/",
+       "title": "‘In their crosshairs’: Homeowner fighting HOA over Christmas display",
+       "url": "https://www.wsoctv.com/news/local/their-crosshairs-homeowner-fighting-hoa-over-christmas-display/C6QBDJZ2YZATXHSEURVE2G2UHE/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:08 PM",
-     "headline": "Woman mauled to death by her own dogs in the backyard, police say",
-     "summary": "A Louisiana woman died after she was attacked by her own German shepherds in her backyard, authorities said.",
+     "time": "5:28 PM",
+     "headline": "Teen accused of sexually assaulting children while playing hide-and-seek and ‘house’",
+     "summary": "teen in Texas is accused of sexually assaulting children during sleepovers and while playing games like hide-and-seek, truth or dare and “house.”",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Woman mauled to death by her own dogs in the backyard, police say",
-       "url": "https://www.wbtv.com/2026/12/03/woman-mauled-death-by-her-own-dogs-backyard-police-say/",
+       "title": "Teen accused of sexually assaulting children while playing hide-and-seek and ‘house’",
+       "url": "https://www.wbtv.com/2026/12/03/teen-accused-sexually-assaulting-children-while-playing-hide-and-seek-house/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:04 PM",
-     "headline": "Inmate captured 2 days after escaping North Carolina jail, stripping naked",
-     "summary": "Authorities issued a warrant charging Stines with escaping from a local jail facility.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Inmate captured 2 days after escaping North Carolina jail, stripping naked",
-       "url": "https://www.wbtv.com/2026/12/03/inmate-captured-2-days-after-escaping-north-carolina-jail-stripping-naked/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "11:59 AM",
-     "headline": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 4-6",
-     "summary": "Looking for something to do this weekend? Here’s what’s happening around Charlotte.",
+     "time": "5:27 PM",
+     "headline": "Kidnapping suspect arrested after high-speed chase on I-77",
+     "summary": "A kidnapping suspect drove more than 100 mph on Interstate 77 before officers caught him in Uptown Charlotte on Wednesday evening, according to the Charlotte-Mecklenburg Police Department.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Your704 Weekender: Here’s what’s happening in Charlotte Dec 4-6",
-       "url": "https://www.wsoctv.com/news/local/your704-weekender-heres-whats-happening-charlotte-dec-4-6/JZMTZIWIMVDTBEYDVKRO4RTP5Y/",
+       "title": "Kidnapping suspect arrested after high-speed chase on I-77",
+       "url": "https://www.wsoctv.com/news/local/kidnapping-suspect-arrested-after-high-speed-chase-i-77/MFN6ZUMHERCUDLU3NUHGMY3EUY/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "11:59 AM",
-     "headline": "Tim Cunningham, longtime ‘Cheers’ bar patron, dies at 80",
-     "summary": "The actor was featured in 41 episodes of the beloved series as one of the patrons in the fictional Boston bar.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Tim Cunningham, longtime ‘Cheers’ bar patron, dies at 80",
-       "url": "https://www.wsoctv.com/news/trending/tim-cunningham-longtime-cheers-bar-patron-dies-80/BSQKEXJIR5CBPFE2BBINRHSL4U/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "11:58 AM",
-     "headline": "New North Carolina laws target robocalls, e-bikes and littering",
-     "summary": "Several new North Carolina laws took effect Tuesday, including one that allows people to sue illegal robocallers for up to $10,000 per call.",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "New North Carolina laws target robocalls, e-bikes and littering",
-       "url": "https://www.wfae.org/politics/2026-12-03/new-north-carolina-laws-target-robocalls-e-bikes-and-littering",
-       "bias": -1
       }
      ]
     }
@@ -699,41 +711,13 @@
    "items": [
     {
      "date": "2026-12-03",
-     "time": "12:36 PM",
-     "headline": "Trump sinks 'incredible' back-to-back shots to beat O'Connor",
-     "summary": "Watch Judd Trump cap a victory over Joe O'Connor in style to earn a place in the UK Championship quarter-finals where he will face eight-time champion Ronnie O'Sullivan.",
+     "time": "6:52 PM",
+     "headline": "'I really enjoyed that' - Allen into UK quarter-final",
+     "summary": "Northern Ireland's Mark Allen continues his return to snooker with an impressive victory over four-time world champion John Higgins in a last-16 thriller at the UK Championship.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Trump sinks 'incredible' back-to-back shots to beat O'Connor",
-       "url": "https://www.bbc.co.uk/sport/snooker/videos/c6z74yljp4lqo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:24 PM",
-     "headline": "Texas vs. Georgia odds, prediction, time: 2026 SEC Championship Game picks from proven model",
-     "summary": "SportsLine's model has locked in its best bets for 2026 SEC title game featuring the Georgia Bulldogs vs. Texas Longhorns",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Texas vs. Georgia odds, prediction, time: 2026 SEC Championship Game picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/texas-georgia-odds-prediction-time-spread-2026-sec-championship-game-picks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "12:21 PM",
-     "headline": "Trump wins to set up O'Sullivan quarter-final",
-     "summary": "Former world number one Judd Trump defeats Joe O'Connor to set up an enticing UK Championship quarter-final against eight-time winner Ronnie O'Sullivan.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Trump wins to set up O'Sullivan quarter-final",
+       "title": "'I really enjoyed that' - Allen into UK quarter-final",
        "url": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
@@ -741,168 +725,196 @@
     },
     {
      "date": "2026-12-03",
-     "time": "12:18 PM",
-     "headline": "Boise State vs. San Diego State prediction, odds: 2026 Pac-12 Championship Game picks from proven model",
-     "summary": "SportsLine's model has locked in its picks for San Diego State Aztecs vs. Boise State Broncos in the Pac-12 Championship Game Friday on CBS and Paramount+",
+     "time": "6:34 PM",
+     "headline": "Saints' Gayle Benson gives update on GM's job security: Why Mickey Loomis is under immense scrutiny",
+     "summary": "Loomis has given fans numerous reasons to be frustrated",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Boise State vs. San Diego State prediction, odds: 2026 Pac-12 Championship Game picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/boise-state-san-diego-state-prediction-odds-time-2026-pac-12-championship-game-picks/",
+       "title": "Saints' Gayle Benson gives update on GM's job security: Why Mickey Loomis is under immense scrutiny",
+       "url": "https://www.cbssports.com/nfl/news/saints-gayle-benson-provides-update-gm-mickey-loomis-job-security/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:15 PM",
-     "headline": "Rams vs. Chiefs odds, picks, prediction: NFL Week 13 best bets, player props for Thursday Night Football",
-     "summary": "Will Brinson breaks down his top value plays for Rams vs. Chiefs on Thursday Night Football, including a lean on the total and anytime touchdown scorers",
+     "time": "6:29 PM",
+     "headline": "Michigan to name interim AD tasked with reviewing football program with Kyle Whittingham's status in limbo",
+     "summary": "The move comes after a botched AD hire left Michigan with a leadership void",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Rams vs. Chiefs odds, picks, prediction: NFL Week 13 best bets, player props for Thursday Night Football",
-       "url": "https://www.cbssports.com/betting/news/rams-vs-chiefs-odds-picks-prediction-nfl-week-13-best-bets-player-props-for-thursday-night-football/",
+       "title": "Michigan to name interim AD tasked with reviewing football program with Kyle Whittingham's status in limbo",
+       "url": "https://www.cbssports.com/college-football/news/michigan-interim-athletic-director-kyle-whittingham-hot-seat/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:14 PM",
-     "headline": "Who has the edge in Texas vs. Georgia? Position-by-position breakdown for SEC Championship Game",
-     "summary": "The tale of the tape for this heavyweight title bout in the final SEC Championship Game",
+     "time": "6:22 PM",
+     "headline": "Chiefs vs. Rams odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+     "summary": "Best bets and betting preview for Chiefs vs. Rams on Thursday Night Football",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Who has the edge in Texas vs. Georgia? Position-by-position breakdown for SEC Championship Game",
-       "url": "https://www.cbssports.com/college-football/news/texas-georgia-position-by-position-breakdown-sec-championship-game/",
+       "title": "Chiefs vs. Rams odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+       "url": "https://www.cbssports.com/betting/news/chiefs-vs-rams-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:14 PM",
-     "headline": "College football score predictions for Championship Week, 2026: Model backs Georgia (-9.5) vs. Texas",
-     "summary": "SportsLine's model has revealed its college football score predictions for every 2026 conference championship game",
+     "time": "6:20 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Chiefs vs. Rams on Thursday Night Football, NFL Week 13",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades when making prediction on Week 13 Thursday Night Football",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "College football score predictions for Championship Week, 2026: Model backs Georgia (-9.5) vs. Texas",
-       "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-championship-week-2026/",
+       "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Chiefs vs. Rams on Thursday Night Football, NFL Week 13",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-chiefs-vs-rams-thursday-night-football-nfl-week-13/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:13 PM",
-     "headline": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
-     "summary": "The Kings reportedly didn't want to change coaches during Darius Acuff Jr.'s rookie season, but Christie clearly forced their hand",
+     "time": "6:10 PM",
+     "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model",
+     "summary": "SportsLine's model reveals its Week 13 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
-       "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
+       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-lineups-advice-sleeper-picks-projections-start-sit-week-13-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "12:06 PM",
-     "headline": "'Thursday Night Football' prediction, odds, spread, time: Rams vs. Chiefs picks from expert on 28-12 run",
-     "summary": "Larry Hartstein reveals his picks for Kansas City Chiefs vs. Los Angeles Rams in the 2026 Week 13 'Thursday Night Football' matchup",
+     "time": "6:03 PM",
+     "headline": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Rams vs. Chiefs",
+     "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "'Thursday Night Football' prediction, odds, spread, time: Rams vs. Chiefs picks from expert on 28-12 run",
-       "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-spread-time-week-13-rams-chiefs-expert-picks-tnf-bets/",
+       "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Rams vs. Chiefs",
+       "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-rams-chiefs/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "11:53 AM",
-     "headline": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
-     "summary": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Chiefs vs. Rams NFL Week 13 on Thursday Night Football",
+     "time": "6:03 PM",
+     "headline": "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs vs. Rams, NFL Thursday Night Football",
+     "summary": "Sign up and bet with the latest FanDuel promo code on Thursday to get your bonus bets",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
-       "url": "https://www.cbssports.com/prediction/news/chiefs-vs-rams-first-touchdown-scorer-picks-td-predictions-nfl-week-13-thursday-night-football/",
+       "title": "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs vs. Rams, NFL Thursday Night Football",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-chiefs-vs-rams-nfl-thursday-night-football/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "11:45 AM",
-     "headline": "Alabama AD Greg Byrne dismisses Kalen DeBoer job security questions: 'Don't even go there'",
-     "summary": "Byrne defended Alabama's direction, explained DeBoer's extension and stressed stability despite faded CFP hopes and fan frustration",
+     "time": "5:56 PM",
+     "headline": "Cincinnati hires Jay Hill: Bearcats tab Michigan DC as next coach after firing Scott Satterfield",
+     "summary": "Hill, formerly the head coach at Weber State and defensive coordinator at BYU, has been a rare bright spot this season in Ann Arbor",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Alabama AD Greg Byrne dismisses Kalen DeBoer job security questions: 'Don't even go there'",
-       "url": "https://www.cbssports.com/college-football/news/alabama-ad-greg-byrne-kalen-deboer-job-security/",
+       "title": "Cincinnati hires Jay Hill: Bearcats tab Michigan DC as next coach after firing Scott Satterfield",
+       "url": "https://www.cbssports.com/college-football/news/cincinnati-hires-jay-hill-bearcats-football-coach/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "11:17 AM",
-     "headline": "Week 13 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-     "summary": "SportsLine expert Eric Cohen reveals his score predictions for every remaining game on the Week 13 NFL schedule",
+     "time": "5:55 PM",
+     "headline": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City?",
+     "summary": "Los Angeles puts its five-game winning streak on the line as Kenneth Walker III returns to boost Mahomes and a Kansas City offense",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Week 13 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-       "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-best-bets-picks-today-week-13-2026/",
+       "title": "Rams vs. Chiefs prediction: Can LA extend winning streak up against Patrick Mahomes, Kansas City?",
+       "url": "https://www.cbssports.com/nfl/news/rams-vs-chiefs-prediction-how-to-watch-tnf/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "11:17 AM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Chiefs vs. Rams Thursday Night Football NFL Week 13",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Chiefs vs. Rams Thursday Night Football NFL Week 13",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-chiefs-vs-rams-thursday-night-football-nfl-week-13/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "11:15 AM",
-     "headline": "Cardiff boss sickened by racist abuse of Cabango",
-     "summary": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
+     "time": "5:53 PM",
+     "headline": "Who is talking rubbish? Sutton's predictions v Count Binface",
+     "summary": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Cardiff boss sickened by racist abuse of Cabango",
-       "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+       "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-03",
-     "time": "11:14 AM",
-     "headline": "New Swansea boss offers Williams coaching role",
-     "summary": "New Swansea City head coach Freyr Alexandersson has held talks with ex-interim boss Ashley Williams to join his staff.",
+     "time": "5:47 PM",
+     "headline": "Fantasy baseball's biggest winners from hot stove season so far include Shota Imanaga and Luis Arraez",
+     "summary": "Shota Imanaga and Luis Arraez find ideal landing spots, while Franklin Arias has a clearer path to playing time in Boston",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy baseball's biggest winners from hot stove season so far include Shota Imanaga and Luis Arraez",
+       "url": "https://www.cbssports.com/fantasy/baseball/news/fantasy-baseballs-biggest-winners-from-hot-stove-2026-season/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:46 PM",
+     "headline": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+     "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "New Swansea boss offers Williams coaching role",
-       "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
+       "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:34 PM",
+     "headline": "Bergvall rescues a point for Spurs against Fulham",
+     "summary": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Bergvall rescues a point for Spurs against Fulham",
+       "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "5:25 PM",
+     "headline": "The biggest winners from hot stove season (so far)",
+     "summary": "FBT NL 12/3",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "The biggest winners from hot stove season (so far)",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
