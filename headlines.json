@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:02:44Z",
+ "generated_at": "2026-12-03T00:05:50Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -106,20 +106,6 @@
        "title": "Rubio warns Ukraine war risks spreading into other countries",
        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:40 PM",
-     "headline": "US court approves $35m payout from Epstein estate to victims",
-     "summary": "The deal brings to a close a 2024 lawsuit that accused Epstein's advisers of aiding sex trafficking.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "US court approves $35m payout from Epstein estate to victims",
-       "url": "https://www.aljazeera.com/news/2026/12/2/us-court-approves-35m-payout-from-epstein-estate-to-victims?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -234,6 +220,20 @@
        "bias": -1
       }
      ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "5:33 PM",
+     "headline": "Trump says U.S. doesn't need a deal with Iran to end the war",
+     "summary": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump says U.S. doesn't need a deal with Iran to end the war",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+       "bias": 0
+      }
+     ]
     }
    ]
   },
@@ -323,6 +323,20 @@
        "outlet": "PBS NewsHour",
        "title": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
        "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:55 PM",
+     "headline": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
+     "summary": "A day after lawmakers accused Jensen Huang of \"willful blindness\" to national security concerns during his testimony, congressional investigators continued looking at whether Nvidia exposed the U.S. to Chinese spying.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
+       "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
        "bias": 0
       }
      ]
@@ -466,20 +480,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "6:35 PM",
-     "headline": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
-     "summary": "A Republican bill to ban stock trading by lawmakers hit a roadblock on Tuesday. The measure would ban trading in new stocks, but allow members to keep stocks they own when entering Congress.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
-       "url": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -487,6 +487,20 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-02",
+     "time": "7:01 PM",
+     "headline": "North Carolina gang investigators support new law targeting gang activity",
+     "summary": "The North Carolina Gang Investigators Association is applauding the enactment of House Bill 1173, known as Jaleeyah’s Law, saying the legislation strengthens the state’s response to gang-related crime.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "North Carolina gang investigators support new law targeting gang activity",
+       "url": "https://www.wsoctv.com/news/local/north-carolina-gang-investigators-support-new-law-targeting-gang-activity/E75S75XAABEABMWFHBFY3BKCF4/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-02",
      "time": "6:41 PM",
@@ -526,6 +540,20 @@
        "title": "MLB’s lockout is here. Here is where Braves’ roster stands",
        "url": "https://www.wbtv.com/2026/12/02/mlbs-lockout-is-here-here-is-where-braves-roster-stands/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:30 PM",
+     "headline": "Tech, textbooks and disability services: NC Board of Education highlights budget needs for 2027",
+     "summary": "The state Board of Education is sharpening its list of budget priorities ahead of the 2027 legislative session. Included in the top tier of recommendations is $300 million each year of the biennium for high-quality instructional materials for literacy and…",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "Tech, textbooks and disability services: NC Board of Education highlights budget needs for 2027",
+       "url": "https://ncnewsline.com/2026/12/02/tech-textbooks-and-disability-services-nc-board-of-education-highlights-budget-needs-for-2027/",
+       "bias": -1
       }
      ]
     },
@@ -668,34 +696,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:24 PM",
-     "headline": "AT&T fiber installation halted in neighborhood after unauthorized work",
-     "summary": "AT&T is temporarily halted from installing fiber lines in an Indian Trail neighborhood after crews were caught working without proper authorization.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "AT&T fiber installation halted in neighborhood after unauthorized work",
-       "url": "https://www.wsoctv.com/news/local/att-fiber-installation-halted-neighborhood-after-unauthorized-work/ORIEK7E4A5FORB3R3ANJVJAIGI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:19 PM",
-     "headline": "Supreme Court divided over assault weapons bans",
-     "summary": "The Supreme Court seemed split Wednesday on whether laws called assault weapons bans violate the Second Amendment as the justices weighed one of the country’s most contentious issues in firearms law.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Supreme Court divided over assault weapons bans",
-       "url": "https://www.wsoctv.com/news/local/supreme-court-divided-over-assault-weapons-bans/UY4AY4XGIFEETFDAZRPZJUM33M/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -703,6 +703,48 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-02",
+     "time": "6:59 PM",
+     "headline": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+     "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+       "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:59 PM",
+     "headline": "Are Man Utd genuinely one of the worst three teams in the league?",
+     "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+       "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "time": "6:58 PM",
+     "headline": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+     "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-02",
      "time": "6:38 PM",
@@ -867,48 +909,6 @@
        "outlet": "BBC Sport",
        "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
        "url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:55 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Nuggets-76ers, Virginia-Kentucky, NBA on Wednesday",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Nuggets-76ers, Virginia-Kentucky, NBA on Wednesday",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-nuggets-76ers-virginia-kentucky-nba-wednesday/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:49 PM",
-     "headline": "Giants claim Von Miller off waivers; Future Hall of Famer joins NFC East leader to bolster pass rush",
-     "summary": "The Giants add a future Hall of Famer to their NFC East division title push",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Giants claim Von Miller off waivers; Future Hall of Famer joins NFC East leader to bolster pass rush",
-       "url": "https://www.cbssports.com/nfl/news/giants-claim-von-miller-off-waivers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "time": "5:46 PM",
-     "headline": "Iraola hails 'big moment' for match-winner Barcola",
-     "summary": "Liverpool head coach Andoni Iraola says Bradley Barcola's injury-time winner against Sunderland is a \"big moment\" for the player, as he opens his Premier League account.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Iraola hails 'big moment' for match-winner Barcola",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
