@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:54:34Z",
+ "generated_at": "2026-12-03T23:56:55Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -41,6 +41,48 @@
     },
     {
      "date": "2026-12-03",
+     "time": "6:53 PM",
+     "headline": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+     "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:46 PM",
+     "headline": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+     "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+       "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:43 PM",
+     "headline": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+     "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638 , a statewide ban on transgender girls’ participation in…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+       "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
      "time": "6:38 PM",
      "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
      "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
@@ -49,20 +91,6 @@
        "outlet": "Al Jazeera",
        "title": "UN chief condemns drone strike on humanitarian site in Sudan",
        "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "6:31 PM",
-     "headline": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-     "summary": "Justice delivers blow to country’s largest supermarket chain, finding it contravened consumer law Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-       "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
        "bias": -1
       }
      ]
@@ -206,34 +234,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:35 PM",
-     "headline": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-     "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:27 PM",
-     "headline": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-     "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-       "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -335,6 +335,34 @@
     },
     {
      "date": "2026-12-03",
+     "time": "6:55 PM",
+     "headline": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+     "summary": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+       "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:50 PM",
+     "headline": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+     "summary": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks accused Huang of dismissing national…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+       "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
      "time": "6:45 PM",
      "headline": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
      "summary": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on…",
@@ -363,6 +391,20 @@
     },
     {
      "date": "2026-12-03",
+     "time": "6:35 PM",
+     "headline": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+     "summary": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia. It's the latest attack in Yemen's civil war, which has flared up again amid the U.S. and Israeli war with Iran.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+       "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
      "time": "6:34 PM",
      "headline": "Spotify Wrapped for Congress: Here's what lawmakers listened to this year",
      "summary": "Major Garrett speaks with Washington Sun reporter Oriana Gonzalez about what lawmakers were listening to this year on Capitol Hill.",
@@ -371,6 +413,20 @@
        "outlet": "CBS News",
        "title": "Spotify Wrapped for Congress: Here's what lawmakers listened to this year",
        "url": "https://www.cbsnews.com/video/spotify-wrapped-for-congress-heres-what-lawmakers-listened-to-this-year/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "time": "6:30 PM",
+     "headline": "Texas company melds art and medicine to create custom implants for reconstructive surgery",
+     "summary": "Art and medicine can often complement each other. In some cases, it can produce a result greater than the sum of their parts. This synergy is on display at a company in Dallas which is mining the best practices of each discipline.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Texas company melds art and medicine to create custom implants for reconstructive surgery",
+       "url": "https://www.pbs.org/newshour/show/texas-company-melds-art-and-medicine-to-create-custom-implants-for-reconstructive-surgery",
        "bias": 0
       }
      ]
@@ -428,62 +484,6 @@
        "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
        "url": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
        "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:44 PM",
-     "headline": "Trump calls for strong investigation of Nvidia, but says Huang should be left alone if nothing found",
-     "summary": "President Trump kept close tabs on Nvidia CEO Jensen Huang's nearly four-hour-long hearing on Capitol Hill Thursday. CBS News' Weijia Jiang has more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump calls for strong investigation of Nvidia, but says Huang should be left alone if nothing found",
-       "url": "https://www.cbsnews.com/video/trump-calls-for-strong-investigation-of-nvidia-but-says-huang-should-be-left-alone-if-nothing-found/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:22 PM",
-     "headline": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
-     "summary": "Nvidia CEO Jensen Huang sat for a Senate hearing on Thursday, taking questions about his affair with an alleged Chinese spy. CBS News contributor Patrick McGee and Dan Ives, a partner at Yorkville Ives, discuss what we've gleaned from the hearing.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
-       "url": "https://www.cbsnews.com/video/lawmakers-fell-short-questioning-jensen-huang-tech-writer-says/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:11 PM",
-     "headline": "3 things to know about ultraprocessed food",
-     "summary": "Most Americans don't go a day — or often a single meal — without eating ultraprocessed foods.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "3 things to know about ultraprocessed food",
-       "url": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "time": "5:02 PM",
-     "headline": "Lutnick impeded probes into Nvidia chip smuggling, insiders say",
-     "summary": "Investigations into suspicious Nvidia chip exports last year were stymied by Commerce Secretary Howard Lutnick and his deputies, sources say. CBS News' Josh Boswell has more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Lutnick impeded probes into Nvidia chip smuggling, insiders say",
-       "url": "https://www.cbsnews.com/video/howard-lutnick-nvidia-jensen-huang-commerce/",
-       "bias": 0
       }
      ]
     }
