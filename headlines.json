@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-04T23:00:28Z",
+ "generated_at": "2026-12-04T23:05:25Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -521,6 +519,20 @@
     },
     {
      "date": "2026-12-04",
+     "time": "5:54 PM",
+     "headline": "NC State researchers work to make Christmas trees more resilient to drought, heat",
+     "summary": "Christmas trees are a $140 million industry for North Carolina, and the Fraser fir is the star, but growing it takes years of hard work.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "NC State researchers work to make Christmas trees more resilient to drought, heat",
+       "url": "https://www.wsoctv.com/news/local/nc-state-researchers-work-make-christmas-trees-more-resilient-drought-heat/K5JF3UM66BCODGD5INPDICXKYE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "time": "5:52 PM",
      "headline": "Panthers face tough test against Vikings on Sunday",
      "summary": "The Carolina Panthers will be in Minneapolis on Sunday to face a tough test against the Minnesota Vikings.",
@@ -661,20 +673,6 @@
     },
     {
      "date": "2026-12-04",
-     "time": "4:59 PM",
-     "headline": "NC State researchers work to make Christmas trees more resilient to drought, heat",
-     "summary": "Christmas trees are a $140 million industry for North Carolina, and the Fraser fir is the star, but growing it takes years of hard work.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "NC State researchers work to make Christmas trees more resilient to drought, heat",
-       "url": "https://www.wsoctv.com/news/local/nc-state-researchers-work-make-christmas-trees-more-resilient-drought-heat/K5JF3UM66BCODGD5INPDICXKYE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
      "time": "4:58 PM",
      "headline": "Firestone Fibers & Textiles closing after nearly 100 years, shutting down Gaston County plants",
      "summary": "Layoffs coming for 165 employees amid Gastonia, Kings Mountain facility closures",
@@ -723,6 +721,20 @@
    "items": [
     {
      "date": "2026-12-04",
+     "time": "5:55 PM",
+     "headline": "Use FanDuel promo code to get $200 bonus bets by targeting Texas Tech vs. Utah, college football on Friday",
+     "summary": "Sign up and bet with the latest FanDuel promo code on Friday to get your bonus bets",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use FanDuel promo code to get $200 bonus bets by targeting Texas Tech vs. Utah, college football on Friday",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-texas-tech-utah-college-football-friday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "time": "5:52 PM",
      "headline": "76ers vs. Hawks odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
      "summary": "See the latest odds, picks, and predictions for Atlanta Hawks vs. Philadelphia 76ers in Friday's NBA Cup quarterfinals.",
@@ -745,6 +757,132 @@
        "outlet": "BBC Sport",
        "title": "European giants eye Donnarumma - Saturday's gossip",
        "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
+     "summary": "Ohio State, citing \"the health and safety of our team\" being at risk, opted not to play in a bowl game after missing out on the College Football Playoff.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
+       "url": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Sources: Seahawks QB Lock set for elbow repair with eye toward 2027 OTAs",
+     "summary": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Sources: Seahawks QB Lock set for elbow repair with eye toward 2027 OTAs",
+       "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "UMass puts hoops coach Martin on leave after leaked audio recording",
+     "summary": "UMass has put basketball coach Frank Martin on administrative leave with pay, with sources telling ESPN that the decision is tied to a leaked audio recording.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "UMass puts hoops coach Martin on leave after leaked audio recording",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50685324/sources-umass-put-frank-martin-administrative-leave",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Curry back at Warriors practice; nears return from oblique injury",
+     "summary": "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Curry back at Warriors practice; nears return from oblique injury",
+       "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Rams LB Garrett week-to-week with hamstring strain, will be ready 'when it matters'",
+     "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Rams LB Garrett week-to-week with hamstring strain, will be ready 'when it matters'",
+       "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
+     "summary": "Michigan's Andrew Marsh is set to enter the transfer portal, a source told ESPN's Max Olson, as the receiver awaits his pre-trial hearing on an indecent exposure charge on Jan. 8.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
+       "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Cardinals QB Slovis to make 1st career start with Beck ruled out",
+     "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Cardinals QB Slovis to make 1st career start with Beck ruled out",
+       "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "Georgia DE Harris arrested, charged with DUI, speeding",
+     "summary": "Georgia defensive end Gabe Harris Jr. was arrested and charged with driving under the influence and speeding last week.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Georgia DE Harris arrested, charged with DUI, speeding",
+       "url": "https://www.espn.com/college-football/story/_/id/50685486/georgia-de-gabe-harris-jr-arrested-dui-speeding",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "5:49 PM",
+     "headline": "🏆 How many Super Bowl MVPs were the right call? Renaming winners for all 60 years",
+     "summary": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "🏆 How many Super Bowl MVPs were the right call? Renaming winners for all 60 years",
+       "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year",
        "bias": 0
       }
      ]
@@ -787,146 +925,6 @@
        "outlet": "CBS Sports",
        "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
        "url": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:38 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texas Tech-Utah, Boise State-San Diego State",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texas Tech-Utah, Boise State-San Diego State",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-texas-tech-utah-boise-state-san-diego-state-college-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:32 PM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Texas Tech-Utah, San Diego State-Boise State",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football betting on Friday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Texas Tech-Utah, San Diego State-Boise State",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-texas-tech-utah-san-diego-state-boise-state-college-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:30 PM",
-     "headline": "Fantasy football Week 13 PPR cheat sheet: Jordan Love should bounce back, Jalen Coker loses his luster",
-     "summary": "Dave Richard breaks down every viable starting option across every game using a 1-10 confidence scale to help managers navigate injuries, byes and tricky lineup decisions",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fantasy football Week 13 PPR cheat sheet: Jordan Love should bounce back, Jalen Coker loses his luster",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-13-ppr-cheat-sheet/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:18 PM",
-     "headline": "Biting row in heavyweight bout before McKenna defends title",
-     "summary": "Vladyslav Sirenko says he was bitten by former heavyweight champion Charles Martin during their fight in Riyadh, while Ireland's Aaron McKenna defends his middleweight title.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Biting row in heavyweight bout before McKenna defends title",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:16 PM",
-     "headline": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
-     "summary": "The Buckeyes cited roster concerns and the transfer portal for passing on a postseason opportunity Friday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
-       "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:05 PM",
-     "headline": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
-     "summary": "SportsLine's model has revealed its college football picks for Championship Week featuring matchups such as Texas vs. Georgia, Indiana vs. UCLA and Miami vs. Wake Forest",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football odds, picks, predictions for Championship Week, 2026: Computer likes Miami, Boise State",
-       "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-spreads-betting-lines-predictions-championship-week-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:04 PM",
-     "headline": "Trailfinders edge out Bears to go top of PWR",
-     "summary": "Cristina Blanco scores two tries as Trailfinders climb to the top of the Premiership Women's Rugby table with a 48-33 victory over Bristol Bears.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Trailfinders edge out Bears to go top of PWR",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3x29020n7jko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:03 PM",
-     "headline": "Wilfried Nancy joins LAFC as head coach in return to MLS",
-     "summary": "The former Montreal and Columbus boss is back in MLS after an unsuccessful stint at Celtic",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Wilfried Nancy joins LAFC as head coach in return to MLS",
-       "url": "https://www.cbssports.com/soccer/news/wilfried-nancy-joins-lafc-as-head-coach-in-return-to-mls/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "5:02 PM",
-     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-       "url": "https://www.cbssports.com/betting/news/arkansas/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "4:58 PM",
-     "headline": "Saudi official Alalshikh to revive interest in Derby takeover",
-     "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
