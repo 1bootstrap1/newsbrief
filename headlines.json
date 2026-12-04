@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:12:09Z",
+ "generated_at": "2026-12-04T17:16:15Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -329,6 +329,48 @@
     },
     {
      "date": "2026-12-04",
+     "time": "12:14 PM",
+     "headline": "Judge allows Kennedy Center to close for two years for renovations",
+     "summary": "A federal judge said the John F. Kennedy Center for the Performing Arts can shut down for a period of two years for renovations, after the institution’s director said its main building is “unsafe for continued occupancy.”",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Judge allows Kennedy Center to close for two years for renovations",
+       "url": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "12:12 PM",
+     "headline": "Ella Langley on her smash hit and what she's dreaming up next",
+     "summary": "Ella Langley reflects on the success of \"Choosin' Texas,\" the surprises that keep coming and the dreams she's chasing next in an interview with \"CBS Sunday Morning.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Ella Langley on her smash hit and what she's dreaming up next",
+       "url": "https://www.cbsnews.com/news/ella-langley-choosin-texas-whats-next/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "12:11 PM",
+     "headline": "Ella Langley on the jaw-dropping success of \"Choosin' Texas\"",
+     "summary": "Country music superstar Ella Langley opens up about why she chose \"Choosin' Texas\" as the lead single from her album. Watch more of her interview with Tracy Smith this weekend on \"CBS Sunday Morning.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Ella Langley on the jaw-dropping success of \"Choosin' Texas\"",
+       "url": "https://www.cbsnews.com/video/ella-langley-on-success-of-choosin-texas/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
      "time": "12:07 PM",
      "headline": "Nvidia \"core strategic partner\" has links to Chinese military",
      "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
@@ -337,6 +379,20 @@
        "outlet": "CBS News",
        "title": "Nvidia \"core strategic partner\" has links to Chinese military",
        "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "time": "12:03 PM",
+     "headline": "Exclusive discounts from CBS Mornings Deals",
+     "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Exclusive discounts from CBS Mornings Deals",
+       "url": "https://www.cbsnews.com/video/cbs-mornings-deals-120426/",
        "bias": 0
       }
      ]
@@ -424,62 +480,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "11:48 AM",
-     "headline": "Buying or selling secondhand items? Here's how to get more bang for your buck.",
-     "summary": "Are you looking to buy or sell used items this holiday season? Shopping expert Trae Bodge has tips.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Buying or selling secondhand items? Here's how to get more bang for your buck.",
-       "url": "https://www.cbsnews.com/video/buying-or-selling-secondhand-items-heres-how-to-get-more-bang-for-your-buck/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "11:45 AM",
-     "headline": "Actress sells face and voice for use as \"AI Emma\" avatar",
-     "summary": "Actress and dancer Courtney Gaffney licensed her likeness, including facial expressions and voice, to be used as an AI avatar. She joins \"CBS Mornings\" to discuss.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Actress sells face and voice for use as \"AI Emma\" avatar",
-       "url": "https://www.cbsnews.com/video/actress-sells-face-and-voice-for-use-as-ai-emma-avatar/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "11:36 AM",
-     "headline": "16 U.S. states will raise their minimum wage in 2027 — see where",
-     "summary": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "16 U.S. states will raise their minimum wage in 2027 — see where",
-       "url": "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "11:36 AM",
-     "headline": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
-     "summary": "The moment gives President Donald Trump an opportunity to begin defining his legacy on foreign policy as he sees it, even as the Iran war remains unresolved and his attempts to broker peace in Ukraine and Gaza have been unsuccessful.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
-       "url": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -487,6 +487,20 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-04",
+     "time": "12:13 PM",
+     "headline": "1 shot in northeast Charlotte",
+     "summary": "A shooting victim in northeast Charlotte was taken to a hospital Friday morning, MEDIC said.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "1 shot in northeast Charlotte",
+       "url": "https://www.wsoctv.com/news/local/1-shot-northeast-charlotte/MBRGX527U5FHBEPYPVMBAXED5Q/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "time": "12:09 PM",
@@ -679,20 +693,6 @@
        "outlet": "WBTV",
        "title": "Morning 3: Concord senior living residents make 190 blankets for children in need -- and other news",
        "url": "https://www.wbtv.com/2026/12/04/morning-3-concord-senior-living-residents-make-190-blankets-children-need-other-news/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "10:51 AM",
-     "headline": "Football coach, principal on administrative leave amid investigation in South Carolina",
-     "summary": "The coach and his wife are under review after unprofessional conduct allegations.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Football coach, principal on administrative leave amid investigation in South Carolina",
-       "url": "https://www.wbtv.com/2026/12/04/football-coach-principal-administrative-leave-amid-investigation-south-carolina/",
        "bias": 0
       }
      ]
