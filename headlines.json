@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-05T11:58:29Z",
+ "generated_at": "2026-12-05T12:00:25Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -487,6 +489,20 @@
    "items": [
     {
      "date": "2026-12-05",
+     "time": "6:56 AM",
+     "headline": "FORECAST: Foggy start, could see record temps later on",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Foggy start, could see record temps later on",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-foggy-start-could-see-record-temps-later/DUNVBS2B4RBVFKRZD3CP4JVU7Q/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "time": "6:00 AM",
      "headline": "Parents across 8 states sue Google over AI in schools",
      "summary": "Parents across eight states have filed a class-action lawsuit against tech giant Google after the company said school districts must accept its artificial intelligence tools or lose access to Google’s search engine.",
@@ -680,20 +696,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-04",
-     "time": "11:38 PM",
-     "headline": "Islamic Center of Charlotte reopens after security threat prompts temporary closure",
-     "summary": "Center said temporary closure followed threats against mosques across North Carolina",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Islamic Center of Charlotte reopens after security threat prompts temporary closure",
-       "url": "https://www.wbtv.com/2026/12/05/islamic-center-charlotte-reopens-after-security-threat-prompts-temporary-closure/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -701,6 +703,34 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-05",
+     "time": "6:53 AM",
+     "headline": "Arizona vs. St. John's prediction, odds, time: 2026 college basketball picks for Dec. 5 by proven model",
+     "summary": "SportsLine model reveals its college basketball picks for No. 6 Arizona Wildcats vs. No. 15 St. John's Red Storm 2026 Hall of Fame Series matchup at Madison Square Garden on Saturday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Arizona vs. St. John's prediction, odds, time: 2026 college basketball picks for Dec. 5 by proven model",
+       "url": "https://www.cbssports.com/betting/news/arizona-st-johns-prediction-odds-time-2026-college-basketball-picks-friday-december-5/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "6:50 AM",
+     "headline": "Grizzlies vs. Blazers prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from proven model",
+     "summary": "SportsLine's model reveals its Portland Trail Blazers vs. Memphis Grizzlies NBA Cup 2026 quarterfinal best bets on Saturday night",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Grizzlies vs. Blazers prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from proven model",
+       "url": "https://www.cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-2026-nba-cup-quarterfinal-picks-friday-december-5/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "time": "6:41 AM",
@@ -787,126 +817,98 @@
     },
     {
      "date": "2026-12-05",
-     "time": "3:37 AM",
-     "headline": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
-     "summary": "Utah erased a 19-point deficit to stun Texas Tech 34-33, preserving its undefeated season and keeping its hopes of earning the No. 1 seed in the CFP alive.",
+     "time": "3:29 AM",
+     "headline": "Bancroft in Test contention despite Cummins issues",
+     "summary": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
-       "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
+       "outlet": "BBC Sport",
+       "title": "Bancroft in Test contention despite Cummins issues",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "McGuire touts TTU for top-8 CFP seed after taking Utah 'down to the wire'",
-     "summary": "Texas Tech coach Joey McGuire believes the Red Raiders should have a shot at a CFP home game after a heartbreaking 34-33 loss to Utah on Friday night.",
+     "time": "3:00 AM",
+     "headline": "Toone's England comeback a show of character",
+     "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "McGuire touts TTU for top-8 CFP seed after taking Utah 'down to the wire'",
-       "url": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah",
+       "outlet": "BBC Sport",
+       "title": "Toone's England comeback a show of character",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "Florida's Murray confirms she was 'physically attacked' in detailed social media post",
-     "summary": "In the hope of addressing \"speculation\" about the incident, Florida Gators guard Moriah Murray, in a statement posted to social media on Friday, said that she was \"physically attacked\" during an incident involving teammates this week in Gainesville.",
+     "time": "2:31 AM",
+     "headline": "Who am I? Guess WSL star No 14",
+     "summary": "Work out the identity of today's player in as few attempts as possible.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Florida's Murray confirms she was 'physically attacked' in detailed social media post",
-       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+       "outlet": "BBC Sport",
+       "title": "Who am I? Guess WSL star No 14",
+       "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "Kelly headed back to Oregon as offensive coordinator",
-     "summary": "Chip Kelly, the former Ducks head coach who led them to the national title game, is returning to Oregon as its new offensive coordinator, agreeing to a three-year, $8.5 million deal.",
+     "time": "2:12 AM",
+     "headline": "Man-management is harder without full control of your club - Pulis",
+     "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Kelly headed back to Oregon as offensive coordinator",
-       "url": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
+       "outlet": "BBC Sport",
+       "title": "Man-management is harder without full control of your club - Pulis",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "🏆 How many Super Bowl MVPs were the right call? Renaming winners for all 60 years",
-     "summary": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+     "time": "1:53 AM",
+     "headline": "Who am I? Plus today's other quizzes",
+     "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "🏆 How many Super Bowl MVPs were the right call? Renaming winners for all 60 years",
-       "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year",
+       "outlet": "BBC Sport",
+       "title": "Who am I? Plus today's other quizzes",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
-     "summary": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals.",
+     "time": "1:47 AM",
+     "headline": "From Anfield to Harvard: Origi on Liverpool and life after football",
+     "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
-       "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+       "outlet": "BBC Sport",
+       "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "Boise State secures Pac-12 title, eyes 'huge opportunity' in CFP",
-     "summary": "On its home field Friday night in Idaho, Boise State defeated San Diego State 28-17 in the Pac-12 championship game to improve to 11-2 with a victory that likely wraps up a berth in the 12-team College Football Playoff.",
+     "time": "1:41 AM",
+     "headline": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
+     "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Boise State secures Pac-12 title, eyes 'huge opportunity' in CFP",
-       "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "9 ejected, 6 suspended as benches clear in wild Manhattan-Fairfield brawl",
-     "summary": "Friday night's game between Manhattan and Fairfield saw nine players ejected and six receive one-game suspensions after a massive brawl broke out in the second half.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "9 ejected, 6 suspended as benches clear in wild Manhattan-Fairfield brawl",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50690083/9-ejected-6-draw-bans-benches-clear-manhattan-fairfield-brawl",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:33 AM",
-     "headline": "Mora sues CSU, alleges school used false claims to fire him, avoid $8M buyout",
-     "summary": "Jim Mora sued Colorado State system chancellor Tony Frank and the system's board of governors on Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyout.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Mora sues CSU, alleges school used false claims to fire him, avoid $8M buyout",
-       "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+       "outlet": "CBS Sports",
+       "title": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
+       "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
        "bias": 0
       }
      ]
