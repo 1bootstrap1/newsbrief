@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:56:55Z",
+ "generated_at": "2026-12-05T16:59:46Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -50,6 +50,34 @@
        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "11:49 AM",
+     "headline": "Girl dies after incident on small boat trying to cross Channel",
+     "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Girl dies after incident on small boat trying to cross Channel",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "11:42 AM",
+     "headline": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+     "summary": "David Fournier was trailing Republican incumbent before 2,567 ballots were discovered and counted Election officials in Ohio ’s Lucas county unanimously approved revised election results on Friday after the discovery of thousands of previously uncounted…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+       "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+       "bias": -1
       }
      ]
     },
@@ -206,34 +234,6 @@
        "bias": 1
       }
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "10:39 AM",
-     "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-     "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "10:33 AM",
-     "headline": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-     "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -363,6 +363,20 @@
     },
     {
      "date": "2026-12-05",
+     "time": "11:47 AM",
+     "headline": "Grassley warns new Trump DOJ policy could hamper fraud fight, cites bankrupt $1B Obama-era solar plant",
+     "summary": "Chuck Grassley warns a new Trump Justice Department policy could dismiss whistleblower lawsuits like the $275 million Crescent Dunes solar plant case.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Grassley warns new Trump DOJ policy could hamper fraud fight, cites bankrupt $1B Obama-era solar plant",
+       "url": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "time": "11:41 AM",
      "headline": "How the NYPD uses virtual reality to train police officers",
      "summary": "The New York City Police Department is using virtual reality headsets to teach officers how to respond to emergency scenarios. Anna Schecter has more on this story.",
@@ -472,20 +486,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:11 AM",
-     "headline": "Manchester United says its Premier League match has been delayed following a training-ground protest by United fans",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Manchester United says its Premier League match has been delayed following a training-ground protest by United fans",
-       "url": "https://abcnews.com/US/wireStory/manchester-united-premier-league-match-delayed-training-ground-138688925",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -493,6 +493,20 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-05",
+     "time": "11:53 AM",
+     "headline": "Cincinnati Zoo hosts celebration of life for Fiona the hippo",
+     "summary": "The Cincinnati Zoo and Botanical Garden is hosting a celebration of life for Fiona on Saturday. The beloved hippo died on Nov. 19 after ingesting a zoo visitor’s hat that accidentally entered her habitat.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Cincinnati Zoo hosts celebration of life for Fiona the hippo",
+       "url": "https://www.wbtv.com/2026/12/05/cincinnati-zoo-hosts-celebration-life-fiona-hippo/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "time": "11:30 AM",
@@ -503,20 +517,6 @@
        "outlet": "WSOC",
        "title": "UNC Charlotte hires SDSU’s Sam Popper as new GM",
        "url": "https://www.wsoctv.com/news/local/unc-charlotte-hires-sdsus-sam-popper-new-gm/AVPMQK7TJND4LHWK5RC6GSKGHE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:10 AM",
-     "headline": "LIVE: Cincinnati Zoo hosts celebration of life for Fiona the hippo",
-     "summary": "The Cincinnati Zoo and Botanical Garden is hosting a celebration of life for Fiona on Saturday. The beloved hippo died on Nov. 19 after ingesting a zoo visitor’s hat that accidentally entered her habitat.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "LIVE: Cincinnati Zoo hosts celebration of life for Fiona the hippo",
-       "url": "https://www.wbtv.com/2026/12/05/cincinnati-zoo-hosts-celebration-life-fiona-hippo/",
        "bias": 0
       }
      ]
