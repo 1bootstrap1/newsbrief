@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-05T22:52:59Z",
+ "generated_at": "2026-12-05T22:55:27Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -110,20 +108,6 @@
        "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
        "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:38 PM",
-     "headline": "How Google Maps is failing Palestinians",
-     "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "How Google Maps is failing Palestinians",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -249,6 +233,20 @@
        "outlet": "Al Jazeera",
        "title": "Iran’s national identity in the face of the US-Israeli War",
        "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "3:52 PM",
+     "headline": "Man United fans block team bus, delaying Coventry match",
+     "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Man United fans block team bus, delaying Coventry match",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -413,6 +411,20 @@
     },
     {
      "date": "2026-12-05",
+     "time": "5:42 PM",
+     "headline": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
+     "summary": "Retired Sgt. Alonzo Lunsford, who was shot seven times by gunman Nidal Hasan during the 2009 Fort Hood shooting but survived his wounds, and his son Alonzo Lunsford III, gave statements at a press conference following Hasan's execution on Saturday.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
+       "url": "https://www.cbsnews.com/video/watch-soldier-shot-7-times-at-fort-hood-and-his-son-give-statement-after-gunmans-execution/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "time": "5:40 PM",
      "headline": "Watch: Fort Hood victim's sister offers condolences to gunman's family after execution",
      "summary": "Donna Waddle, sister to Lieutenant Colonel Juanita Warman, who was killed in the 2009 Fort Hood shooting, offered condolences to the gunman's family following his execution by firing squad on Saturday during a press conference in which she spoke with her…",
@@ -505,20 +517,6 @@
        "outlet": "CBS News",
        "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
        "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "2:35 PM",
-     "headline": "12/5: CBS Saturday Morning",
-     "summary": "Lawmakers question Nvidia CEO Jensen Huang. Plus, a Pearl Harbor survivor remembers the fateful attack, nearly 85 years later. All this and more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "12/5: CBS Saturday Morning",
-       "url": "https://www.cbsnews.com/video/120526-cbs-saturday-morning/",
        "bias": 0
       }
      ]
@@ -753,6 +751,34 @@
    "items": [
     {
      "date": "2026-12-05",
+     "time": "5:48 PM",
+     "headline": "Stand-in Kopylov beats Adesanya with two days' notice",
+     "summary": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Stand-in Kopylov beats Adesanya with two days' notice",
+       "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "5:46 PM",
+     "headline": "Calvert-Lewin double sees Leeds overcome Ipswich",
+     "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "time": "5:45 PM",
      "headline": "Hull end Bournemouth's unbeaten run with ruthless away victory",
      "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
@@ -795,168 +821,140 @@
     },
     {
      "date": "2026-12-05",
-     "time": "5:31 PM",
-     "headline": "Man Utd claim first win under Pochettino against Coventry",
-     "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Man Utd claim first win under Pochettino against Coventry",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:30 PM",
-     "headline": "David Benavidez vs. Michal Cieslak fight predictions, undercard, odds, start time for title showdown",
-     "summary": "The unified cruiserweight champion looks to add another jewel to his collection on Saturday night in Arizona",
+     "time": "5:37 PM",
+     "headline": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
+     "summary": "The Johnnies won a close call, and in doing so, reaffirmed their status as a top-10 program in college basketball",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "David Benavidez vs. Michal Cieslak fight predictions, undercard, odds, start time for title showdown",
-       "url": "https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/",
+       "title": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
+       "url": "https://www.cbssports.com/college-basketball/news/st-johns-arizona-first-nonconference-victory-vs-ranked-team-rick-pitino/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "5:03 PM",
-     "headline": "Newport beat Rochdale in five-goal thriller",
-     "summary": "Newport book their place in the FA Cup third round for the first time since the 2023-24 season as an extra-time goal from Matty Jacob secured victory at Rochdale.",
+     "time": "5:36 PM",
+     "headline": "LSU's Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
+     "summary": "LSU men's basketball coach Will Wade will serve a three-game suspension that includes games against Louisiana-Lafayette, South Carolina and Alabama.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Newport beat Rochdale in five-goal thriller",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "LSU's Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695777/lsu-wade-serve-3-game-ban-vs-south-carolina-alabama",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "5:02 PM",
-     "headline": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
-     "summary": "The Demon Deacons snuffed out a Miami fake field goal attempt in the fourth quarter, propelling them to an upset in Charlotte",
+     "time": "5:36 PM",
+     "headline": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzu-Diribe as DCs",
+     "summary": "Florida State has hired Ohio State assistant Matt Guerreri as defensive coordinator and Dallas Cowboys assistant Chidera Uzu-Diribe as co-defensive coordinator.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
-       "url": "https://www.cbssports.com/college-football/news/mario-cristobal-fake-field-goal-miami-wake-forest-acc-championship-game/",
+       "outlet": "ESPN",
+       "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzu-Diribe as DCs",
+       "url": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "5:00 PM",
-     "headline": "LSU coach Will Wade confirms three-game suspension after agreement with SEC in RJ Luis Jr. controversy",
-     "summary": "Wade won't coach vs. Louisiana and LSU's first two SEC games",
+     "time": "5:36 PM",
+     "headline": "St. John's locks down No. 6 Arizona for elusive nonconference win",
+     "summary": "St. John's beat No. 6 Arizona 64-62 on Saturday for its first win over a ranked nonconference team since Rick Pitino took over in 2023.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "LSU coach Will Wade confirms three-game suspension after agreement with SEC in RJ Luis Jr. controversy",
-       "url": "https://www.cbssports.com/college-basketball/news/lsu-coach-will-wade-three-game-suspension-sec-rj-luis-jr-controversy/",
+       "outlet": "ESPN",
+       "title": "St. John's locks down No. 6 Arizona for elusive nonconference win",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695387/st-john-beats-no-6-arizona-elusive-nonconference-win",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:58 PM",
-     "headline": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-     "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
+     "time": "5:36 PM",
+     "headline": "Sources: Warriors expect Curry back vs. Pels on Monday",
+     "summary": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Sources: Warriors expect Curry back vs. Pels on Monday",
+       "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:55 PM",
-     "headline": "Foden might leave Man City - Sunday's gossip",
-     "summary": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
+     "time": "5:36 PM",
+     "headline": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
+     "summary": "Wake Forest took advantage of a failed fake field goal attempt by Miami to beat the Hurricanes 34-31 and win the ACC championship on Saturday for a berth in the College Football Playoff.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Foden might leave Man City - Sunday's gossip",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
+       "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:32 PM",
-     "headline": "Kansas coach Bill Self undergoes heart procedure, will miss rivalry game against Missouri",
-     "summary": "Jayhawks assistant coach Jacque Vaughn will serve as the acting head coach against the Tigers",
+     "time": "5:36 PM",
+     "headline": "Source: Seahawks rookie RB Price tore ACL in practice",
+     "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Kansas coach Bill Self undergoes heart procedure, will miss rivalry game against Missouri",
-       "url": "https://www.cbssports.com/college-basketball/news/kansas-coach-bill-self-heart-procedure/",
+       "outlet": "ESPN",
+       "title": "Source: Seahawks rookie RB Price tore ACL in practice",
+       "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:29 PM",
-     "headline": "Chesterfield ease past Cheltenham to progress in the FA Cup",
-     "summary": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
+     "time": "5:36 PM",
+     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+     "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Chesterfield ease past Cheltenham to progress in the FA Cup",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+       "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:29 PM",
-     "headline": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
-     "summary": "Shough hurt his shoulder in Week 12, and the NFL claims he took a knee to delay the game instead of leaving the field",
+     "time": "5:36 PM",
+     "headline": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
+     "summary": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
-       "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/",
+       "outlet": "ESPN",
+       "title": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-05",
-     "time": "4:15 PM",
-     "headline": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
-     "summary": "Plus-money value on Kyle Monangai and Nico Collins headlines a five-pick slate featuring stormy weather angles and red-zone workhorses",
+     "time": "5:36 PM",
+     "headline": "🔮 Predictions for NFL Week 13: What to expect from Parsons, Allen, more",
+     "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-titans-tony-pollard-bears-packers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:14 PM",
-     "headline": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
-     "summary": "Price was drafted No. 32 overall in April's draft",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
-       "url": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
+       "outlet": "ESPN",
+       "title": "🔮 Predictions for NFL Week 13: What to expect from Parsons, Allen, more",
+       "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
        "bias": 0
       }
      ]
