@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:55:59Z",
+ "generated_at": "2026-12-06T16:58:28Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -687,6 +687,20 @@
    "items": [
     {
      "date": "2026-12-06",
+     "time": "11:57 AM",
+     "headline": "Crossmaglen beat Scotstown to end Ulster wait",
+     "summary": "Crossmaglen end an 11-year wait for a provincial title as they beat Scotstown 2-18 to 1-18 in a thrilling Ulster Club Football final at Breffni Park.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Crossmaglen beat Scotstown to end Ulster wait",
+       "url": "https://www.bbc.co.uk/sport/articles/cqly4rl10174o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "time": "11:53 AM",
      "headline": "Week 13 Fantasy football injury update: Tee Higgins ruled out, Malik Nabers to start",
      "summary": "Brock Purdy regains must-start status, while Saquon Barkley's return comes with risk and Joe Burrow remains questionable",
@@ -877,20 +891,6 @@
        "outlet": "CBS Sports",
        "title": "Self-learning AI releases NFL picks, score predictions for every Week 13 game",
        "url": "https://www.cbssports.com/betting/news/nfl-picks-ai-score-predictions-projections-best-bets-week-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "11:15 AM",
-     "headline": "FINAL Week 13 Fantasy Football rankings update",
-     "summary": "Week 13 is here!",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "FINAL Week 13 Fantasy Football rankings update",
-       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
