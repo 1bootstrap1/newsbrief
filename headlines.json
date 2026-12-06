@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:57:49Z",
+ "generated_at": "2026-12-06T16:55:59Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,27 +15,199 @@
    "items": [
     {
      "date": "2026-12-06",
-     "time": "6:27 AM",
-     "headline": "Mariella Frostrup denies racism claims after I’m A Celebrity Row",
-     "summary": "Broadcaster says anyone who thinks she is racist is very misguided after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is a racist is very misguided after hundreds of complaints over her calling the presenter AJ Odudu…",
+     "time": "9:55 AM",
+     "headline": "Hamas military chief killed in overnight Gaza strike",
+     "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
      "sources": [
       {
-       "outlet": "The Guardian",
-       "title": "Mariella Frostrup denies racism claims after I’m A Celebrity Row",
-       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+       "outlet": "NPR World",
+       "title": "Israeli strike kills Hamas military chief in Gaza",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+       "bias": -1
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Hamas military chief killed in overnight Gaza strike",
+       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "8:37 AM",
+     "headline": "Surfer dies in suspected shark attack in southeastern Australia, officials say",
+     "summary": "A surfer has been killed in a suspected shark attack on a beach in southeastern Australia.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Surfer dies in suspected shark attack in southeastern Australia, officials say",
+       "url": "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/",
+       "bias": 0
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Surfer dies in shark attack in eastern Australia",
+       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "8:04 AM",
+     "headline": "One year on from Bondi Beach shooting, Australia remembers",
+     "summary": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "One year on from Bondi Beach shooting, Australia remembers",
+       "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Australia remembers Bondi shooting victims, almost one year on",
+       "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "6:20 AM",
-     "headline": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-     "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator, Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek…",
+     "time": "11:40 AM",
+     "headline": "Iran’s ski resort where you can hit the slopes before work",
+     "summary": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran’s ski resort where you can hit the slopes before work",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:35 AM",
+     "headline": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+     "summary": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:31 AM",
+     "headline": "One killed, 28 wounded in Somalia clashes",
+     "summary": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "One killed, 28 wounded in Somalia clashes",
+       "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:30 AM",
+     "headline": "Targeted ‘neighbourhood recovery teams’ in England would stop billions of pounds being wasted, says report",
+     "summary": "Intensive support tackling the intertwined challenges faced by 258 underserved communities would pay for itself, a commission backed by Labour MPs finds Labour risks wasting billions of pounds of additional spending on public services unless it intervenes to…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+       "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions of pounds being wasted, says report",
+       "url": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:08 AM",
+     "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:06 AM",
+     "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+     "summary": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Jerusalem Daily: Eisenkot poised to announce government",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:49 AM",
+     "headline": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+     "summary": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+       "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:40 AM",
+     "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+     "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+       "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:39 AM",
+     "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+     "summary": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:34 AM",
+     "headline": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+     "summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms success New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
        "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
        "bias": -1
       }
@@ -43,183 +215,29 @@
     },
     {
      "date": "2026-12-06",
-     "time": "6:01 AM",
-     "headline": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-     "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "6:00 AM",
-     "headline": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
-     "summary": "Heather Jones says Robert Sullivan paid her to keep silent about sexual relationship that started when she was 17 A former Alabama priest who was forced to resign from the Roman Catholic clergy – after a woman accused him of predatory behavior when she was a…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
-       "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:53 AM",
-     "headline": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
-     "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
-       "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:52 AM",
-     "headline": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-     "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-       "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:51 AM",
-     "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-     "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-       "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:50 AM",
-     "headline": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
-     "summary": "Senior party figure distances himself from colleague Zia Yusuf’s remark that he would deny duchess entry to Britain Robert Jenrick has distanced himself from comments by his Reform UK colleague Zia Yusuf, who said over the weekend that he would ban the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
-       "url": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:30 AM",
-     "headline": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-     "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-       "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:25 AM",
-     "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-     "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-       "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:23 AM",
-     "headline": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-     "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:02 AM",
-     "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
-     "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
+     "time": "10:30 AM",
+     "headline": "Nature: Tarsiers in Indonesia",
+     "summary": "We leave you this Sunday in Indonesia, on the hunt for Tarsiers, a tiny primate native to islands in Southeast Asia. Videographer: Mauricio Handler.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Iran's oil exports will dry out by the end of the year, CIA says",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+       "title": "Nature: Tarsiers in Indonesia",
+       "url": "https://www.cbsnews.com/video/nature-tarsiers-in-indonesia/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
-     "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40bn to restore the Palace of Westminster this week, warning…",
+     "time": "10:27 AM",
+     "headline": "Photos of the week",
+     "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Nov. 29-Dec. 5, 2026.",
      "sources": [
       {
-       "outlet": "The Guardian",
-       "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "4:54 AM",
-     "headline": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-     "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-       "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "4:43 AM",
-     "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-     "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-       "bias": -1
+       "outlet": "CBS News",
+       "title": "Photos of the week",
+       "url": "https://www.cbsnews.com/video/photos-of-the-week-120626/",
+       "bias": 0
       }
      ]
     }
@@ -231,13 +249,33 @@
    "items": [
     {
      "date": "2026-12-06",
-     "time": "6:42 AM",
-     "headline": "Chuck Schumer will not run for reelection in 2028",
-     "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"it's time to pass the torch.\"",
+     "time": "10:45 AM",
+     "headline": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+     "summary": "Nafiz Sobaih was the third leader of Hamas' military wing killed by Israel since the militant group's longtime leader, Yahya Sinwar, was struck in October 2024.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+       "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "Israeli strike kills Hamas military chief in Gaza",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:35 AM",
+     "headline": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
+     "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Chuck Schumer will not run for reelection in 2028",
+       "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
        "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
        "bias": 0
       }
@@ -245,196 +283,182 @@
     },
     {
      "date": "2026-12-06",
-     "time": "6:18 AM",
-     "headline": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
-     "summary": "Senate Democratic Leader Chuck Schumer will announce Sunday he won't seek re-election in 2028, ending a nearly half-century career on Capitol Hill.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
-       "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "6:00 AM",
-     "headline": "Jensen Huang's affair ignited DC firestorm. But who is the Chinese exec at the heart of Nvidia's spy scandal?",
-     "summary": "Jensen Huang told Congress he never suspected Alice Huang of being a Chinese intelligence asset, as investigators probe Megaspeed over chip exports.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Jensen Huang's affair ignited DC firestorm. But who is the Chinese exec at the heart of Nvidia's spy scandal?",
-       "url": "https://www.foxnews.com/politics/jensen-huangs-affair-ignited-dc-firestorm-who-chinese-exec-heart-nvidias-spy-scandal",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:47 AM",
-     "headline": "Chuck Schumer says he will not seek re-election in 2028",
-     "summary": "Chuck Schumer, the Senate majority leader-designate, will retire and not seek re-election in 2028, a spokesperson confirmed to NBC News on Sunday.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Chuck Schumer says he will not seek re-election in 2028",
-       "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:27 AM",
-     "headline": "There is a name for the fatigue people of color feel over race relations in the US",
-     "summary": "A Target ad featuring a controversial Halloween costume earlier this year sparked discussions about racial insensitivity and the exhaustion that people feel over it",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "There is a name for the fatigue people of color feel over race relations in the US",
-       "url": "https://abcnews.com/US/wireStory/fatigue-people-color-feel-race-relations-us-138700299",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:02 AM",
-     "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
-     "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
+     "time": "11:24 AM",
+     "headline": "Multiple tornados reported as storm system pushes across South",
+     "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Iran's oil exports will dry out by the end of the year, CIA says",
-       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+       "title": "Multiple tornados reported as storm system pushes across South",
+       "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
-     "summary": "Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backlash.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
-       "url": "https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
-     "summary": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
-       "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-     "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-       "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-     "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-       "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "4:20 AM",
-     "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
-     "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-       "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "4:00 AM",
-     "headline": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
-     "summary": "Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the American people.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
-       "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "3:53 AM",
-     "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-     "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-       "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "2:05 AM",
-     "headline": "\"48 Hours\" show schedule",
-     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "time": "11:23 AM",
+     "headline": "\"There will never be another\": Dems praise Schumer upon retirement",
+     "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in elected office.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "\"48 Hours\" show schedule",
-       "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+       "title": "\"There will never be another\": Dems praise Schumer upon retirement",
+       "url": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "2:05 AM",
-     "headline": "Who pulled the trigger in North Carolina firefighter's shooting death?",
-     "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an investigation, authorities say the evidence pointed in another direction.",
+     "time": "11:18 AM",
+     "headline": "Tornado damages Arkansas city as dangerous storm system pushes across South",
+     "summary": "Multiple tornadoes were reported in Arkansas, Louisiana and Mississippi on Sunday morning as a dangerous storm system continued to push across the country, according to the National Weather Service.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Tornado damages Arkansas city as dangerous storm system pushes across South",
+       "url": "https://www.nbcnews.com/weather/tornadoes/tornado-damages-arkansas-city-rcna613088",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:17 AM",
+     "headline": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
+     "summary": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
+       "url": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:15 AM",
+     "headline": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+     "summary": "The following is the full transcript of the interview with Reps. Brian Fitzpatrick, Republican of Pennsylvania, Michael McCaul, Republican of Texas, Don Bacon, Republican of Nebraska, and Mike Turner, Republican of Ohio, a portion of which aired on \"Face the…",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
-       "url": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
+       "title": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+       "url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:12 AM",
+     "headline": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
+     "summary": "Actor Marlyne Barrett, known for her roles in “Chicago Med” and “The Wire,” died Saturday at the age of 48 following a “brief illness,” according to a statement from Wolf Entertainment.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
+       "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:07 AM",
+     "headline": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+     "summary": "The following is the transcript of the interview with Attorney General Todd Blanche that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+       "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:38 AM",
+     "headline": "‘Sen. AOC’: Schumer retirement avoids a brewing 2028 challenge",
+     "summary": "Rep. Alexandria Ocasio-Cortez has the right of first refusal for the now-open New York Senate seat, more than a dozen Democrats told POLITICO.",
+     "sources": [
+      {
+       "outlet": "Politico",
+       "title": "‘Sen. AOC’: Schumer retirement avoids a brewing 2028 challenge",
+       "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:32 AM",
+     "headline": "This week on \"Sunday Morning\" (Dec. 6)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "This week on \"Sunday Morning\" (Dec. 6)",
+       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:30 AM",
+     "headline": "Nature: Tarsiers in Indonesia",
+     "summary": "We leave you this Sunday in Indonesia, on the hunt for Tarsiers, a tiny primate native to islands in Southeast Asia. Videographer: Mauricio Handler.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Nature: Tarsiers in Indonesia",
+       "url": "https://www.cbsnews.com/video/nature-tarsiers-in-indonesia/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:27 AM",
+     "headline": "Photos of the week",
+     "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Nov. 29-Dec. 5, 2026.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Photos of the week",
+       "url": "https://www.cbsnews.com/video/photos-of-the-week-120626/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:25 AM",
+     "headline": "RFK Jr.'s rhetoric and the expanding measles outbreak",
+     "summary": "As HHS Secretary, RFK Jr. is sending mixed messages, recommending the measles vaccine in the midst of an outbreak, while also suggesting a connection exists between vaccines and autism, despite decades of research finding no such link.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "RFK Jr.'s rhetoric and the expanding measles outbreak",
+       "url": "https://www.cbsnews.com/news/rfk-jr-s-rhetoric-and-the-expanding-measles-outbreak/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:18 AM",
+     "headline": "New book recommendations from The Reader and \"Sunday Morning\"",
+     "summary": "Washington Monthly's online resource for book lovers offers recommendations on new releases by some of the world's top writers.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "New book recommendations from The Reader and \"Sunday Morning\"",
+       "url": "https://www.cbsnews.com/news/new-book-recommendations-from-the-reader-fall-2026/",
        "bias": 0
       }
      ]
@@ -445,6 +469,174 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-06",
+     "time": "11:33 AM",
+     "headline": "South Carolina man charged for driving under influence in deadly crash, police say",
+     "summary": "Police said Tillman was driving a pickup trick while intoxicated when he crashed into another car",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "South Carolina man charged for driving under influence in deadly crash, police say",
+       "url": "https://www.wbtv.com/2026/12/06/man-charged-driving-under-influence-after-deadly-lancaster-crash-police-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:00 AM",
+     "headline": "Cheesecake Factory in Concord set to open on Dec. 8",
+     "summary": "The new Cheesecake Factory in Concord is getting ready to open its doors.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Cheesecake Factory in Concord set to open on Dec. 8",
+       "url": "https://www.wsoctv.com/news/local/cheesecake-factory-concord-set-open-dec-8/5UE6ZC2N5NB2FM54LCLYOVZBFI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:51 AM",
+     "headline": "AI is making it easier to scam holiday shoppers. 5 things to look out for.",
+     "summary": "Shopping scams are known to jump during the holidays as cybercriminals take advantage of all the promotional noise.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "AI is making it easier to scam holiday shoppers. 5 things to look out for.",
+       "url": "https://www.wbtv.com/2026/12/06/ai-is-making-it-easier-scam-holiday-shoppers-5-things-look-out/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:40 AM",
+     "headline": "From dense fog to possible damaging winds: Weather roller coaster on day of historic Charlotte FC game",
+     "summary": "Fog could linger Sunday creating a misty backdrop for the historic match-off game.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "From dense fog to possible damaging winds: Weather roller coaster on day of historic Charlotte FC game",
+       "url": "https://www.wbtv.com/2026/12/05/tracking-potentially-severe-weather-following-dense-fog-charlotte-region/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "10:28 AM",
+     "headline": "CMPD’s Explorers Christmas Project receives toy donations from QuikTrip",
+     "summary": "CMPD says they had another incredible event for its Explorers Christmas Project.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMPD’s Explorers Christmas Project receives toy donations from QuikTrip",
+       "url": "https://www.wsoctv.com/news/local/cmpd-explorers-christmas-project-receives-toy-donations-quiktrip/4LEGELGWQVBDBLUPMM4INL2VCY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "9:23 AM",
+     "headline": "Augason Farms Vegetable Medley recalled nationwide for undeclared wheat",
+     "summary": "More than 2,000 cans of a dehydrated vegetable medley mix were recalled nationwide because they may contain wheat.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Augason Farms Vegetable Medley recalled nationwide for undeclared wheat",
+       "url": "https://www.wsoctv.com/news/local/augason-farms-vegetable-medley-recalled-nationwide-undeclared-wheat/GRDL4CLAOJHU5OW4SQTXLK27FU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "8:38 AM",
+     "headline": "Texas Roadhouse opens doors on new Steele Creek restaurant",
+     "summary": "Texas Roadhouse has added a sixth Charlotte-area restaurant, this time in Steele Creek.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Texas Roadhouse opens doors on new Steele Creek restaurant",
+       "url": "https://www.wsoctv.com/news/local/texas-roadhouse-opens-doors-new-steele-creek-restaurant/N3MGXS5A35GE7LZ42DK2O5RCDE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "8:06 AM",
+     "headline": "Senate Democratic leader Chuck Schumer won’t run in 2028",
+     "summary": "New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, will not seek reelection in 2028",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Senate Democratic leader Chuck Schumer won’t run in 2028",
+       "url": "https://www.wsoctv.com/news/local/senate-democratic-leader-chuck-schumer-wont-run-2028/BOGGJ7ZKKFBUHDQPKH7L5FJU2Y/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "7:55 AM",
+     "headline": "ACC commissioner pledges Charlotte commitment as football title game ends",
+     "summary": "This weekend marks the end of the ACC Football Championship Game, but the conference and its hometown are enjoying a celebratory farewell.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "ACC commissioner pledges Charlotte commitment as football title game ends",
+       "url": "https://www.wsoctv.com/news/local/acc-commissioner-pledges-charlotte-commitment-football-title-game-ends/5QORE7RIOBGVBNIIJNVZSOLKLE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "7:26 AM",
+     "headline": "First Alert: Damaging wind gusts possible as storms move into Carolinas Sunday night",
+     "summary": "Damaging wind gusts will be possible with storms Sunday night",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "First Alert: Damaging wind gusts possible as storms move into Carolinas Sunday night",
+       "url": "https://www.wbtv.com/2026/12/06/first-alert-damaging-wind-gusts-possible-storms-move-into-carolinas-sunday-night/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "7:10 AM",
+     "headline": "Some Americans selling old items to help pay for Christmas presents",
+     "summary": "More Americans are turning to their own closets and selling items to help pay for Christmas gifts and experiences this holiday season.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Some Americans selling old items to help pay for Christmas presents",
+       "url": "https://www.wsoctv.com/news/local/some-americans-selling-old-items-help-pay-christmas-presents/X2P454NNENE2XK4ECR5LGFHWXE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "7:02 AM",
+     "headline": "FORECAST: Dense fog advisory before a threat of severe storms tonight",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Dense fog advisory before a threat of severe storms tonight",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-dense-fog-advisory-before-threat-severe-storms-tonight/FECPKVIRU5GQXKKEH6NLM7SFWM/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-06",
      "time": "6:00 AM",
@@ -486,180 +678,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "1:23 PM",
-     "headline": "Monroe police sergeant placed on leave after hit-and-run crash, officials say",
-     "summary": "A Monroe Police Department sergeant has been placed on administrative leave following a Friday night hit-and-run crash near Unionville-Brief Road and N.C. 218.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Monroe police sergeant placed on leave after hit-and-run crash, officials say",
-       "url": "https://www.wbtv.com/2026/12/05/monroe-police-sergeant-placed-leave-after-hit-and-run-crash-officials-say/",
-       "bias": 0
-      },
-      {
-       "outlet": "WSOC",
-       "title": "Monroe police sergeant placed on administrative leave after hit-and-run",
-       "url": "https://www.wsoctv.com/news/local/monroe-officer-placed-administrative-leave-after-hit-and-run/45564RZ35BHFHE53WMQ7HYP7UE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:29 PM",
-     "headline": "One hurt following apartment fire in west Charlotte",
-     "summary": "One person was hurt in an apartment fire in west Charlotte Saturday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "One hurt following apartment fire in west Charlotte",
-       "url": "https://www.wsoctv.com/news/local/one-hurt-following-apartment-fire-west-charlotte/WJSQ732S2NFVJNLE43SI24MM7M/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "9:54 PM",
-     "headline": "Lost stuffed animal goes viral doing ‘jobs’ at airport",
-     "summary": "A lost stuffed animal turned airport employee went viral on Facebook.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Lost stuffed animal goes viral doing ‘jobs’ at airport",
-       "url": "https://www.wbtv.com/2026/12/06/lost-stuffed-animal-goes-viral-doing-jobs-airport/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "9:52 PM",
-     "headline": "Pedestrian struck, killed by vehicle in Newton",
-     "summary": "A pedestrian was hit and killed in Newton Saturday afternoon.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Pedestrian struck, killed by vehicle in Newton",
-       "url": "https://www.wsoctv.com/news/local/pedestrian-struck-killed-by-vehicle-newton/V3IWTGLCXFFAHOR47DICU55FCY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "8:29 PM",
-     "headline": "First Alert: Tracking dense fog plus rain and storms for Sunday",
-     "summary": "Damaging wind gusts will be possible with storms Sunday night",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "First Alert: Tracking dense fog plus rain and storms for Sunday",
-       "url": "https://www.wbtv.com/2026/12/05/warm-saturday-ahead-potentially-severe-sunday-storms-carolinas/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "7:59 PM",
-     "headline": "FORECAST: Strong storms arrive overnight Sunday into Monday",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "FORECAST: Strong storms arrive overnight Sunday into Monday",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-strong-storms-arrive-overnight-sunday-into-monday/OLBEBITWZBA7DHKCVBBYIBQXFI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "7:14 PM",
-     "headline": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
-     "summary": "It's the first ACC championship for the Demon Deacons since 2006.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
-       "url": "https://www.wbtv.com/2026/12/06/gio-lopez-no-7-wake-forest-battle-back-beat-no-4-miami-34-31-acc-title-cfp-berth/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:43 PM",
-     "headline": "ICE says college football player was released after arrest",
-     "summary": "Makhete Gueye, an offensive lineman for the Bears, is originally from Senegal.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "ICE says college football player was released after arrest",
-       "url": "https://www.wbtv.com/2026/12/05/ice-says-college-football-player-was-released-after-arrest/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:33 PM",
-     "headline": "U.S. Army executes former Maj. Nidal Hassan by firing squad",
-     "summary": "Nidal Hasan, the former Army major convicted of killing 13 people during a 2009 mass shooting at Fort Hood, Texas, was executed by firing squad Saturday.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "U.S. Army executes former Maj. Nidal Hassan by firing squad",
-       "url": "https://www.wbtv.com/2026/12/05/us-army-executes-former-maj-nidal-hassan-by-firing-squad/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:30 PM",
-     "headline": "Man out on bond for pending murder charge arrested for trafficking meth in Union County",
-     "summary": "A man who was out on bond for a pending murder charge was arrested for trafficking methamphetamine in Union County.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Man out on bond for pending murder charge arrested for trafficking meth in Union County",
-       "url": "https://www.wsoctv.com/news/local/man-out-bond-pending-murder-charge-arrested-trafficking-meth-union-county/FGBHWFISEVGX5EU3XBXNKLGQ3Y/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:57 PM",
-     "headline": "K9 Responder Foundation puppies looking for forever homes this holiday season",
-     "summary": "Foundation trains dogs to support veterans and first responders",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "K9 Responder Foundation puppies looking for forever homes this holiday season",
-       "url": "https://www.wbtv.com/2026/12/05/k9-responder-foundation-puppies-looking-forever-homes-this-holiday-season/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:12 PM",
-     "headline": "Man hospitalized after he says he was shot 7 times while leaving a bar",
-     "summary": "An Ohio man is recovering after he says he was shot seven times while leaving a bar.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man hospitalized after he says he was shot 7 times while leaving a bar",
-       "url": "https://www.wbtv.com/2026/12/05/man-hospitalized-after-he-says-he-was-shot-7-times-while-leaving-bar/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -669,210 +687,210 @@
    "items": [
     {
      "date": "2026-12-06",
-     "time": "6:45 AM",
-     "headline": "Jaguars vs. Bears odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for NFL Week 13 matchup",
-     "summary": "Here's a look at the top trading markets available at Kalshi as the Bears host the Jaguars as part of NFL Week 13 on Sunday",
+     "time": "11:53 AM",
+     "headline": "Week 13 Fantasy football injury update: Tee Higgins ruled out, Malik Nabers to start",
+     "summary": "Brock Purdy regains must-start status, while Saquon Barkley's return comes with risk and Joe Burrow remains questionable",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Jaguars vs. Bears odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for NFL Week 13 matchup",
-       "url": "https://www.cbssports.com/prediction/news/jaguars-vs-bears-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-nfl-week-13-matchup/",
+       "title": "Week 13 Fantasy football injury update: Tee Higgins ruled out, Malik Nabers to start",
+       "url": "https://www.cbssports.com/fantasy/football/news/week-13-fantasy-football-injury-update-tee-higgins-out/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "6:31 AM",
-     "headline": "What does missing World Cup mean for women's football in Scotland?",
-     "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "What does missing World Cup mean for women's football in Scotland?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:51 AM",
-     "headline": "McIlroy considers taking break after 2027 Ryder Cup",
-     "summary": "Rory McIlroy says \"disappearing for a few months sounds like a nice thing to do\" after the Ryder Cup next September, if the year goes well.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "McIlroy considers taking break after 2027 Ryder Cup",
-       "url": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:31 AM",
-     "headline": "Ireland's Dunne makes history with Formula 2 title",
-     "summary": "Alex Dunne makes history as he becomes the first Irish driver to win the Formula 2 title with a podium in the feature race in Abu Dhabi.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Ireland's Dunne makes history with Formula 2 title",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "5:30 AM",
-     "headline": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
-     "summary": "Here's everything bettors need to know for Panthers vs. Vikings in NFL Week 13",
+     "time": "11:51 AM",
+     "headline": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers-Vikings, Texans-Steelers, NFL Week 13 predictions",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
-       "url": "https://www.cbssports.com/betting/news/panthers-vs-vikings-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
+       "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers-Vikings, Texans-Steelers, NFL Week 13 predictions",
+       "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-vikings-panthers-texans-steelers-nfl-week-13-predictions/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
-     "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
+     "time": "11:51 AM",
+     "headline": "SportsLine Newsletter December 6, 2026",
+     "summary": "Sunday Betting Guide: Everything you need for Week 13 of NFL action",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
-       "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/",
+       "title": "SportsLine Newsletter December 6, 2026",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "5:00 AM",
-     "headline": "Tongue ruled out of South Africa tour",
-     "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+     "time": "11:44 AM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Browns-Bengals, Patriots-Bills, Steelers-Texans, NFL",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on all of Sunday's NFL Week 13 action",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Tongue ruled out of South Africa tour",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Browns-Bengals, Patriots-Bills, Steelers-Texans, NFL",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-score-55-bonus-browns-bengals-patriots-bills-steelers-texans-nfl/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "4:32 AM",
-     "headline": "Who has qualified for 2027 Women's World Cup?",
-     "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+     "time": "11:40 AM",
+     "headline": "Lions vs. Falcons odds, NFL Week 13 picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday",
+     "summary": "Here's a closer look at the top trading markets available at Kalshi for Detroit vs. Atlanta as part of NFL Week 13 on Sunday",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Who has qualified for 2027 Women's World Cup?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Lions vs. Falcons odds, NFL Week 13 picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday",
+       "url": "https://www.cbssports.com/prediction/news/lions-vs-falcons-odds-nfl-week-13-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-sunday/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "4:22 AM",
-     "headline": "Australia prepared for boos and Bancroft misses out",
-     "summary": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
+     "time": "11:40 AM",
+     "headline": "NFL Week 13 49ers vs. Giants odds, predictions: Use the Polymarket promo code CBSSPORTS to get a $25 bonus",
+     "summary": "Use the latest Polymarket promo code to make predictions for 49ers vs. Giants in NFL Week 13",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Australia prepared for boos and Bancroft misses out",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "NFL Week 13 49ers vs. Giants odds, predictions: Use the Polymarket promo code CBSSPORTS to get a $25 bonus",
+       "url": "https://www.cbssports.com/prediction/news/nfl-week-13-49ers-vs-giants-odds-predictions-use-the-polymarket-promo-code-cbssports-to-get-a-25-bonus/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "3:35 AM",
-     "headline": "Plymouth Parkway - a Middle East takeover without the millions",
-     "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+     "time": "11:38 AM",
+     "headline": "Kyle Whittingham buyout: How much it cost Michigan to move on from veteran coach after just one season",
+     "summary": "Michigan is on the hook for quite a bit of money after dumping Whittingham following just one season",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Plymouth Parkway - a Middle East takeover without the millions",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Kyle Whittingham buyout: How much it cost Michigan to move on from veteran coach after just one season",
+       "url": "https://www.cbssports.com/college-football/news/kyle-whittingham-michigan-buyout-contract-details-fired/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "3:22 AM",
-     "headline": "Wales feel the pain at someone else's party",
-     "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+     "time": "11:38 AM",
+     "headline": "Kyle Whittingham fired: Timeline of how Michigan's home-run hire turned into a disaster in a matter of months",
+     "summary": "Michigan's offensive struggles, rivalry embarrassments and costly staff moves doomed a celebrated coaching hire after only one season",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Wales feel the pain at someone else's party",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Kyle Whittingham fired: Timeline of how Michigan's home-run hire turned into a disaster in a matter of months",
+       "url": "https://www.cbssports.com/college-football/news/kyle-whittingham-michigan-coach-fired-timeline/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "3:16 AM",
-     "headline": "Brutal Benavidez takes WBC cruiserweight crown",
-     "summary": "The 27th knockout of an umblemished 33-fight career sees David Benavidez add the WBC cruiserweight title to his WBA and WBO belts.",
+     "time": "11:34 AM",
+     "headline": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme",
+     "summary": "Owner Sheikh Mansour was unaware of the disguised funding scheme at the center of Manchester City's 114-rule breach case, according to full Premier League findings that implicated senior executives, including Khaldoon al-Mubarak and Ferran Soriano",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Brutal Benavidez takes WBC cruiserweight crown",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86l307dx5o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme",
+       "url": "https://www.cbssports.com/soccer/news/manchester-city-charges-premier-league-report-says-khaldoon-al-mubarak-ferran-soriano-knew-of-funding-scheme/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "3:16 AM",
-     "headline": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-     "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
+     "time": "11:34 AM",
+     "headline": "College basketball rankings: UCLA moves into top 10 after overtime win vs. Gonzaga; Louisville slipping",
+     "summary": "The Bruins are No. 10 in Sunday's updated Top 25 And 1 rankings",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "College basketball rankings: UCLA moves into top 10 after overtime win vs. Gonzaga; Louisville slipping",
+       "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-top-25-and-1-ucla-gonzaga-louisville/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "2:49 AM",
-     "headline": "Fury v Joshua - all you need to know",
-     "summary": "All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.",
+     "time": "11:33 AM",
+     "headline": "Jaguars vs. Bears prediction, odds, time: 2026 NFL Week 13 picks from advanced model",
+     "summary": "SportsLine's model reveals its Jacksonville Jaguars vs. Chicago Bears best bets in Week 13",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Fury v Joshua - all you need to know",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Jaguars vs. Bears prediction, odds, time: 2026 NFL Week 13 picks from advanced model",
+       "url": "https://www.cbssports.com/betting/news/jaguars-bears-prediction-odds-game-time-2026-nfl-week-13-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "time": "1:57 AM",
-     "headline": "Who am I? Plus today's other quizzes",
-     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "time": "11:27 AM",
+     "headline": "Trump takes control of UK Championship final against Wu",
+     "summary": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Who am I? Plus today's other quizzes",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+       "title": "Trump takes control of UK Championship final against Wu",
+       "url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:25 AM",
+     "headline": "Bengals vs. Browns NFL Week 13 odds, picks, prediction, spread: Betting preview, best bets for Sunday",
+     "summary": "Here's everything bettors need to know for Bengals vs. Browns in NFL Week 13",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Bengals vs. Browns NFL Week 13 odds, picks, prediction, spread: Betting preview, best bets for Sunday",
+       "url": "https://www.cbssports.com/betting/news/bengals-vs-browns-nfl-week-13-odds-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:17 AM",
+     "headline": "Self-learning AI releases NFL picks, score predictions for every Week 13 game",
+     "summary": "SportsLine AI evaluated the Week 13 NFL odds and revealed its NFL score predictions and best NFL picks",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Self-learning AI releases NFL picks, score predictions for every Week 13 game",
+       "url": "https://www.cbssports.com/betting/news/nfl-picks-ai-score-predictions-projections-best-bets-week-13-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:15 AM",
+     "headline": "FINAL Week 13 Fantasy Football rankings update",
+     "summary": "Week 13 is here!",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "FINAL Week 13 Fantasy Football rankings update",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
