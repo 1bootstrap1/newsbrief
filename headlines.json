@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-05T22:55:27Z",
+ "generated_at": "2026-12-06T11:55:45Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -12,241 +14,211 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-05",
-     "time": "4:48 PM",
-     "headline": "US military executes Fort Hood attacker by firing squad",
-     "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in…",
+     "date": "2026-12-06",
+     "time": "6:27 AM",
+     "headline": "Mariella Frostrup denies racism claims after I’m A Celebrity Row",
+     "summary": "Broadcaster says anyone who thinks she is racist is very misguided after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is a racist is very misguided after hundreds of complaints over her calling the presenter AJ Odudu…",
      "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "US military executes Fort Hood attacker by firing squad",
-       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
       {
        "outlet": "The Guardian",
-       "title": "US executes Fort Hood shooter by military firing squad",
-       "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-       "bias": -1
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+       "title": "Mariella Frostrup denies racism claims after I’m A Celebrity Row",
+       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "4:46 PM",
-     "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+     "date": "2026-12-06",
+     "time": "6:20 AM",
+     "headline": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+     "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator, Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+       "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "6:01 AM",
+     "headline": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+     "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "6:00 AM",
+     "headline": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
+     "summary": "Heather Jones says Robert Sullivan paid her to keep silent about sexual relationship that started when she was 17 A former Alabama priest who was forced to resign from the Roman Catholic clergy – after a woman accused him of predatory behavior when she was a…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
+       "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:53 AM",
+     "headline": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+     "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+       "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:52 AM",
+     "headline": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+     "summary": "Sunday's meeting marks a significant thaw in relations between the two leaders.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-       "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+       "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+       "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
        "bias": -1
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:51 AM",
+     "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+     "sources": [
       {
        "outlet": "BBC News",
-       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+       "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "2:04 PM",
-     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "summary": "A U.S. F-16 pilot was rescued by a Saronic Corsair drone boat after crashing near the Strait of Hormuz, as officials say the cause remains unknown.",
+     "date": "2026-12-06",
+     "time": "5:50 AM",
+     "headline": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
+     "summary": "Senior party figure distances himself from colleague Zia Yusuf’s remark that he would deny duchess entry to Britain Robert Jenrick has distanced himself from comments by his Reform UK colleague Zia Yusuf, who said over the weekend that he would ban the…",
      "sources": [
       {
-       "outlet": "BBC News",
-       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "Fox News",
-       "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
-       "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
-       "bias": 1
+       "outlet": "The Guardian",
+       "title": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
+       "url": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "8:22 AM",
-     "headline": "26 people killed in tunnel road fire in China, state media reports",
-     "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+     "date": "2026-12-06",
+     "time": "5:30 AM",
+     "headline": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+     "summary": "Doctors back growing research showing potential links between the city's air pollution and birth complications.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+       "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:25 AM",
+     "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+     "summary": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+       "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:23 AM",
+     "headline": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+     "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:02 AM",
+     "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
+     "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "26 people killed in tunnel road fire in China, state media reports",
-       "url": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
-       "bias": 0
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Highway tunnel fire in China kills 26, state media reports",
-       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+       "title": "Iran's oil exports will dry out by the end of the year, CIA says",
+       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:49 PM",
-     "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-     "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-     "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a…",
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
+     "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40bn to restore the Palace of Westminster this week, warning…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-       "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+       "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:16 PM",
-     "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-     "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+     "date": "2026-12-06",
+     "time": "4:54 AM",
+     "headline": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+     "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-       "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+       "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+       "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:04 PM",
-     "headline": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-     "summary": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-       "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:02 PM",
-     "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:01 PM",
-     "headline": "Two men die during Channel crossing, taking toll to three in two days",
-     "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel over the last two days.",
+     "date": "2026-12-06",
+     "time": "4:43 AM",
+     "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+     "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Two men die during Channel crossing, taking toll to three in two days",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:44 PM",
-     "headline": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-     "summary": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-       "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:37 PM",
-     "headline": "Al Mayadeen correspondent struck by rubber bullets live on air",
-     "summary": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:27 PM",
-     "headline": "One Australian hostage killed by militants in Pakistan mine attack",
-     "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "One Australian hostage killed by militants in Pakistan mine attack",
+       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
        "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:11 PM",
-     "headline": "Iran’s national identity in the face of the US-Israeli War",
-     "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iran’s national identity in the face of the US-Israeli War",
-       "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:52 PM",
-     "headline": "Man United fans block team bus, delaying Coventry match",
-     "summary": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Man United fans block team bus, delaying Coventry match",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -258,265 +230,211 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-05",
-     "time": "5:01 PM",
-     "headline": "Trump names Mike Waltz as White House press secretary",
-     "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+     "date": "2026-12-06",
+     "time": "6:42 AM",
+     "headline": "Chuck Schumer will not run for reelection in 2028",
+     "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"it's time to pass the torch.\"",
      "sources": [
       {
-       "outlet": "NPR",
-       "title": "What you need to know about new White House press secretary Mike Waltz",
-       "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-       "bias": -1
-      },
-      {
        "outlet": "CBS News",
-       "title": "Trump names Mike Waltz as White House press secretary",
-       "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+       "title": "Chuck Schumer will not run for reelection in 2028",
+       "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
        "bias": 0
-      },
-      {
-       "outlet": "NBC News",
-       "title": "U.N. Ambassador Mike Waltz named as new White House press secretary",
-       "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
-       "bias": -1
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "6:18 AM",
+     "headline": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+     "summary": "Senate Democratic Leader Chuck Schumer will announce Sunday he won't seek re-election in 2028, ending a nearly half-century career on Capitol Hill.",
+     "sources": [
       {
        "outlet": "Fox News",
-       "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-       "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+       "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+       "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
        "bias": 1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:28 PM",
-     "headline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-     "summary": "Juan Proano, the CEO of the League of United Latin American Citizens, or LULAC, said 48-year-old Jose Marcos Izaguirre was on his way to paint a gym with a family crew when ICE agents stopped them.",
+     "date": "2026-12-06",
+     "time": "6:00 AM",
+     "headline": "Jensen Huang's affair ignited DC firestorm. But who is the Chinese exec at the heart of Nvidia's spy scandal?",
+     "summary": "Jensen Huang told Congress he never suspected Alice Huang of being a Chinese intelligence asset, as investigators probe Megaspeed over chip exports.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Jensen Huang's affair ignited DC firestorm. But who is the Chinese exec at the heart of Nvidia's spy scandal?",
+       "url": "https://www.foxnews.com/politics/jensen-huangs-affair-ignited-dc-firestorm-who-chinese-exec-heart-nvidias-spy-scandal",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:47 AM",
+     "headline": "Chuck Schumer says he will not seek re-election in 2028",
+     "summary": "Chuck Schumer, the Senate majority leader-designate, will retire and not seek re-election in 2028, a spokesperson confirmed to NBC News on Sunday.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
-       "url": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
+       "title": "Chuck Schumer says he will not seek re-election in 2028",
+       "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
        "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-       "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
-       "bias": 0
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:27 AM",
+     "headline": "There is a name for the fatigue people of color feel over race relations in the US",
+     "summary": "A Target ad featuring a controversial Halloween costume earlier this year sparked discussions about racial insensitivity and the exhaustion that people feel over it",
+     "sources": [
       {
        "outlet": "ABC News",
-       "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-       "url": "https://abcnews.com/US/wireStory/man-shot-ice-san-antonio-critical-stable-condition-138693105",
+       "title": "There is a name for the fatigue people of color feel over race relations in the US",
+       "url": "https://abcnews.com/US/wireStory/fatigue-people-color-feel-race-relations-us-138700299",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:15 PM",
-     "headline": "Fort Hood gunman Nidal Hasan executed by firing squad",
-     "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+     "date": "2026-12-06",
+     "time": "5:02 AM",
+     "headline": "Iran's oil exports will dry out by the end of the year, CIA says",
+     "summary": "CIA Director John Ratcliffe said the oil outside of the U.S. naval blockade will run out by the end of the year.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
-       "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
-       "bias": 0
-      },
-      {
-       "outlet": "NBC News",
-       "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
-       "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "12:13 PM",
-     "headline": "Trump renames California national forest after John Wayne days after airport removal",
-     "summary": "California's Orange County voted Tuesday to drop the movie star's name from its airport after discussing his past racist remarks. Trump had called the decision \"terrible\" and said he was looking into possible federal action.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:49 AM",
-     "headline": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-     "summary": "A federal judge has struck down a Trump administration policy that could lead to the detention of tens of thousands of refugees who are lawfully in the U.S. but have not yet received permanent residency",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-       "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-       "url": "https://abcnews.com/US/wireStory/judge-strikes-trump-administration-policy-allows-detention-refugees-138681454",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:07 AM",
-     "headline": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-     "summary": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-       "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
-       "url": "https://abcnews.com/US/wireStory/chinese-immigrant-chef-dies-after-nyc-subway-attack-138685919",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:49 PM",
-     "headline": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-     "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:42 PM",
-     "headline": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
-     "summary": "Retired Sgt. Alonzo Lunsford, who was shot seven times by gunman Nidal Hasan during the 2009 Fort Hood shooting but survived his wounds, and his son Alonzo Lunsford III, gave statements at a press conference following Hasan's execution on Saturday.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
-       "url": "https://www.cbsnews.com/video/watch-soldier-shot-7-times-at-fort-hood-and-his-son-give-statement-after-gunmans-execution/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:40 PM",
-     "headline": "Watch: Fort Hood victim's sister offers condolences to gunman's family after execution",
-     "summary": "Donna Waddle, sister to Lieutenant Colonel Juanita Warman, who was killed in the 2009 Fort Hood shooting, offered condolences to the gunman's family following his execution by firing squad on Saturday during a press conference in which she spoke with her…",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Watch: Fort Hood victim's sister offers condolences to gunman's family after execution",
-       "url": "https://www.cbsnews.com/video/watch-fort-hood-victims-sister-offers-condolences-to-gunmans-family-after-execution/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:04 PM",
-     "headline": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-     "summary": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-       "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:37 PM",
-     "headline": "Soldiers told to film multiple angles of Nidal Hassan execution",
-     "summary": "Defense Secretary Pete Hegseth plans to post an edited version of Fort Hood shooter Nidal Hasan's firing squad execution on social media.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Soldiers told to film multiple angles of Nidal Hassan execution",
-       "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:08 PM",
-     "headline": "Fort Hood gunman 'silent' during military execution, according to media witnesses",
-     "summary": "The U.S. military executed Fort Hood gunman Nidal Hasan by firing squad, with media witnesses describing Hasan's final moments. NBC News' Courtney Kube reports from Texas with the latest details following the historic execution.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Fort Hood gunman 'silent' during military execution, according to media witnesses",
-       "url": "https://www.nbcnews.com/now/video/fort-hood-gunman-silent-during-military-execution-according-to-media-witnesses-274719301998",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "4:03 PM",
-     "headline": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-     "summary": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-       "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:39 PM",
-     "headline": "This week on \"Sunday Morning\" (Dec. 6)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "This week on \"Sunday Morning\" (Dec. 6)",
-       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "2:49 PM",
-     "headline": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-     "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+       "title": "Iran's oil exports will dry out by the end of the year, CIA says",
        "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
+     "summary": "Peapack and Gladstone Mayor Mark Corigliano vetoed a council vote to lower flags to half-staff for National Angel Family Day, sparking backlash.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
+       "url": "https://www.foxnews.com/politics/illegal-immigration-debate-engulfs-affluent-nyc-suburb-republican-mayor-controversial-veto-sparks-fury",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+     "summary": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+       "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+     "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+     "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
+       "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "4:20 AM",
+     "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+       "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "4:00 AM",
+     "headline": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+     "summary": "Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the American people.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+       "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "3:53 AM",
+     "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+     "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+       "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "2:05 AM",
+     "headline": "\"48 Hours\" show schedule",
+     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "\"48 Hours\" show schedule",
+       "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "2:05 AM",
+     "headline": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+     "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an investigation, authorities say the evidence pointed in another direction.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+       "url": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
        "bias": 0
       }
      ]
@@ -527,6 +445,48 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-06",
+     "time": "6:00 AM",
+     "headline": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
+     "summary": "Pregnant women in rural communities face worse maternal health outcomes than in urban ones, according to a report from the Centers for Disease Control and Prevention that looked at a decade of pregnancy-related deaths.",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "Pregnant women in rural areas face higher rate of death from related complications, new data says",
+       "url": "https://ncnewsline.com/2026/12/06/repub/pregnant-women-in-rural-areas-face-higher-rate-of-death-from-related-complications-new-data-says/",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "5:22 AM",
+     "headline": "Mother accused of suffocating her 7-year-old son then blowing up their home",
+     "summary": "A mother is facing charges after police say she killed her 7-year-old son by suffocating him then blew up the family’s home.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Mother accused of suffocating her 7-year-old son then blowing up their home",
+       "url": "https://www.wbtv.com/2026/12/06/mother-accused-suffocating-her-7-year-old-son-then-blowing-up-their-home/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:41 AM",
+     "headline": "Actor Marlyne Barrett, who starred in ‘Chicago Med,’ dies at 48",
+     "summary": "Actor Marlyne Barrett, who starred in “Chicago Med” as charge nurse Maggie Lockwood, has died at 48.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Actor Marlyne Barrett, who starred in ‘Chicago Med,’ dies at 48",
+       "url": "https://www.wbtv.com/2026/12/06/actor-marlyne-barrett-who-starred-chicago-med-dies-48/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "time": "1:23 PM",
@@ -549,6 +509,90 @@
     },
     {
      "date": "2026-12-05",
+     "time": "11:29 PM",
+     "headline": "One hurt following apartment fire in west Charlotte",
+     "summary": "One person was hurt in an apartment fire in west Charlotte Saturday night.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "One hurt following apartment fire in west Charlotte",
+       "url": "https://www.wsoctv.com/news/local/one-hurt-following-apartment-fire-west-charlotte/WJSQ732S2NFVJNLE43SI24MM7M/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "9:54 PM",
+     "headline": "Lost stuffed animal goes viral doing ‘jobs’ at airport",
+     "summary": "A lost stuffed animal turned airport employee went viral on Facebook.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Lost stuffed animal goes viral doing ‘jobs’ at airport",
+       "url": "https://www.wbtv.com/2026/12/06/lost-stuffed-animal-goes-viral-doing-jobs-airport/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "9:52 PM",
+     "headline": "Pedestrian struck, killed by vehicle in Newton",
+     "summary": "A pedestrian was hit and killed in Newton Saturday afternoon.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Pedestrian struck, killed by vehicle in Newton",
+       "url": "https://www.wsoctv.com/news/local/pedestrian-struck-killed-by-vehicle-newton/V3IWTGLCXFFAHOR47DICU55FCY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "8:29 PM",
+     "headline": "First Alert: Tracking dense fog plus rain and storms for Sunday",
+     "summary": "Damaging wind gusts will be possible with storms Sunday night",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "First Alert: Tracking dense fog plus rain and storms for Sunday",
+       "url": "https://www.wbtv.com/2026/12/05/warm-saturday-ahead-potentially-severe-sunday-storms-carolinas/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "7:59 PM",
+     "headline": "FORECAST: Strong storms arrive overnight Sunday into Monday",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Strong storms arrive overnight Sunday into Monday",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-strong-storms-arrive-overnight-sunday-into-monday/OLBEBITWZBA7DHKCVBBYIBQXFI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "7:14 PM",
+     "headline": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
+     "summary": "It's the first ACC championship for the Demon Deacons since 2006.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
+       "url": "https://www.wbtv.com/2026/12/06/gio-lopez-no-7-wake-forest-battle-back-beat-no-4-miami-34-31-acc-title-cfp-berth/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "time": "5:43 PM",
      "headline": "ICE says college football player was released after arrest",
      "summary": "Makhete Gueye, an offensive lineman for the Bears, is originally from Senegal.",
@@ -557,6 +601,20 @@
        "outlet": "WBTV",
        "title": "ICE says college football player was released after arrest",
        "url": "https://www.wbtv.com/2026/12/05/ice-says-college-football-player-was-released-after-arrest/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "time": "5:33 PM",
+     "headline": "U.S. Army executes former Maj. Nidal Hassan by firing squad",
+     "summary": "Nidal Hasan, the former Army major convicted of killing 13 people during a 2009 mass shooting at Fort Hood, Texas, was executed by firing squad Saturday.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "U.S. Army executes former Maj. Nidal Hassan by firing squad",
+       "url": "https://www.wbtv.com/2026/12/05/us-army-executes-former-maj-nidal-hassan-by-firing-squad/",
        "bias": 0
       }
      ]
@@ -602,146 +660,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:59 PM",
-     "headline": "1 shot, killed after reports of gunshots in southeast Charlotte, medics say",
-     "summary": "The shooting happened near a shopping strip on N. Wendover Road on Saturday, Dec. 5",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "1 shot, killed after reports of gunshots in southeast Charlotte, medics say",
-       "url": "https://www.wbtv.com/2026/12/05/1-shot-killed-after-reports-gunshots-southeast-charlotte/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:22 PM",
-     "headline": "Semitruck carrying mail falls off overpass, leaving wreckage and packages scattered below",
-     "summary": "A semitruck fell off an overpass in Harrison County, Texas, Friday, leaving packages and paper mail scattered across the roadway.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Semitruck carrying mail falls off overpass, leaving wreckage and packages scattered below",
-       "url": "https://www.wbtv.com/2026/12/05/semitruck-carrying-mail-falls-off-overpass-leaving-wreckage-packages-scattered-below/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:13 PM",
-     "headline": "Man faces charges in connection to deadly crash in Lancaster",
-     "summary": "The Lancaster Police Department is investigating a fatal crash that took place Saturday morning.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Man faces charges in connection to deadly crash in Lancaster",
-       "url": "https://www.wsoctv.com/news/local/police-investigating-deadly-crash-lancaster/3HLF6IV4DFE3JHIE2ACCJ75LVA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:10 PM",
-     "headline": "One dead after shooting in southeast Charlotte, MEDIC says",
-     "summary": "One person is dead following a shooting in southeast Charlotte Saturday afternoon.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "One dead after shooting in southeast Charlotte, MEDIC says",
-       "url": "https://www.wsoctv.com/news/local/one-person-dead-after-saturday-afternoon-shooting/SOL4GC6K2FFZDKJILNVVB3DFOY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "3:06 PM",
-     "headline": "Squishy toys can be calming for kids - but experts say they come with risks",
-     "summary": "The main concern is about the gel inside some of the toys, the stuff that makes them squish.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Squishy toys can be calming for kids - but experts say they come with risks",
-       "url": "https://www.wbtv.com/2026/12/05/squishy-toys-can-be-calming-kids-experts-say-they-come-with-risks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "2:11 PM",
-     "headline": "Police arrest woman accused of stealing car with teen inside at Lancaster pharmacy",
-     "summary": "The Lancaster Police Department identified a 42-year-old woman accused of stealing a vehicle with a 15-year-old passenger inside while it was parked at a local pharmacy.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Police arrest woman accused of stealing car with teen inside at Lancaster pharmacy",
-       "url": "https://www.wsoctv.com/news/local/suspect-sought-after-stealing-car-with-15-year-old-passenger-lancaster/KVINKBZGYZDJHAARJ3OK2GTEZI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "2:03 PM",
-     "headline": "Grandmother sentenced after forcing her 4-year-old granddaughter to drink more than half a bottle of whiskey",
-     "summary": "A grandmother in Louisiana was sentenced after forcing her 4-year-old granddaughter to drink more than half a bottle of whiskey.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Grandmother sentenced after forcing her 4-year-old granddaughter to drink more than half a bottle of whiskey",
-       "url": "https://www.wbtv.com/2026/12/05/grandmother-sentenced-after-forcing-her-4-year-old-granddaughter-drink-more-than-half-bottle-whiskey/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "2:00 PM",
-     "headline": "Flu hospitalizations in South Carolina nearly double in one week: What to know",
-     "summary": "‘Hygiene is key,’ said a local primary care doctor",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Flu hospitalizations in South Carolina nearly double in one week: What to know",
-       "url": "https://www.wbtv.com/2026/12/05/flu-hospitalizations-rise-south-carolina-nearly-double-one-week-what-know/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "1:58 PM",
-     "headline": "‘He would not have made it’: Father thanks good Samaritans for saving 8-year-old son following head-on crash",
-     "summary": "An Alaskan father is thanking those who stopped to save his young son after a crash last month.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘He would not have made it’: Father thanks good Samaritans for saving 8-year-old son following head-on crash",
-       "url": "https://www.wbtv.com/2026/12/05/he-would-not-have-made-it-father-thanks-good-samaritans-saving-8-year-old-son-following-head-on-crash/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "1:17 PM",
-     "headline": "Cincinnati Zoo hosts celebration of life for Fiona the hippo",
-     "summary": "The Cincinnati Zoo and Botanical Garden is hosting a celebration of life for Fiona on Saturday. The beloved hippo died on Nov. 19 after ingesting a zoo visitor’s hat that accidentally entered her habitat.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Cincinnati Zoo hosts celebration of life for Fiona the hippo",
-       "url": "https://www.wbtv.com/2026/12/05/cincinnati-zoo-hosts-celebration-life-fiona-hippo/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -750,211 +668,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-05",
-     "time": "5:48 PM",
-     "headline": "Stand-in Kopylov beats Adesanya with two days' notice",
-     "summary": "Roman Kopylov beats former middleweight champion Israel Adesanya after two days' notice by unanimous decision at UFC Saudi Arabia.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Stand-in Kopylov beats Adesanya with two days' notice",
-       "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cq99ejkkm1y9o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:46 PM",
-     "headline": "Calvert-Lewin double sees Leeds overcome Ipswich",
-     "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:45 PM",
-     "headline": "Hull end Bournemouth's unbeaten run with ruthless away victory",
-     "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:45 PM",
-     "headline": "Chelsea impress in victory over 10-man Liverpool",
-     "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Chelsea impress in victory over 10-man Liverpool",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:39 PM",
-     "headline": "Brentford's Igor Thiago snatches late equaliser against Man City",
-     "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "time": "5:37 PM",
-     "headline": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
-     "summary": "The Johnnies won a close call, and in doing so, reaffirmed their status as a top-10 program in college basketball",
+     "date": "2026-12-06",
+     "time": "6:45 AM",
+     "headline": "Jaguars vs. Bears odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for NFL Week 13 matchup",
+     "summary": "Here's a look at the top trading markets available at Kalshi as the Bears host the Jaguars as part of NFL Week 13 on Sunday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Finally: St. John's win over Arizona marks first nonconference victory vs. ranked team under Rick Pitino",
-       "url": "https://www.cbssports.com/college-basketball/news/st-johns-arizona-first-nonconference-victory-vs-ranked-team-rick-pitino/",
+       "title": "Jaguars vs. Bears odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for NFL Week 13 matchup",
+       "url": "https://www.cbssports.com/prediction/news/jaguars-vs-bears-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-nfl-week-13-matchup/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "LSU's Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
-     "summary": "LSU men's basketball coach Will Wade will serve a three-game suspension that includes games against Louisiana-Lafayette, South Carolina and Alabama.",
+     "date": "2026-12-06",
+     "time": "6:31 AM",
+     "headline": "What does missing World Cup mean for women's football in Scotland?",
+     "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "LSU's Wade to serve ban vs. UL-Lafayette, South Carolina, Alabama",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695777/lsu-wade-serve-3-game-ban-vs-south-carolina-alabama",
+       "outlet": "BBC Sport",
+       "title": "What does missing World Cup mean for women's football in Scotland?",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzu-Diribe as DCs",
-     "summary": "Florida State has hired Ohio State assistant Matt Guerreri as defensive coordinator and Dallas Cowboys assistant Chidera Uzu-Diribe as co-defensive coordinator.",
+     "date": "2026-12-06",
+     "time": "5:51 AM",
+     "headline": "McIlroy considers taking break after 2027 Ryder Cup",
+     "summary": "Rory McIlroy says \"disappearing for a few months sounds like a nice thing to do\" after the Ryder Cup next September, if the year goes well.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzu-Diribe as DCs",
-       "url": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs",
+       "outlet": "BBC Sport",
+       "title": "McIlroy considers taking break after 2027 Ryder Cup",
+       "url": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "St. John's locks down No. 6 Arizona for elusive nonconference win",
-     "summary": "St. John's beat No. 6 Arizona 64-62 on Saturday for its first win over a ranked nonconference team since Rick Pitino took over in 2023.",
+     "date": "2026-12-06",
+     "time": "5:31 AM",
+     "headline": "Ireland's Dunne makes history with Formula 2 title",
+     "summary": "Alex Dunne makes history as he becomes the first Irish driver to win the Formula 2 title with a podium in the feature race in Abu Dhabi.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "St. John's locks down No. 6 Arizona for elusive nonconference win",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50695387/st-john-beats-no-6-arizona-elusive-nonconference-win",
+       "outlet": "BBC Sport",
+       "title": "Ireland's Dunne makes history with Formula 2 title",
+       "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "Sources: Warriors expect Curry back vs. Pels on Monday",
-     "summary": "The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania.",
+     "date": "2026-12-06",
+     "time": "5:30 AM",
+     "headline": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+     "summary": "Here's everything bettors need to know for Panthers vs. Vikings in NFL Week 13",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sources: Warriors expect Curry back vs. Pels on Monday",
-       "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+       "outlet": "CBS Sports",
+       "title": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+       "url": "https://www.cbssports.com/betting/news/panthers-vs-vikings-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
-     "summary": "Wake Forest took advantage of a failed fake field goal attempt by Miami to beat the Hurricanes 34-31 and win the ACC championship on Saturday for a berth in the College Football Playoff.",
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+     "summary": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
-       "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+       "outlet": "CBS Sports",
+       "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+       "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "Source: Seahawks rookie RB Price tore ACL in practice",
-     "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+     "date": "2026-12-06",
+     "time": "5:00 AM",
+     "headline": "Tongue ruled out of South Africa tour",
+     "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Source: Seahawks rookie RB Price tore ACL in practice",
-       "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+       "outlet": "BBC Sport",
+       "title": "Tongue ruled out of South Africa tour",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-     "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+     "date": "2026-12-06",
+     "time": "4:32 AM",
+     "headline": "Who has qualified for 2027 Women's World Cup?",
+     "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-       "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+       "outlet": "BBC Sport",
+       "title": "Who has qualified for 2027 Women's World Cup?",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
-     "summary": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+     "date": "2026-12-06",
+     "time": "4:22 AM",
+     "headline": "Australia prepared for boos and Bancroft misses out",
+     "summary": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured",
+       "outlet": "BBC Sport",
+       "title": "Australia prepared for boos and Bancroft misses out",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "time": "5:36 PM",
-     "headline": "🔮 Predictions for NFL Week 13: What to expect from Parsons, Allen, more",
-     "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+     "date": "2026-12-06",
+     "time": "3:35 AM",
+     "headline": "Plymouth Parkway - a Middle East takeover without the millions",
+     "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "🔮 Predictions for NFL Week 13: What to expect from Parsons, Allen, more",
-       "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+       "outlet": "BBC Sport",
+       "title": "Plymouth Parkway - a Middle East takeover without the millions",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "3:22 AM",
+     "headline": "Wales feel the pain at someone else's party",
+     "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Wales feel the pain at someone else's party",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "3:16 AM",
+     "headline": "Brutal Benavidez takes WBC cruiserweight crown",
+     "summary": "The 27th knockout of an umblemished 33-fight career sees David Benavidez add the WBC cruiserweight title to his WBA and WBO belts.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Brutal Benavidez takes WBC cruiserweight crown",
+       "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86l307dx5o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "3:16 AM",
+     "headline": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+     "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "2:49 AM",
+     "headline": "Fury v Joshua - all you need to know",
+     "summary": "All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Fury v Joshua - all you need to know",
+       "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "time": "1:57 AM",
+     "headline": "Who am I? Plus today's other quizzes",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Who am I? Plus today's other quizzes",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
