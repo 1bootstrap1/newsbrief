@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:08:40Z",
+ "generated_at": "2026-12-07T12:13:42Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -30,6 +30,34 @@
        "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
        "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:09 AM",
+     "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:08 AM",
+     "headline": "Search for MH370 resumes more than 12 years after disappearance",
+     "summary": "The search for Malaysia Airlines flight MH370 will be conducted over a cumulative period of 60 days, Malaysia's Transport Ministry said.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Search for MH370 resumes more than 12 years after disappearance",
+       "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
+       "bias": 0
       }
      ]
     },
@@ -85,6 +113,20 @@
        "outlet": "BBC News",
        "title": "New 23-hour-a-day Wall Street trading kicks off",
        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "6:52 AM",
+     "headline": "Nigeria declared free of Ebola after 42-day monitoring period",
+     "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+       "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
@@ -186,48 +228,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:38 AM",
-     "headline": "Zelensky warns UK that Russia 'hates you'",
-     "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Zelensky warns UK that Russia 'hates you'",
-       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:29 AM",
-     "headline": "Does the US have an exit strategy for the Iran war?",
-     "summary": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Does the US have an exit strategy for the Iran war?",
-       "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:28 AM",
-     "headline": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-     "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-       "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -317,6 +317,34 @@
        "outlet": "CBS News",
        "title": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
        "url": "https://www.cbsnews.com/news/dusty-baker-and-bruce-bochy-elected-to-baseballs-hall-of-fame-2/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:09 AM",
+     "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:08 AM",
+     "headline": "Search for MH370 resumes more than 12 years after disappearance",
+     "summary": "The search for Malaysia Airlines flight MH370 will be conducted over a cumulative period of 60 days, Malaysia's Transport Ministry said.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Search for MH370 resumes more than 12 years after disappearance",
+       "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
        "bias": 0
       }
      ]
@@ -446,34 +474,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:00 AM",
-     "headline": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
-     "summary": "Canada's Bill C-41 would allow advance MAID requests for conditions like Alzheimer's, but opponents warn cooperation could be mistaken for willingness.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
-       "url": "https://www.foxnews.com/politics/canadas-push-expand-assisted-suicide-draws-stark-warnings-patients-could-killed-against",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "5:45 AM",
-     "headline": "Progressives are waiting on AOC",
-     "summary": "Progressives are waiting on AOC lead image",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "Progressives are waiting on AOC",
-       "url": "https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -498,6 +498,20 @@
        "title": "Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati",
        "url": "https://www.wbtv.com/2026/12/06/charlotte-advances-first-eastern-conference-final-with-3-1-victory-over-cincinnati/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:09 AM",
+     "headline": "Illinois, North Carolina to meet in Duke’s Mayo Bowl",
+     "summary": "Following Sunday's bowl selections, Illinois and North Carolina are set to face off in the 25th annual Duke’s Mayo Bowl at Bank of America Stadium in Charlotte.The game is scheduled for Dec. 26 at 3:30 p.m.",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "Illinois, North Carolina to meet in Duke’s Mayo Bowl",
+       "url": "https://www.wfae.org/sports/2026-12-07/illinois-north-carolina-to-meet-in-dukes-mayo-bowl",
+       "bias": -1
       }
      ]
     },
@@ -685,20 +699,6 @@
        "outlet": "WSOC",
        "title": "Vikings jump-start their offense behind Justin Jefferson’s 219 yards, cruise past the Panthers 30-17",
        "url": "https://www.wsoctv.com/news/local/vikings-jump-start-their-offense-behind-justin-jeffersons-219-yards-cruise-past-panthers-30-17/GTJTGGLADZH6ZP3P724LDW3E3A/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "time": "10:06 PM",
-     "headline": "App State heading to the Myrtle Beach Bowl on December 21st",
-     "summary": "For the 10th time in 12 years of postseason eligibility, the App State football program will be going bowling.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "App State heading to the Myrtle Beach Bowl on December 21st",
-       "url": "https://www.wbtv.com/2026/12/07/app-state-heading-myrtle-beach-bowl-december-21st/",
        "bias": 0
       }
      ]
