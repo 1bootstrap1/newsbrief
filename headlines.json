@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:15:02Z",
+ "generated_at": "2026-12-07T23:17:29Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -70,6 +70,20 @@
        "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
        "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "6:15 PM",
+     "headline": "Two teens charged with murder over killing of chef in New York subway",
+     "summary": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Two teens charged with murder over killing of chef in New York subway",
+       "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+       "bias": -1
       }
      ]
     },
@@ -223,20 +237,6 @@
        "outlet": "Al Jazeera",
        "title": "Nvidia investor sues board for damage caused by rehiring Huang",
        "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "4:54 PM",
-     "headline": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-     "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -507,6 +507,20 @@
    "items": [
     {
      "date": "2026-12-07",
+     "time": "6:06 PM",
+     "headline": "Woman killed after tires come off semi, hit multiple vehicles across median",
+     "summary": "Troopers are still looking for the truck and its driver.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Woman killed after tires come off semi, hit multiple vehicles across median",
+       "url": "https://www.wbtv.com/2026/12/07/woman-killed-after-tires-come-off-semi-hit-multiple-vehicles-across-median/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "time": "6:00 PM",
      "headline": "1 killed in Ashe County road-rage shooting",
      "summary": "One person has died following what is described as a road-rage shooting Monday morning just outside of West Jefferson, according to authorities in Ashe County.",
@@ -697,20 +711,6 @@
        "outlet": "WBTV",
        "title": "Excavator damages gas line amid west Charlotte building demolition, fire department says",
        "url": "https://www.wbtv.com/2026/12/07/excavator-damages-gas-line-amid-west-charlotte-building-demolition-fire-department-says/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "4:42 PM",
-     "headline": "Braves 2021 postseason hero Eddie Rosario announces retirement",
-     "summary": "Former Atlanta Braves outfielder Eddie Rosario, perhaps better known as a hero of the team’s 2021 World Series run, announced his retirement.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Braves 2021 postseason hero Eddie Rosario announces retirement",
-       "url": "https://www.wbtv.com/2026/12/07/braves-2021-postseason-hero-eddie-rosario-announces-retirement/",
        "bias": 0
       }
      ]
