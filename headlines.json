@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:11:14Z",
+ "generated_at": "2026-12-07T17:13:46Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -55,7 +55,21 @@
     },
     {
      "date": "2026-12-07",
-     "time": "11:55 AM",
+     "time": "12:06 PM",
+     "headline": "Former South African football star found murdered in Johannesburg",
+     "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Former South African football star found murdered in Johannesburg",
+       "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "12:01 PM",
      "headline": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
      "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
      "sources": [
@@ -220,20 +234,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "11:12 AM",
-     "headline": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-     "summary": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -383,6 +383,20 @@
     },
     {
      "date": "2026-12-07",
+     "time": "12:08 PM",
+     "headline": "Protests break out after Asian man dies from brutal subway beating in NYC",
+     "summary": "Protests broke out in New York City and San Francisco over violence against Asians after a Chinese immigrant died one week after he was brutally beaten by three teenagers on the subway. Shanelle Kaul reports.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Protests break out after Asian man dies from brutal subway beating in NYC",
+       "url": "https://www.cbsnews.com/video/protests-break-out-after-asian-man-dies-from-brutal-subway-beating-in-nyc/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "time": "12:04 PM",
      "headline": "Charges could change in Jie Cai Liang case as NYC demands justice for \"Jacky\"",
      "summary": "Thousands marched in New York City after Jie Cai Liang, a Chinese immigrant and chef, died from injuries sustained in an attack on a subway platform allegedly by a 17-year-old and a 12-year-old with the help of a 15-year-old girl, police said.",
@@ -478,20 +492,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "11:22 AM",
-     "headline": "Inside Nvidia's \"secret agreement\" with Beijing",
-     "summary": "The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Inside Nvidia's \"secret agreement\" with Beijing",
-       "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -499,6 +499,20 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-07",
+     "time": "12:09 PM",
+     "headline": "McFadden sworn in for third term as Mecklenburg County sheriff",
+     "summary": "McFadden said each term has been different and that this term has a new focus.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "McFadden sworn in for third term as Mecklenburg County sheriff",
+       "url": "https://www.wbtv.com/2026/12/07/mcfadden-sworn-third-term-mecklenburg-county-sheriff/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-07",
      "time": "12:02 PM",
@@ -691,20 +705,6 @@
        "outlet": "WSOC",
        "title": "Woman charged with murder after shooting at south Charlotte apartment",
        "url": "https://www.wsoctv.com/news/local/homicide-investigation-underway-south-charlotte-apartment-complex/RF5VP5CSDJBLFIYJLDO3TEN7ZM/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "11:01 AM",
-     "headline": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-     "summary": "Restaurant chef dies after being beaten on subway in New York",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-       "url": "https://www.wbtv.com/2026/12/07/new-yorkers-march-across-brooklyn-bridge-honor-chinese-chef-killed-subway/",
        "bias": 0
       }
      ]
