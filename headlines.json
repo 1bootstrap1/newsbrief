@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:13:42Z",
+ "generated_at": "2026-12-07T17:11:14Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,26 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-07",
+     "time": "10:55 AM",
+     "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+       "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+       "bias": -1
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-07",
      "time": "6:11 AM",
@@ -35,181 +55,13 @@
     },
     {
      "date": "2026-12-07",
-     "time": "7:09 AM",
-     "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:08 AM",
-     "headline": "Search for MH370 resumes more than 12 years after disappearance",
-     "summary": "The search for Malaysia Airlines flight MH370 will be conducted over a cumulative period of 60 days, Malaysia's Transport Ministry said.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Search for MH370 resumes more than 12 years after disappearance",
-       "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:00 AM",
-     "headline": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-     "summary": "Investigation finds that tons of a chemical used in making plastics were released upstream from where about a million Louisianans get their drinking water A Dow Chemical plant outside New Orleans unlawfully released more than 40 tons of a toxic chemical…",
+     "time": "11:55 AM",
+     "headline": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+     "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-       "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:57 AM",
-     "headline": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-     "summary": "Incident comes as Gulf mediators urge US Democrats not to oppose Iran war in way that allows Tehran to believe pressure is lifting The Kremlin on Monday queried ⁠the quality of CIA intelligence on Ukraine, saying that its director - John Ratcliffe - may not…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:57 AM",
-     "headline": "Family of British table football champion held by ICE criticise lack of support from UK",
-     "summary": "Mother of Callum Oakes, who was detained in New Orleans last week, says his ‘situation feels so deeply unjust’ The family of a British table football champion detained by immigration officers in the US has criticised a “lack of support and communication” from…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Family of British table football champion held by ICE criticise lack of support from UK",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/07/british-table-football-champion-callum-oakes-detained-ice",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:56 AM",
-     "headline": "New 23-hour-a-day Wall Street trading kicks off",
-     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "New 23-hour-a-day Wall Street trading kicks off",
-       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:52 AM",
-     "headline": "Nigeria declared free of Ebola after 42-day monitoring period",
-     "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-       "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:52 AM",
-     "headline": "Germany's 'White Tiger' online predator sentenced to over nine years",
-     "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-       "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:52 AM",
-     "headline": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
-     "summary": "Former military chief will put proposed coalition to a vote in Knesset this week. Plus, find out about the Guardian’s 2026 charity appeal Good morning.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
-       "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:51 AM",
-     "headline": "What do Australian teenagers think of the social media ban one year on?",
-     "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "What do Australian teenagers think of the social media ban one year on?",
-       "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:47 AM",
-     "headline": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
-     "summary": "Thomas Begay used his then-unwritten language to send secret battle messages that could not be deciphered by Japan Thomas Begay, one of the last surviving Navajo code talkers who used their language to communicate military secrets during the second world war…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
-       "url": "https://www.theguardian.com/world/2026/dec/07/thomas-begay-second-world-war-navajo-code-talkers-dies",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:46 AM",
-     "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-     "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:41 AM",
-     "headline": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
-     "summary": "Ukrainian president in London for International Crimea Platform’s annual parliamentary summit Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
+       "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
        "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
        "bias": -1
       }
@@ -217,14 +69,168 @@
     },
     {
      "date": "2026-12-07",
-     "time": "6:40 AM",
-     "headline": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
-     "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Where Eisenkot separates himself from Netanyahu’s government is over the latter’s decision to place the far-right, pro-settler minister Bezalel Smotrich in…",
+     "time": "11:53 AM",
+     "headline": "BBC holds urgent talks after public backlash over licence fee plans",
+     "summary": "Insiders believe idea of extending fee to Netflix and other streaming services is in danger of backfiring UK politics live – latest updates The BBC’s board has held urgent talks following a growing public backlash over controversial plans for the…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+       "title": "BBC holds urgent talks after public backlash over licence fee plans",
+       "url": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:46 AM",
+     "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:45 AM",
+     "headline": "Supreme court to hear arguments on parental rights in trans youth cases – US politics live",
+     "summary": "Justices to hear case on whether parents have ability to sue a state when trans youth run away from home, enter state-run shelters and seek gender-affirming care treatment Sign up for the Breaking News US email Since its founding days, the United States has…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Supreme court to hear arguments on parental rights in trans youth cases – US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:36 AM",
+     "headline": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+     "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
        "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:34 AM",
+     "headline": "Pochettino blames Premier League over Yoro injury",
+     "summary": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Pochettino blames Premier League over Yoro injury",
+       "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:30 AM",
+     "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+     "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "What we know about New York subway killing of chef Liang Jie Cai",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:30 AM",
+     "headline": "Far-right AfD on verge of governing first German state as vote for premier looms",
+     "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+       "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:29 AM",
+     "headline": "Hochul proposes raising taxes on New York’s wealthy and businesses to fund universal childcare",
+     "summary": "New York governor proposes $3bn in tax increases and unveils plan in New York Post op-ed The New York governor, Kathy Hochul, has proposed $3bn worth of tax increases for corporations and wealthy residents to pay for an expansion of universal childcare.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Hochul proposes raising taxes on New York’s wealthy and businesses to fund universal childcare",
+       "url": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:22 AM",
+     "headline": "Government declares Nigeria Ebola-free after 42 days without infection",
+     "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+       "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:19 AM",
+     "headline": "Qatari political analyst hits back at Doha Forum critics",
+     "summary": "Qatari political analyst Sheikha Alanoud Hamad Saud Al Thani has hit back at online critics of the Doha Forum.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Qatari political analyst hits back at Doha Forum critics",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:17 AM",
+     "headline": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+     "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government , he admitted he did not…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+       "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:12 AM",
+     "headline": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+     "summary": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -237,27 +243,101 @@
    "items": [
     {
      "date": "2026-12-07",
-     "time": "3:25 AM",
-     "headline": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-     "summary": "A radar-confirmed tornado destroyed or damaged more than 200 buildings early Sunday in Siloam Springs, a city of fewer than 25,000 people near the Arkansas line with Oklahoma. Other twisters were reported in Alabama, Louisiana, Texas and Mississippi.",
+     "time": "11:40 AM",
+     "headline": "Ruby Franke faces parole board 3 years after child abuse conviction",
+     "summary": "A Utah parole board is considering the release date for Ruby Franke, who dispensed online parenting advice before being convicted of abusing her children.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Ruby Franke faces parole board 3 years after child abuse conviction",
+       "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction",
+       "url": "https://abcnews.com/US/wireStory/utah-board-parole-youtuber-ruby-franke-after-child-138714932",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "10:38 AM",
+     "headline": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+     "summary": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Tesla and SpaceX call off a merger — at least for now",
+       "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+       "bias": -1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+       "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "9:50 AM",
+     "headline": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+     "summary": "HONOLULU — Military veterans and other Americans on Monday will mark the 85th anniversary of Japan’s surprise attack on U.S. forces at Pearl Harbor, a pivotal event that compelled the United States to enter World War II.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
-       "url": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
+       "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+       "url": "https://www.nbcnews.com/news/us-news/americans-observe-85th-anniversary-pearl-harbor-attack-thrust-us-wwii-rcna613286",
        "bias": -1
       },
       {
        "outlet": "ABC News",
-       "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-       "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635",
+       "title": "Americans observe 85th anniversary of Pearl Harbor attack that thrust US into WWII",
+       "url": "https://abcnews.com/US/wireStory/americans-observe-85th-anniversary-pearl-harbor-attack-thrust-138714789",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "8:14 AM",
+     "headline": "From Congress to the Situation Room to the UN, Mike Waltz is about to take on Trump's briefing room",
+     "summary": "Waltz, 52, is one of the most senior officials to fill a role that's typically given to communications and campaign staffers. The unusual pivot brings Waltz closer to Trump, but it also exposes him to potential pitfalls.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "From Congress to the Situation Room to the UN, Mike Waltz is about to take on Trump's briefing room",
+       "url": "https://www.pbs.org/newshour/politics/from-congress-to-the-situation-room-to-the-un-mike-waltz-is-about-to-take-on-trumps-briefing-room",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Mike Waltz went from Congress to the Situation Room to the UN. Now he takes on Trump’s briefing room",
+       "url": "https://abcnews.com/US/wireStory/mike-waltz-congress-situation-room-now-takes-trumps-138715179",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "7:23 AM",
+     "headline": "Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years",
+     "summary": "Incoming Senate Majority Leader Chuck Schumer has announced his retirement after nearly a half-century representing New York in the House and Senate.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years",
+       "url": "https://www.today.com/video/sen-chuck-schumer-retirement-sets-up-succession-battle-274763845676",
        "bias": -1
       },
       {
-       "outlet": "PBS NewsHour",
-       "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-       "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
-       "bias": 0
+       "outlet": "Fox News",
+       "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+       "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress",
+       "bias": 1
       }
      ]
     },
@@ -277,26 +357,6 @@
        "outlet": "ABC News",
        "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
        "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-138709461",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "4:06 AM",
-     "headline": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-     "summary": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-       "url": "https://abcnews.com/US/wireStory/thomas-begay-surviving-navajo-code-talkers-world-war-138714542",
-       "bias": -1
-      },
-      {
-       "outlet": "NPR",
-       "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
-       "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
        "bias": -1
       }
      ]
@@ -323,35 +383,91 @@
     },
     {
      "date": "2026-12-07",
-     "time": "7:09 AM",
-     "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-     "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-       "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:08 AM",
-     "headline": "Search for MH370 resumes more than 12 years after disappearance",
-     "summary": "The search for Malaysia Airlines flight MH370 will be conducted over a cumulative period of 60 days, Malaysia's Transport Ministry said.",
+     "time": "12:04 PM",
+     "headline": "Charges could change in Jie Cai Liang case as NYC demands justice for \"Jacky\"",
+     "summary": "Thousands marched in New York City after Jie Cai Liang, a Chinese immigrant and chef, died from injuries sustained in an attack on a subway platform allegedly by a 17-year-old and a 12-year-old with the help of a 15-year-old girl, police said.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Search for MH370 resumes more than 12 years after disappearance",
-       "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
+       "title": "Charges could change in Jie Cai Liang case as NYC demands justice for \"Jacky\"",
+       "url": "https://www.cbsnews.com/video/charges-could-change-in-jie-cai-liang-case-as-nyc-demands-justice-for-jacky/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "7:05 AM",
+     "time": "12:04 PM",
+     "headline": "Extended interview: Tourist describes \"surreal\" moment when he fought off crocodile in Mexico",
+     "summary": "A Canadian tourist described the terrifying moment when he fought off a crocodile in Cozumel, an island off the Yucatán Peninsula in Mexico. \"I had a close-up, eyeball-to-eyeball look.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Extended interview: Tourist describes \"surreal\" moment when he fought off crocodile in Mexico",
+       "url": "https://www.cbsnews.com/video/extended-interview-tourist-describes-surreal-moment-when-he-fought-off-crocodile-in-mexico/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:45 AM",
+     "headline": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+     "summary": "The two companies led by Elon Musk had been working on a plan for what would have been the biggest corporate tie-up of all time.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+       "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:39 AM",
+     "headline": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
+     "summary": "Ukrainian President Volodymyr Zelenskyy was in Britain for talks with Prime Minister Andy Burnham on strengthening their ties — a visit that allowed the U.K.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
+       "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:32 AM",
+     "headline": "Family of immigrant chef killed in NYC subway attack speaks out",
+     "summary": "Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Family of immigrant chef killed in NYC subway attack speaks out",
+       "url": "https://www.cbsnews.com/news/jie-cai-liang-family-nyc-subway-attack-visas/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:25 AM",
+     "headline": "Watch: 2027 Golden Globe nominees, presented by Cara Delevingne and Mike Colter",
+     "summary": "Cara Delevingne and Mike Colter announced the nominees for the 84th annual Golden Globes on Monday. Watch the full announcement.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Watch: 2027 Golden Globe nominees, presented by Cara Delevingne and Mike Colter",
+       "url": "https://www.cbsnews.com/video/watch-2027-golden-globes-nominees-presented-by-cara-delevingne-and-mike-colter/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:24 AM",
      "headline": "Pilot who dropped leaflets over Cuba says he's safe amid Everglades search",
      "summary": "Authorities are searching for Canadian pilot Steven Mylrea after an apparent emergency landing in the Florida Everglades.",
      "sources": [
@@ -365,113 +481,15 @@
     },
     {
      "date": "2026-12-07",
-     "time": "7:03 AM",
-     "headline": "Tesla and SpaceX terminate merger talks over largest deal of all time",
-     "summary": "Elon Musk’s two trillion-dollar companies, SpaceX and Tesla, have terminated merger talks after not being able to agree on the valuation of the resulting firm, among other things, Tesla said in an SEC filing Monday.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Tesla and SpaceX terminate merger talks over largest deal of all time",
-       "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:01 AM",
-     "headline": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
-     "summary": "All eyes on AOC after Chuck Schumer announces retirement in 2028.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
-       "url": "https://www.nbcnews.com/news/us-news/democrats-eye-aoc-replace-schumer-israels-foreign-policy-may-shift-net-rcna613055",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:01 AM",
-     "headline": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
-     "summary": "Federal prosecutors are charging 31 in a health insurance fraud scheme enrolling 536,000 fake people, costing taxpayers $730 million, an official says.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
-       "url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:00 AM",
-     "headline": "Melania Trump sets sights on world's most powerful leaders at G20 as her global coalition gains momentum",
-     "summary": "Melania Trump becomes the first presidential spouse to convene world leaders at the G20 summit, advancing her Fostering the Future Together coalition.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Melania Trump sets sights on world's most powerful leaders at G20 as her global coalition gains momentum",
-       "url": "https://www.foxnews.com/politics/melania-trump-sets-sights-worlds-most-powerful-leaders-g20-global-coalition-gains-momentum",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:34 AM",
-     "headline": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
-     "summary": "New York City Mayor Zohran Mamdani says President Donald Trump has agreed to secure temporary visas for the family of a subway homicide victim as well as the families of those who died in a recent building collapse.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
-       "url": "https://www.foxnews.com/politics/mamdani-says-trump-secure-visas-family-nyc-subway-homicide-victim",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:06 AM",
-     "headline": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
-     "summary": "Week 13 of the NFL season featured a breakout performance by Justin Jefferson, the Chicago Bears matching a mark from the last time they made the Super Bowl, and another win for the San Francisco 49ers.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
-       "url": "https://www.nbcnews.com/sports/nfl/nfl-week-13-justin-jefferson-minnesota-vikings-brock-purdy-rcna613210",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:03 AM",
-     "headline": "Supreme Court hearing dispute involving laws for runaway youth",
-     "summary": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth.",
+     "time": "11:22 AM",
+     "headline": "Inside Nvidia's \"secret agreement\" with Beijing",
+     "summary": "The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Supreme Court hearing dispute involving laws for runaway youth",
-       "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/",
+       "title": "Inside Nvidia's \"secret agreement\" with Beijing",
+       "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:00 AM",
-     "headline": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey’ and ‘Dune: Part Three’",
-     "summary": "Get the latest on the 2027 Golden Globes nominations as Cara Delevingne and Mike Colter deliver the nominees list.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey’ and ‘Dune: Part Three’",
-       "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262",
-       "bias": -1
       }
      ]
     }
@@ -483,167 +501,63 @@
    "items": [
     {
      "date": "2026-12-07",
-     "time": "7:01 AM",
-     "headline": "Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati",
-     "summary": "Charlotte FC is headed to the Eastern Conference final and is one win away from playing for the Major League Soccer championship.The Crown scored three second-half goals to defeat FC Cincinnati 3-1 on Sunday and advance to the final four of the MLS Cup…",
+     "time": "12:02 PM",
+     "headline": "Police seek public help after driver abandons crashed vehicle",
+     "summary": "Police in Valdese are asking for the public’s help in an unusual crash where the driver took off before they got on the scene.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Police seek public help after driver abandons crashed vehicle",
+       "url": "https://www.wsoctv.com/news/local/police-seek-public-help-after-driver-abandons-crashed-vehicle/RSMPR2UVJFCTHITIONGTOHID2U/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:57 AM",
+     "headline": "1 killed in Ashe County road-rage shooting",
+     "summary": "One person has died following what is described as a road-rage shooting Monday morning just outside of West Jefferson, according to authorities in Ashe County.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "1 killed in Ashe County road-rage shooting",
+       "url": "https://www.wsoctv.com/news/local/1-killed-ashe-county-shooting-people-detained/3CFOMYX7WJBIRLXERDJYQG3EU4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:56 AM",
+     "headline": "The potential risks of generative AI in education",
+     "summary": "AI is advancing rapidly, and so are concerns about it. One researcher warns it could wipe out humanity by the end of the decade, while others in recent weeks have predicted an even sooner timeline.",
      "sources": [
       {
        "outlet": "WFAE",
-       "title": "Charlotte FC advances to Eastern Conference final with 3-1 win over Cincinnati",
-       "url": "https://www.wfae.org/sports/2026-12-07/charlotte-fc-advances-to-eastern-conference-final-with-3-1-win-over-cincinnati",
-       "bias": -1
-      },
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte FC advances to first Eastern Conference final with 3-1 victory over Cincinnati",
-       "url": "https://www.wbtv.com/2026/12/06/charlotte-advances-first-eastern-conference-final-with-3-1-victory-over-cincinnati/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "7:09 AM",
-     "headline": "Illinois, North Carolina to meet in Duke’s Mayo Bowl",
-     "summary": "Following Sunday's bowl selections, Illinois and North Carolina are set to face off in the 25th annual Duke’s Mayo Bowl at Bank of America Stadium in Charlotte.The game is scheduled for Dec. 26 at 3:30 p.m.",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "Illinois, North Carolina to meet in Duke’s Mayo Bowl",
-       "url": "https://www.wfae.org/sports/2026-12-07/illinois-north-carolina-to-meet-in-dukes-mayo-bowl",
+       "title": "The potential risks of generative AI in education",
+       "url": "https://www.wfae.org/podcast/charlotte-talks-with-mike-collins/2026-12-07/the-potential-risks-of-generative-ai-in-education",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "7:04 AM",
-     "headline": "Panthers' winning streak ends with 30-17 loss to Vikings",
-     "summary": "The Carolina Panthers' three-game winning streak came to an end Sunday with a 30-17 road loss to the Minnesota Vikings.Carolina's defense surrendered nearly 500 yards of total offense in the defeat.Quarterback Bryce Young threw for 255 yards and two…",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "Panthers' winning streak ends with 30-17 loss to Vikings",
-       "url": "https://www.wfae.org/sports/2026-12-07/panthers-winning-streak-ends-with-30-17-loss-to-vikings",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:56 AM",
-     "headline": "Chesterfield County sheriff’s deputy hospitalized after crash",
-     "summary": "A Chesterfield County deputy was hospitalized after he was involved in a crash, according to the sheriff’s office.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Chesterfield County sheriff’s deputy hospitalized after crash",
-       "url": "https://www.wsoctv.com/news/local/chesterfield-county-sheriffs-deputy-hospitalized-after-crash/HRUGAHEDVZGMNJQSLQTP3PGEQM/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:55 AM",
-     "headline": "Live stream: Mecklenburg County sheriff being sworn in for another term",
-     "summary": "Garry McFadden officially won re-election in November.",
+     "time": "11:53 AM",
+     "headline": "Creed coming to Charlotte as part of 2027 tour",
+     "summary": "The Grammy Award-winning rock band announced the 36-city tour Monday, Dec. 7.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Live stream: Mecklenburg County sheriff being sworn in for another term",
-       "url": "https://www.wbtv.com/2026/12/07/live-stream-mecklenburg-county-sheriff-being-sworn-another-term/",
+       "title": "Creed coming to Charlotte as part of 2027 tour",
+       "url": "https://www.wbtv.com/2026/12/07/creed-coming-charlotte-part-2027-tour/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "6:47 AM",
-     "headline": "1 dead after shooting at south Charlotte apartments: What we know",
-     "summary": "The shooting happened at a complex off Arrowood Road.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "1 dead after shooting at south Charlotte apartments: What we know",
-       "url": "https://www.wbtv.com/2026/12/07/1-dead-after-shooting-south-charlotte-apartments-what-we-know/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:37 AM",
-     "headline": "How to travel smarter this holiday season",
-     "summary": "Whether you’re flying across the country or driving a few hours to see family, holiday travel can get stressful fast. But a little planning before you leave can help prevent delays, save money, and make the trip easier for everyone.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "How to travel smarter this holiday season",
-       "url": "https://www.wsoctv.com/news/local/how-travel-smarter-this-holiday-season/RK5DLSHKX5CTZE4YYVUJQO6SNY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:07 AM",
-     "headline": "Police investigating deadly crash involving bicyclist in Gastonia",
-     "summary": "The Gastonia Police Department is investigating a deadly crash involving a passenger vehicle and a bicyclist.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Police investigating deadly crash involving bicyclist in Gastonia",
-       "url": "https://www.wsoctv.com/news/local/police-investigating-deadly-crash-involving-bicyclist-gastonia/5C2TLKUMNNEJDJHKKIKUN4SFLA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:05 AM",
-     "headline": "Man wanted for punching 1-year-old girl in the face at shopping mall, police say",
-     "summary": "Police say the attack caused the toddler to fall down, and she suffered injuries to her lip and head.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man wanted for punching 1-year-old girl in the face at shopping mall, police say",
-       "url": "https://www.wbtv.com/2026/12/07/man-wanted-punching-1-year-old-girl-face-shopping-mall-police-say/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "6:00 AM",
-     "headline": "Commentary: Birds of a feather",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Commentary: Birds of a feather",
-       "url": "https://ncnewsline.com/2026/12/07/birds-of-a-feather/",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "5:39 AM",
-     "headline": "Homicide investigation underway at south Charlotte apartment complex",
-     "summary": "Detectives with the Charlotte-Mecklenburg Police Department are investigating a deadly shooting at a south Charlotte apartment complex.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Homicide investigation underway at south Charlotte apartment complex",
-       "url": "https://www.wsoctv.com/news/local/homicide-investigation-underway-south-charlotte-apartment-complex/RF5VP5CSDJBLFIYJLDO3TEN7ZM/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "5:38 AM",
+     "time": "11:51 AM",
      "headline": "FORECAST: Temperatures plummet as strong cold front moves in",
      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
@@ -657,48 +571,140 @@
     },
     {
      "date": "2026-12-07",
-     "time": "5:25 AM",
-     "headline": "Man charged in death of 3-year-old girl who got stuck in kitchen playset at babysitter’s home",
-     "summary": "A man is facing charges months after the death of a 3-year-old girl whose head got stuck in a kitchen playset at her babysitter’s house.",
+     "time": "11:43 AM",
+     "headline": "Charlotte insurer scraps $4.1B sale",
+     "summary": "Brighthouse Financial Inc.⁠ ended its $4.1 billion sale to Aquarian Capital on Dec. 7, a day after the deal’s outside date passed.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Man charged in death of 3-year-old girl who got stuck in kitchen playset at babysitter’s home",
-       "url": "https://www.wbtv.com/2026/12/07/man-charged-death-3-year-old-girl-who-got-stuck-kitchen-playset-babysitters-home/",
+       "outlet": "WSOC",
+       "title": "Charlotte insurer scraps $4.1B sale",
+       "url": "https://www.wsoctv.com/news/local/charlotte-insurer-scraps-41b-sale/BG4BGHZ4QRCW3E3YSALNYI5JEM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "3:44 AM",
-     "headline": "A 7-year-old girl found her dad lying on the floor. She’s being called a hero for what she did next",
-     "summary": "A 7-year-old girl woke up to find her dad lying on the floor. Her family is calling her a hero for what she did next.",
+     "time": "11:31 AM",
+     "headline": "‘A heartbreaking day’: Texas deputy and Marine veteran killed responding to disturbance",
+     "summary": "Deputy Adolfo Mijares, 30, was fatally shot while responding to a disturbance at a Texas RV park.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "A 7-year-old girl found her dad lying on the floor. She’s being called a hero for what she did next",
-       "url": "https://www.wbtv.com/2026/12/07/7-year-old-girl-found-her-dad-lying-floor-shes-being-called-hero-what-she-did-next/",
+       "title": "‘A heartbreaking day’: Texas deputy and Marine veteran killed responding to disturbance",
+       "url": "https://www.wbtv.com/2026/12/07/heartbreaking-day-texas-deputy-marine-veteran-killed-responding-disturbance/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "time": "9:53 PM",
-     "headline": "Vikings jump-start their offense behind Justin Jefferson’s 219 yards, cruise past the Panthers 30-17",
-     "summary": "Justin Jefferson jump-started a breakthrough game for an underperforming offense with a career-high 13 catches for 219 yards, and the Minnesota Vikings cruised to a 30-17 victory over the Carolina Panthers on Sunday with their highest yardage total in four…",
+     "date": "2026-12-07",
+     "time": "11:27 AM",
+     "headline": "Multiple people detained after deadly shooting in Ashe County, sheriff says",
+     "summary": "The shooting happened on Monday, Dec. 7, along Mount Jefferson Road near Highway 221 in West Jefferson.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Vikings jump-start their offense behind Justin Jefferson’s 219 yards, cruise past the Panthers 30-17",
-       "url": "https://www.wbtv.com/2026/12/07/vikings-jump-start-their-offense-behind-justin-jeffersons-219-yards-cruise-past-panthers-30-17/",
+       "title": "Multiple people detained after deadly shooting in Ashe County, sheriff says",
+       "url": "https://www.wbtv.com/2026/12/07/multiple-people-detained-after-deadly-shooting-ashe-county-sheriff-says/",
        "bias": 0
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:24 AM",
+     "headline": "College Bowl Games: What teams are playing, when are the games?",
+     "summary": "Check the complete schedule for college football bowls leading up to the National Championship in Las Vegas on Jan. 25.",
+     "sources": [
       {
        "outlet": "WSOC",
-       "title": "Vikings jump-start their offense behind Justin Jefferson’s 219 yards, cruise past the Panthers 30-17",
-       "url": "https://www.wsoctv.com/news/local/vikings-jump-start-their-offense-behind-justin-jeffersons-219-yards-cruise-past-panthers-30-17/GTJTGGLADZH6ZP3P724LDW3E3A/",
+       "title": "College Bowl Games: What teams are playing, when are the games?",
+       "url": "https://www.wsoctv.com/news/trending/college-bowl-games-what-teams-are-playing-when-are-games/6BTPWZBXW5DKRCYUDE576NRKKQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:24 AM",
+     "headline": "How a license plate camera became part of a deadly crash investigation in Florida",
+     "summary": "Investigative reporter Brendan Keefe joins Following Leads to discuss his reporting on Flock cameras.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "How a license plate camera became part of a deadly crash investigation in Florida",
+       "url": "https://www.wbtv.com/2026/12/07/how-license-plate-camera-became-part-deadly-crash-investigation-florida/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:13 AM",
+     "headline": "No link between cancer and school environment in Iredell County, officials say",
+     "summary": "The district is aware of 4 Brawley School employees’ cancer diagnoses.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "No link between cancer and school environment in Iredell County, officials say",
+       "url": "https://www.wbtv.com/2026/12/07/no-link-between-cancer-school-environment-iredell-county-officials-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:12 AM",
+     "headline": "Olympic figure skater Alice Cook dies at 71",
+     "summary": "Alice Cook, a 1976 Olympic figure skater and longtime WBZ sports reporter, died at 71 after being diagnosed with ALS three years ago.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Olympic figure skater Alice Cook dies at 71",
+       "url": "https://www.wbtv.com/2026/12/07/olympic-figure-skater-alice-cook-dies-71/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:07 AM",
+     "headline": "Bicyclist hit, killed by car near I-85 in Gaston County",
+     "summary": "The deadly collision happened at Bessemer City Road and Shannon Bradley Road in Gastonia.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Bicyclist hit, killed by car near I-85 in Gaston County",
+       "url": "https://www.wbtv.com/2026/12/07/bicyclist-hit-killed-by-car-near-i-85-gaston-county/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:06 AM",
+     "headline": "Woman charged with murder after shooting at south Charlotte apartment",
+     "summary": "A woman has been charged with murder after a deadly shooting at a south Charlotte apartment complex.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Woman charged with murder after shooting at south Charlotte apartment",
+       "url": "https://www.wsoctv.com/news/local/homicide-investigation-underway-south-charlotte-apartment-complex/RF5VP5CSDJBLFIYJLDO3TEN7ZM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "time": "11:01 AM",
+     "headline": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+     "summary": "Restaurant chef dies after being beaten on subway in New York",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+       "url": "https://www.wbtv.com/2026/12/07/new-yorkers-march-across-brooklyn-bridge-honor-chinese-chef-killed-subway/",
        "bias": 0
       }
      ]
@@ -711,210 +717,210 @@
    "items": [
     {
      "date": "2026-12-07",
-     "time": "6:54 AM",
-     "headline": "Ex-team principal Krack to leave Aston Martin",
-     "summary": "Aston Martin's chief trackside officer Mike Krack is leaving the team after nearly five years in leadership positions.",
+     "time": "12:07 PM",
+     "headline": "Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more",
+     "summary": "Bowl Season may never look the same after this month, so it's time to enjoy it while it lasts",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Ex-team principal Krack to leave Aston Martin",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more",
+       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "6:49 AM",
-     "headline": "Bellamy determined to lead co-hosts Wales to Euros",
-     "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach.",
+     "time": "12:04 PM",
+     "headline": "Broncos honor late coach Jamar Cain with dominant win: 'Wanted to have a special day for him'",
+     "summary": "Cain died unexpectedly in the middle of the Broncos' season",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Bellamy determined to lead co-hosts Wales to Euros",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Broncos honor late coach Jamar Cain with dominant win: 'Wanted to have a special day for him'",
+       "url": "https://www.cbssports.com/nfl/news/broncos-honor-late-coach-jamar-cain-with-dominant-win/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "6:16 AM",
-     "headline": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-     "summary": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict.",
+     "time": "12:04 PM",
+     "headline": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+     "summary": "Jets, Titans, and Browns all have multiple first-round picks, while the Cardinals trades back into the first round to get their quarterback of the future amid historic turnover at the position.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+       "url": "https://www.cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "6:13 AM",
-     "headline": "Ferrari need 'reset' following 'anonymous' end to season",
-     "summary": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+     "time": "11:56 AM",
+     "headline": "College Football Playoff Power Rankings: Georgia on top, Wake Forest moves up after CFP field set",
+     "summary": "The Bulldogs lead our power rankings of the 12-team field that will battle it out for the CFP title",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Ferrari need 'reset' following 'anonymous' end to season",
-       "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "College Football Playoff Power Rankings: Georgia on top, Wake Forest moves up after CFP field set",
+       "url": "https://www.cbssports.com/college-football/news/cfp-playoff-ncaa-power-rankings-georgia-wake-forest-notre-dame/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "6:09 AM",
-     "headline": "Bezos consortium wins approval to buy Liverpool stake",
-     "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+     "time": "11:54 AM",
+     "headline": "SportsLine Newsletter Monday, December 7, 2026",
+     "summary": "Today's best bets + Parlay of the Day + NHL matinee + Cowboys-Seahawks MNF",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Bezos consortium wins approval to buy Liverpool stake",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "SportsLine Newsletter Monday, December 7, 2026",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "5:44 AM",
-     "headline": "Scheffler wins Hero World Challenge",
-     "summary": "Scottie Scheffler wins the Hero World Challenge by two shots ahead of Cam Young, as Tiger Woods ends the event in last place on his return to golf.",
+     "time": "11:54 AM",
+     "headline": "College Football Playoff bracket: Top picks, 2026 CFP predictions from proven model",
+     "summary": "SportsLine's model has revealed its college football picks for all 11 games in the 2026-27 CFP bracket",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Scheffler wins Hero World Challenge",
-       "url": "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "College Football Playoff bracket: Top picks, 2026 CFP predictions from proven model",
+       "url": "https://www.cbssports.com/betting/news/college-football-playoff-bracket-picks-2026-cfp-predictions/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "5:01 AM",
-     "headline": "Filer's need for speed - being the fastest female bowler in England",
-     "summary": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
+     "time": "11:46 AM",
+     "headline": "USMNT roster: Cavan Sullivan, Julian headline MLS-heavy roster for year-end friendly against Jamaica",
+     "summary": "Olympic Team head coach Steve Cherundolo will lead this week's camp after Mauricio Pochettino's departure for Manchester United",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Filer's need for speed - being the fastest female bowler in England",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "USMNT roster: Cavan Sullivan, Julian headline MLS-heavy roster for year-end friendly against Jamaica",
+       "url": "https://www.cbssports.com/soccer/news/usmnt-roster-cavan-sullivan-julian-mls-heavy-roster-year-end-friendly-against-jamaica/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "5:00 AM",
-     "headline": "Hamilton, Leclerc and the question that hangs over Ferrari",
-     "summary": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
+     "time": "11:41 AM",
+     "headline": "Winners and Losers from NCAA's debut NET/WAB rankings: Pac-12 starts strong as SEC's depth shines",
+     "summary": "On Monday, the NCAA dropped its first major data dump of the 2026-27 college basketball season. Here are the major takeaways",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Winners and Losers from NCAA's debut NET/WAB rankings: Pac-12 starts strong as SEC's depth shines",
+       "url": "https://www.cbssports.com/college-basketball/news/net-wab-rankings-debut-winners-losers-pac-12-utah-state-sec/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "4:56 AM",
-     "headline": "The young Lionesses with a point to prove before Brazil 2027",
-     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.",
+     "time": "11:34 AM",
+     "headline": "Norwich boss Clement to take medical leave from club",
+     "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "The young Lionesses with a point to prove before Brazil 2027",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo?at_medium=RSS&at_campaign=rss",
+       "title": "Norwich boss Clement to take medical leave from club",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "4:18 AM",
-     "headline": "Kyrgios denies Cash claims of misogynistic abuse",
-     "summary": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a charity event.",
+     "time": "11:34 AM",
+     "headline": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
+     "summary": "Denver released Dobbins last week after a one-game suspension for conduct detrimental to the team",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Kyrgios denies Cash claims of misogynistic abuse",
-       "url": "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
+       "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "4:13 AM",
-     "headline": "The no pros - the EFL managers bucking the trend",
-     "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
+     "time": "11:34 AM",
+     "headline": "Scottie Scheffler once again wins in Bahamas, Tiger Woods' return and LIV alumni dominate DP World Tour",
+     "summary": "The Monday Tee Sheet goes around the world after a spread-out weekend in golf",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "The no pros - the EFL managers bucking the trend",
-       "url": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Scottie Scheffler once again wins in Bahamas, Tiger Woods' return and LIV alumni dominate DP World Tour",
+       "url": "https://www.cbssports.com/golf/news/scottie-scheffler-tiger-woods-hero-world-challenge-2026-liv-golf-dp-world-tour/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "3:32 AM",
-     "headline": "Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist",
-     "summary": "Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.",
+     "time": "11:33 AM",
+     "headline": "Lane Kiffin hits incentive bonus for LSU's Liberty Bowl appearance despite 7-5 season",
+     "summary": "Even after missing the College Football Playoff, Kiffin is cashing in for having a winning record",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Hunt, Kane, Kerr, Littler, McIlroy and Weston on Sports Personality shortlist",
-       "url": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Lane Kiffin hits incentive bonus for LSU's Liberty Bowl appearance despite 7-5 season",
+       "url": "https://www.cbssports.com/college-football/news/lane-kiffin-incentive-bonus-lsu-liberty-bowl/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "3:32 AM",
-     "headline": "Kerr included in Sports Personality of the Year shortlist",
-     "summary": "Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.",
+     "time": "11:12 AM",
+     "headline": "UTEP hires Bobby Petrino: Veteran coach set to lead Miners after one season on Bill Belichick's UNC staff",
+     "summary": "The former Power Four head coach who holds Group of Six experience wants to lead a program again",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Kerr included in Sports Personality of the Year shortlist",
-       "url": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "UTEP hires Bobby Petrino: Veteran coach set to lead Miners after one season on Bill Belichick's UNC staff",
+       "url": "https://www.cbssports.com/college-football/news/utep-hires-bobby-petrino-head-coach/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "3:26 AM",
-     "headline": "Denmark out for 'revenge' against Scotland - Riemer",
-     "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
+     "time": "11:12 AM",
+     "headline": "2026 WWE Wrestlepalooza card, date, matches, rumors, predictions, match card, start time, location",
+     "summary": "Wrestlepalooza takes place in Perth, Australia, on Dec. 12 with three title matches set to take place",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Denmark out for 'revenge' against Scotland - Riemer",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "2026 WWE Wrestlepalooza card, date, matches, rumors, predictions, match card, start time, location",
+       "url": "https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-match-card-matches-date/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-07",
-     "time": "3:07 AM",
-     "headline": "A punch machine and overnight trains - Fury-Joshua talking points",
-     "summary": "BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff.",
+     "time": "11:07 AM",
+     "headline": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
+     "summary": "The BMF title is once again up for grabs this weekend in Las Vegas",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "A punch machine and overnight trains - Fury-Joshua talking points",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
+       "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-location-charles-oliveira-diego-lopes/",
        "bias": 0
       }
      ]
