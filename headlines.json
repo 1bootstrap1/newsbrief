@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-08T23:07:50Z",
+ "generated_at": "2026-12-08T23:11:34Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -33,6 +35,20 @@
     },
     {
      "date": "2026-12-08",
+     "time": "6:10 PM",
+     "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+     "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "What we know about New York subway killing of chef Liang Jie Cai",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
      "time": "5:58 PM",
      "headline": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
      "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
@@ -41,6 +57,20 @@
        "outlet": "Al Jazeera",
        "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
        "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:55 PM",
+     "headline": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+     "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
        "bias": -1
       }
      ]
@@ -103,20 +133,6 @@
     },
     {
      "date": "2026-12-08",
-     "time": "5:27 PM",
-     "headline": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-     "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
      "time": "5:23 PM",
      "headline": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
      "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
@@ -154,20 +170,6 @@
        "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
        "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "4:42 PM",
-     "headline": "What we know about New York subway killing of chef Liang Jie Cai",
-     "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "What we know about New York subway killing of chef Liang Jie Cai",
-       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
       }
      ]
     },
@@ -715,76 +717,6 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "5:57 PM",
-     "headline": "Seven things Solak thinks: Do Chargers risk losing Justin Herbert? Should Dak Prescott request a trade?",
-     "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Seven things Solak thinks: Do Chargers risk losing Justin Herbert? Should Dak Prescott request a trade?",
-       "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:57 PM",
-     "headline": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
-     "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
-       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:57 PM",
-     "headline": "Champions League live updates: Barça top City; Slavia stun Bayern",
-     "summary": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Champions League live updates: Barça top City; Slavia stun Bayern",
-       "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:56 PM",
-     "headline": "Shams' NBA buzz: What we're hearing on AD, expansion and more",
-     "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Shams' NBA buzz: What we're hearing on AD, expansion and more",
-       "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:56 PM",
-     "headline": "How Houston, Alabama, Duke and Georgia can pull out wins",
-     "summary": "A blockbuster doubleheader goes down Tuesday for the Jimmy V Classic at Madison Square Garden.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "How Houston, Alabama, Duke and Georgia can pull out wins",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
      "time": "5:56 PM",
      "headline": "Michigan eyes Jake Dickert of CFP-bound Wake Forest in Wolverines' search for next coach",
      "summary": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
@@ -793,34 +725,6 @@
        "outlet": "CBS Sports",
        "title": "Michigan eyes Jake Dickert of CFP-bound Wake Forest in Wolverines' search for next coach",
        "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:56 PM",
-     "headline": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
-     "summary": "Of the top 11 teams in the preseason AP poll, six fell way short of expectations. What went wrong? What's next?",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
-       "url": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:56 PM",
-     "headline": "Heisman race: Utah's Devon Dampier makes strong closing argument",
-     "summary": "Jeremiah Smith likely is out of reach, but the Utes QB had an amazing late-season push in our points race.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Heisman race: Utah's Devon Dampier makes strong closing argument",
-       "url": "https://www.espn.com/college-football/story/_/id/50714697/heisman-race-utah-devon-dampier",
        "bias": 0
       }
      ]
@@ -841,84 +745,182 @@
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "Bears cut former starting CB Stevenson after recent decrease in playing time",
-     "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+     "time": "5:40 PM",
+     "headline": "What to watch in UEFA Champions League on Wednesday: Arsenal vs. Real Madrid, Como back in action, more",
+     "summary": "Declan Rice and Jude Bellingham will battle in midfield as Jose Mourinho brings Real Madrid to London to face Arsenal in one of the season's biggest Champions League fixtures",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Bears cut former starting CB Stevenson after recent decrease in playing time",
-       "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+       "outlet": "CBS Sports",
+       "title": "What to watch in UEFA Champions League on Wednesday: Arsenal vs. Real Madrid, Como back in action, more",
+       "url": "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
-     "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+     "time": "5:38 PM",
+     "headline": "Manchester City reminded of Rodri's excellence in Champions League loss to Barcelona",
+     "summary": "The former Man City star and Ballon d'Or winner ran the show against his old club, who struggled to compete with Barca's midfield",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
-       "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+       "outlet": "CBS Sports",
+       "title": "Manchester City reminded of Rodri's excellence in Champions League loss to Barcelona",
+       "url": "https://www.cbssports.com/soccer/news/manchester-city-reminded-of-rodris-excellence-in-champions-league-loss-to-barcelona/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
-     "summary": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
+     "time": "5:37 PM",
+     "headline": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+     "summary": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
-       "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
+       "outlet": "CBS Sports",
+       "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+       "url": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "Mora allegedly abused staff, meddled in player medical care at Colorado St.",
-     "summary": "Interviews and documents released by Colorado State suggest former coach Jim Mora abused staff and meddled in player medical care during his brief tenure at the school.",
+     "time": "5:29 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Hawks-Celtics, Alabama-Houston, NBA, college basketball",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Mora allegedly abused staff, meddled in player medical care at Colorado St.",
-       "url": "https://www.espn.com/college-football/story/_/id/50725104/mora-tenure-csu-marked-allegations-abuse",
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Hawks-Celtics, Alabama-Houston, NBA, college basketball",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-hawks-celtics-alabama-houston-nba-college-basketball/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "🏒 NHL trade tiers: Which superstars could be on the move?",
-     "summary": "Here's a look at the shocking superstar possibilities, pending free agents and bargain beauties.",
+     "time": "5:26 PM",
+     "headline": "Maher targets Olympics after season-ending surgery",
+     "summary": "USA star Ilona Maher is confident of reaching the Olympic Games in 2028, despite having season-ending hamstring surgery.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "🏒 NHL trade tiers: Which superstars could be on the move?",
-       "url": "https://www.espn.com/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts",
+       "outlet": "BBC Sport",
+       "title": "Maher targets Olympics after season-ending surgery",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c623j2gmd1xlo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "5:45 PM",
-     "headline": "Sources: Michigan speaks with Wake Forest's Dickert about open job",
-     "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel on Tuesday.",
+     "time": "5:26 PM",
+     "headline": "Why it's good news that MLB and the MLBPA are already negotiating during the lockout",
+     "summary": "The two sides are expected to go back to the table on Thursday, unlike the last lockout, when they waited nearly six weeks to talk again",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sources: Michigan speaks with Wake Forest's Dickert about open job",
-       "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+       "outlet": "CBS Sports",
+       "title": "Why it's good news that MLB and the MLBPA are already negotiating during the lockout",
+       "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-lockout-negotiations-good-news/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:15 PM",
+     "headline": "Use DraftKings promo code to get $150 in bonus bets for Hawks-Celtics, Spurs-Grizzlies, NBA Cup on Tuesday",
+     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NBA, NFL betting on Tuesday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use DraftKings promo code to get $150 in bonus bets for Hawks-Celtics, Spurs-Grizzlies, NBA Cup on Tuesday",
+       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-hawks-celtics-spurs-grizzlies-nba-cup-tuesday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:14 PM",
+     "headline": "White apologised to Obamas for Hokit insults",
+     "summary": "UFC chief executive Dana White telephoned Barack Obama to apologise for misogynistic comments made by Josh Hokit about the ex-US president's wife.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "White apologised to Obamas for Hokit insults",
+       "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:10 PM",
+     "headline": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+     "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-14-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:01 PM",
+     "headline": "Celtics vs. Hawks prediction, odds, time: 2026 NBA Cup semifinal picks for Dec. 8 from proven model",
+     "summary": "SportsLine's model reveals its Boston Celtics vs. Atlanta Hawks NBA Cup 2026 semifinal best bets on Tuesday night",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Celtics vs. Hawks prediction, odds, time: 2026 NBA Cup semifinal picks for Dec. 8 from proven model",
+       "url": "https://www.cbssports.com/betting/news/celtics-hawks-prediction-odds-time-2026-nba-cup-semifinal-picks-best-bets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:00 PM",
+     "headline": "Illinois vs. Minnesota prediction, odds: 2026 college basketball picks for Tuesday, Dec. 8 by proven model",
+     "summary": "SportsLine model reveals its college basketball picks for the Minnesota Golden Gophers vs. No. 2 Illinois Fighting Illini as they get Big Ten play underway",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Illinois vs. Minnesota prediction, odds: 2026 college basketball picks for Tuesday, Dec. 8 by proven model",
+       "url": "https://www.cbssports.com/betting/news/illinois-minnesota-prediction-odds-2026-college-basketball-picks-best-bets-tuesday-december-8/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:12 PM",
+     "headline": "2027 FIFA Women's World Cup draw, explained: How to watch, format, more",
+     "summary": "Explainer: 2027 FIFA Women's World Cup draw",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2027 FIFA Women's World Cup draw, explained: How to watch, format, more",
+       "url": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-draw-explained-how-to-watch-format-more/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:06 PM",
+     "headline": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+     "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
