@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-08T17:20:37Z",
+ "generated_at": "2026-12-08T23:07:50Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -27,7 +25,7 @@
       },
       {
        "outlet": "The Guardian",
-       "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+       "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
        "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
        "bias": -1
       }
@@ -35,61 +33,83 @@
     },
     {
      "date": "2026-12-08",
-     "time": "10:59 AM",
-     "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-     "summary": "Progressive US congresswoman says she’ll run to succeed Chuck Schumer when he retires in two years US politics live – latest updates Alexandria Ocasio-Cortez has announced she will run for the US Senate in 2028.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
-       "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "12:10 PM",
-     "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-     "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "12:06 PM",
-     "headline": "China and Russia pledge closer security ties at Beijing talks",
-     "summary": "China says both sides oppose Japan’s military build-up, while Russia seeks closer coordination at the United Nations.",
+     "time": "5:58 PM",
+     "headline": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+     "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "China and Russia pledge closer security ties at Beijing talks",
-       "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+       "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+       "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "12:04 PM",
-     "headline": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
-     "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring…",
+     "time": "5:46 PM",
+     "headline": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+     "summary": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf claims he ordered commanders to target U.S. warships if they advanced during peace talks with JD Vance.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+       "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:38 PM",
+     "headline": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+     "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+       "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:37 PM",
+     "headline": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "summary": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
+       "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:27 PM",
+     "headline": "PM’s plan for care overhaul in England will not fix system, official review to say",
+     "summary": "Exclusive: Ministers will need to go further than offering older people free personal care at home, Louise Casey-led review to say Scathing Casey report into adult social care in England will put families first Andy Burnham’s plan to provide some free…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
+       "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:27 PM",
+     "headline": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+     "summary": "Gavin Newsom, Zohran Mamdani and Abdul El-Sayed among Democrats welcoming New York congresswoman’s announcement Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One quick note, as we continue to bring you the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
        "bias": -1
       }
@@ -97,141 +117,113 @@
     },
     {
      "date": "2026-12-08",
-     "time": "11:59 AM",
-     "headline": "Barcelona vs Manchester City LIVE: UEFA Champions League",
-     "summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Erling Haaland headlines.",
+     "time": "5:23 PM",
+     "headline": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+     "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
-       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
+       "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:56 AM",
-     "headline": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-     "summary": "Visitors can explore ruins of Ludus Magnus, where fighters trained before entering nearby Colosseum Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-       "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:55 AM",
-     "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
-     "summary": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a statement.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-       "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:54 AM",
-     "headline": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-     "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close to elections, as long as it’s done…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:54 AM",
-     "headline": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
-     "summary": "Schoolgirl’s body found in woodland area in Blaina by member of the public in June, two days after she went missing A 14-year-old boy has been found guilty of murdering a teenage girl by stabbing her to death in a woodland area within walking distance of her…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Boy, 14, found guilty of murdering Lilly Jones in south Wales",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/08/boy-14-guilty-murdering-lilly-jones-blaina-south-wales",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:53 AM",
-     "headline": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-     "summary": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers.",
+     "time": "5:18 PM",
+     "headline": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+     "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
-       "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+       "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+       "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:52 AM",
-     "headline": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-     "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe…",
+     "time": "4:58 PM",
+     "headline": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+     "summary": "Home delivery and direct-to-boot shopping services suspended as grocer giant ‘rapidly’ investigates hack and website remains down Get our breaking news email , free app or daily news podcast Woolworths’ website and apps remain offline and customers are being…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-       "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+       "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+       "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:51 AM",
-     "headline": "World on borrowed time with AI safety, Microsoft warns",
-     "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+     "time": "4:42 PM",
+     "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+     "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "World on borrowed time with AI safety, Microsoft warns",
-       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+       "title": "What we know about New York subway killing of chef Liang Jie Cai",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:50 AM",
-     "headline": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-     "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales.",
+     "time": "4:41 PM",
+     "headline": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+     "summary": "Another 124 sailors on carrier groups attempted suicide in same period, raising questions about strain of deployment Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+       "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:42 AM",
-     "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
-     "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+     "time": "4:27 PM",
+     "headline": "Beijing residents react to NYC subway killing of Chinese immigrant",
+     "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
      "sources": [
       {
-       "outlet": "BBC News",
-       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:11 PM",
+     "headline": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
+     "summary": "British troops are digging trenches and tunnels along Estonia's Russian border on a scale not seen since the Cold War, as a NATO ally warns of war by 2028.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
+       "url": "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:09 PM",
+     "headline": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+     "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+       "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+       "bias": -1
       }
      ]
     }
@@ -241,6 +233,118 @@
    "id": "national",
    "name": "Regional & National",
    "items": [
+    {
+     "date": "2026-12-08",
+     "time": "5:43 PM",
+     "headline": "What to know as Rep. Alexandria Ocasio-Cortez announces run for Senate",
+     "summary": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and explains what it means for the presidential field.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "What to know as Rep. Alexandria Ocasio-Cortez announces run for Senate",
+       "url": "https://www.cbsnews.com/video/what-to-know-as-rep-alexandria-ocasio-cortez-announces-run-for-senate/",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+       "url": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
+       "bias": -1
+      },
+      {
+       "outlet": "NPR",
+       "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+       "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "3:55 PM",
+     "headline": "Judge tosses murder case for man who spent decades on death row",
+     "summary": "A judge dismissed a murder charge Tuesday against a 71-year-old man who spent decades on death row for a 1985 killing, after belated DNA tests didn't link him to the crime.",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Utah judge throws out murder case against man who spent decades on death row",
+       "url": "https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033",
+       "bias": -1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Judge tosses murder case for man who spent decades on death row",
+       "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+       "bias": 0
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Utah judge throws out murder case against man who spent decades on death row",
+       "url": "https://www.pbs.org/newshour/nation/utah-judge-throws-out-murder-case-against-man-who-spent-decades-on-death-row",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:24 PM",
+     "headline": "One of the men accused in Tasia Fortune's death is released over lack of evidence",
+     "summary": "A judge in Mississippi ordered the release of one of three Black men charged in the hanging of a Black woman found in a tree this summer, issuing the decision after a prosecutor said Tuesday there wasn't enough evidence to move forward for now.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "One of the men accused in Tasia Fortune's death is released over lack of evidence",
+       "url": "https://www.pbs.org/newshour/nation/one-of-the-men-accused-in-tasia-fortunes-death-is-released-over-lack-of-evidence",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Man accused in Tasia Fortune death released after prosecutors say not enough evidence",
+       "url": "https://abcnews.com/US/wireStory/man-accused-tasia-fortunes-death-released-after-prosecutors-138764948",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:12 PM",
+     "headline": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
+     "summary": "Nvidia agreed to \"non-public\" conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company, according to a transcript of congressional testimony from the company's top lawyer that was released Monday.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Nvidia and China agreed to 'non-public' conditions for key technology, testimony shows",
+       "url": "https://www.pbs.org/newshour/politics/nvidia-and-china-agreed-to-non-public-conditions-for-key-technology-testimony-shows",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+       "url": "https://abcnews.com/US/wireStory/nvidia-agreed-public-conditions-china-key-technology-testimony-138733466",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "2:41 PM",
+     "headline": "Arkansas will suspend attorneys after bar exam scores were manipulated in grade-changing scandal",
+     "summary": "The Arkansas Supreme Court ruled Monday that the suspended attorneys will have to retake and pass the exam or successfully challenge their suspensions to regain their state law licenses.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Arkansas will suspend attorneys after bar exam scores were manipulated in grade-changing scandal",
+       "url": "https://www.pbs.org/newshour/nation/arkansas-will-suspend-attorneys-after-bar-exam-scores-were-manipulated-in-grade-changing-scandal",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Arkansas will suspend attorneys whose bar exam scores were manipulated in scandal",
+       "url": "https://abcnews.com/US/wireStory/arkansas-suspend-attorneys-bar-exam-scores-manipulated-grade-138732636",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-08",
      "time": "11:47 AM",
@@ -263,137 +367,63 @@
     },
     {
      "date": "2026-12-08",
-     "time": "11:13 AM",
-     "headline": "Ocasio-Cortez announces Senate bid to replace Schumer",
-     "summary": "New York Rep. Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the U.S. Senate. The announcement has implications well beyond New York, reshaping not only the race to replace Chuck Schumer but also the field of potential Democratic…",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Ocasio-Cortez announces Senate bid to replace Schumer",
-       "url": "https://www.cbsnews.com/news/alexandria-ocasio-cortez-aoc-senate-race-chuck-schumer/",
-       "bias": 0
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
-       "url": "https://www.pbs.org/newshour/politics/ocasio-cortez-announces-2028-senate-campaign-to-replace-schumer",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "10:28 AM",
-     "headline": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
-     "summary": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and explains what it means for the presidential field.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
-       "url": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
-       "bias": -1
-      },
-      {
-       "outlet": "NPR",
-       "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-       "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "3:12 AM",
-     "headline": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
-     "summary": "The Trump administration has secretly tapped at least $300 million in settlement payments from TikTok and other defendants to fund the president's controversial makeover of Washington, including the White House ballroom and his proposed triumphal arch.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
-       "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
-       "bias": 1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
-       "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "12:11 PM",
-     "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
-     "summary": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China, the Justice Department alleged in an indictment unsealed on…",
+     "time": "6:03 PM",
+     "headline": "There is a term for the fatigue people of color feel over persistent racism in the U.S.",
+     "summary": "\"Racial battle fatigue\" is a cumulative mental, emotional and physical toll of encountering racism repeatedly, researchers say.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
-       "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+       "title": "There is a term for the fatigue people of color feel over persistent racism in the U.S.",
+       "url": "https://www.pbs.org/newshour/nation/there-is-a-term-for-the-fatigue-people-of-color-feel-over-persistent-racism-in-the-u-s",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "12:11 PM",
-     "headline": "Inside Waltz’s whirlwind trip with Trump that landed him the White House press secretary gig",
-     "summary": "President Donald Trump picked Mike Waltz as press secretary aboard Air Force One, a source says, as the White House braces for oversight battles.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Inside Waltz’s whirlwind trip with Trump that landed him the White House press secretary gig",
-       "url": "https://www.foxnews.com/politics/inside-waltz-whirlwind-trip-trump-landed-white-house-press-secretary-gig",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "12:05 PM",
-     "headline": "Suspected killer caught with \"blood on his hands,\" DHS says",
-     "summary": "Terry Kanmacher was arrested at Minneapolis-St. Paul International Airport while attempting to return to France just hours after the murder in Omaha, according to law enforcement.",
+     "time": "5:59 PM",
+     "headline": "Details on Supreme Court case over Arizona laws aimed at addressing noncitizen voting",
+     "summary": "The Supreme Court on Tuesday heard arguments over two Arizona voter registration laws. CBS News election law contributor David Becker has more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Suspected killer caught with \"blood on his hands,\" DHS says",
-       "url": "https://www.cbsnews.com/news/omaha-murder-childcare-worker-lauren-becker-terry-kanmacher/",
+       "title": "Details on Supreme Court case over Arizona laws aimed at addressing noncitizen voting",
+       "url": "https://www.cbsnews.com/video/details-on-supreme-court-case-over/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "12:00 PM",
-     "headline": "Chinese nationals indicted for allegedly diverting Nvidia tech to China for Megaspeed, others",
-     "summary": "The Justice Department charged three Chinese nationals for allegedly conspiring to divert computer servers with Nvidia technology to China on behalf of Megaspeed and other companies, in violation of U.S. export control laws.",
+     "time": "5:37 PM",
+     "headline": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+     "summary": "Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada's history.",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "Chinese nationals indicted for allegedly diverting Nvidia tech to China for Megaspeed, others",
-       "url": "https://www.foxnews.com/politics/chinese-nationals-indicted-allegedly-diverting-nvidia-tech-china-megaspeed-others",
-       "bias": 1
+       "outlet": "PBS NewsHour",
+       "title": "Lawsuit says ChatGPT helped Canada school shooter avoid detection as she plotted killings",
+       "url": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings",
+       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "12:00 PM",
-     "headline": "Cotton presses Bessent on data center loophole for Chinese firms",
-     "summary": "\"The location of a data center should not determine whether safeguards on advanced American technology apply,\" Sen. Tom Cotton wrote in a letter to Treasury Secretary Scott Bessent.",
+     "time": "5:31 PM",
+     "headline": "Navy tallies suicides in carrier strike groups since Iran war began",
+     "summary": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Cotton presses Bessent on data center loophole for Chinese firms",
-       "url": "https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/",
+       "title": "Navy tallies suicides in carrier strike groups since Iran war began",
+       "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:56 AM",
+     "time": "5:25 PM",
      "headline": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
      "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
      "sources": [
@@ -407,70 +437,56 @@
     },
     {
      "date": "2026-12-08",
-     "time": "11:48 AM",
-     "headline": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-     "summary": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
+     "time": "5:10 PM",
+     "headline": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
+     "summary": "Capping a four-year investigation, Chairman Rick Crawford released a new report accusing the Intelligence Community of violating objectivity standards and misleading the public on \"Havana Syndrome.\"",
      "sources": [
       {
-       "outlet": "ABC News",
-       "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-       "url": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461",
-       "bias": -1
+       "outlet": "Fox News",
+       "title": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
+       "url": "https://www.foxnews.com/politics/us-intelligence-agencies-manipulated-havana-syndrome-medical-evidence-house-report-alleges",
+       "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:47 AM",
-     "headline": "Utah judge throws out murder case against man who spent decades on death row",
-     "summary": "A 71-year-old man who spent decades on death row for a 1985 killing will not be retried",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Utah judge throws out murder case against man who spent decades on death row",
-       "url": "https://abcnews.com/US/wireStory/utah-judge-throws-murder-case-man-spent-decades-138756033",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:47 AM",
-     "headline": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
-     "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
-       "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:45 AM",
-     "headline": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-     "summary": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, died Sunday in New York City, according to his family.",
+     "time": "5:03 PM",
+     "headline": "Forget Spotify: AMC A-Listers get their own Wrapped",
+     "summary": "AMC wants its A-Listers to reflect on just how obsessed with cinema they are with “That’s a Wrap,” which tallies stats about their moviegoing.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
-       "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
+       "title": "Forget Spotify: AMC A-Listers get their own Wrapped",
+       "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/amc-a-listers-wrapped-year-in-movies-rcna613573",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:41 AM",
-     "headline": "Russia targeting U.K. banks could impact Americans, experts warn",
-     "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
+     "time": "5:00 PM",
+     "headline": "AOC decides to play the long game: From the Politics Desk",
+     "summary": "In today’s edition, Ben Kamisar provides some historical context to Alexandria Ocasio-Cortez’s decision to run for a Senate seat over the White House.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "AOC decides to play the long game: From the Politics Desk",
+       "url": "https://www.nbcnews.com/politics/politics-news/aoc-decides-play-long-game-politics-desk-rcna613577",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "4:42 PM",
+     "headline": "Only half of U.S. workers can cover their basic needs, study finds",
+     "summary": "The share of U.S. workers who earn enough to afford basics like food and housing has fallen sharply in recent years, according to a recent analysis.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-       "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+       "title": "Only half of U.S. workers can cover their basic needs, study finds",
+       "url": "https://www.cbsnews.com/news/living-wage-study-full-time-workers-basic-expenses/",
        "bias": 0
       }
      ]
@@ -483,13 +499,139 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "12:16 PM",
-     "headline": "Caldwell County deputies seek help finding stolen nativity set",
-     "summary": "Deputies in Caldwell County are looking for the person who stole a full nativity scene from someone’s home.",
+     "time": "5:57 PM",
+     "headline": "‘We’re coming to find you’: NC firefighters train with Charlotte Fire for building collapses",
+     "summary": "When disaster strikes and people are trapped beneath the rubble, every move a rescuer makes matters. For the 25th year, Charlotte Fire is hosting specialized search and rescue training for firefighters from across North Carolina.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Caldwell County deputies seek help finding stolen nativity set",
+       "title": "‘We’re coming to find you’: NC firefighters train with Charlotte Fire for building collapses",
+       "url": "https://www.wsoctv.com/news/local/were-coming-find-you-nc-firefighters-train-with-charlotte-fire-building-collapses/PLLQWFTR5FE53JB5WT45O2RCLY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:49 PM",
+     "headline": "Deputies say man dressed as Buddy from ‘Elf’ seen relieving himself in public",
+     "summary": "Indiana authorities say a man dressed as Buddy from the “Elf” movie was apparently trying to spread some unwanted cheer.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Deputies say man dressed as Buddy from ‘Elf’ seen relieving himself in public",
+       "url": "https://www.wbtv.com/2026/12/08/deputies-say-man-dressed-buddy-elf-seen-relieving-himself-public/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:48 PM",
+     "headline": "Gender reveal prompts active shooter response at elementary school",
+     "summary": "A gender reveal party prompted a large police presence at Gracewood Elementary School on Tuesday.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Gender reveal prompts active shooter response at elementary school",
+       "url": "https://www.wbtv.com/2026/12/08/gender-reveal-prompts-active-shooter-response-elementary-school/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:46 PM",
+     "headline": "Carolina Panthers spread holiday joy to more than 1,200 children",
+     "summary": "More than 1,200 elementary school students from rural communities across North Carolina and South Carolina gathered at Bank of America Stadium Tuesday for a unique holiday celebration.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Carolina Panthers spread holiday joy to more than 1,200 children",
+       "url": "https://www.wsoctv.com/news/local/carolina-panthers-spread-holiday-joy-more-than-1200-children/WNPI3CKIVRG4TCA467C4QA5GLI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:42 PM",
+     "headline": "Mecklenburg County warns of rising kratom use among young people",
+     "summary": "Mecklenburg County health officials are warning about an increase in kratom use, particularly products containing a highly concentrated substance known as 7-OH.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Mecklenburg County warns of rising kratom use among young people",
+       "url": "https://www.wsoctv.com/news/local/mecklenburg-county-warns-rising-kratom-use-among-young-people/7H5WZBLY7FBEBD7LYU5CYAWZKY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:38 PM",
+     "headline": "Volunteer pilots to deliver Christmas gifts to Hurricane Helene survivors",
+     "summary": "More than two years after Hurricane Helene devastated western North Carolina, some families are still struggling to recover.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Volunteer pilots to deliver Christmas gifts to Hurricane Helene survivors",
+       "url": "https://www.wsoctv.com/news/local/volunteer-pilots-deliver-christmas-gifts-hurricane-helene-survivors/LONAFRKZ2BA5NLQLH4RLZULIPE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:37 PM",
+     "headline": "‘Leo deserved the chance to grow up’: Woman sentenced in beating death of 5-year-old",
+     "summary": "A 29-year-old woman was sentenced in connection with the 2023 death of a 5-year-old boy.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘Leo deserved the chance to grow up’: Woman sentenced in beating death of 5-year-old",
+       "url": "https://www.wbtv.com/2026/12/08/leo-deserved-chance-grow-up-woman-sentenced-beating-death-5-year-old/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:35 PM",
+     "headline": "Schaeffler plans $67.1 million expansion, bringing 307 jobs to Fort Mill area",
+     "summary": "Schaeffler Group is planning a $67.1 million expansion near Fort Mill that could bring 307 new jobs to York County.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Schaeffler plans $67.1 million expansion, bringing 307 jobs to Fort Mill area",
+       "url": "https://www.wsoctv.com/news/local/schaeffler-plans-671-million-expansion-bringing-307-jobs-fort-mill-area/3TRJYNGL6NHTPGRQE7HMOB35HY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:31 PM",
+     "headline": "Man says camera caught men buying his truck pulling fast one on him",
+     "summary": "A Charlotte-area man says two buyers sabotaged his truck during a test drive to trick him into selling it for thousands less than his asking price.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Man says camera caught men buying his truck pulling fast one on him",
+       "url": "https://www.wsoctv.com/news/local/man-says-camera-caught-men-buying-his-truck-pulling-fast-one-him/AIMATUVUXRBYROW5B7LKWKVEVI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:23 PM",
+     "headline": "Stolen Nativity scene returned to Caldwell County couple",
+     "summary": "A stolen Nativity scene is back in a Caldwell County couple’s front yard after deputies recovered the figurines about 10 miles from where they were taken over the weekend.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Stolen Nativity scene returned to Caldwell County couple",
        "url": "https://www.wsoctv.com/news/local/caldwell-county-deputies-seek-help-finding-stolen-nativity-scene/HGS24RA76NFRJONAACC7JWVBPE/",
        "bias": 0
       }
@@ -497,7 +639,7 @@
     },
     {
      "date": "2026-12-08",
-     "time": "12:15 PM",
+     "time": "5:22 PM",
      "headline": "Rock Hill neighbors complain of strong odors near recycling plant",
      "summary": "Complaints from Rock Hill residents about strong odors near a recycling plant prompted state environmental officials to visit the facility Monday.",
      "sources": [
@@ -511,182 +653,56 @@
     },
     {
      "date": "2026-12-08",
-     "time": "12:13 PM",
-     "headline": "Woman serving sentence for murder escapes prison by swapping clothes with daughter",
-     "summary": "“The haircut was the same, the look was the same, so it was very difficult to see the difference,” a prison spokesperson said. “It was very well prepared.”",
+     "time": "5:19 PM",
+     "headline": "New-Indy Containerboard to invest $170.5 million in York County expansion",
+     "summary": "A packaging manufacturer is investing $170.5 million to expand its operations in York County, a project expected to create 80 new jobs.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Woman serving sentence for murder escapes prison by swapping clothes with daughter",
-       "url": "https://www.wsoctv.com/news/trending/woman-serving-sentence-murder-escapes-prison-by-swapping-clothes-with-daughter/L44V2DDSZNE6HGJFCJUCUJLZEM/",
+       "title": "New-Indy Containerboard to invest $170.5 million in York County expansion",
+       "url": "https://www.wsoctv.com/news/local/new-indy-containerboard-invest-1705-million-york-county-expansion/HIR6BCTXVVHLVCA2UMYKLHNBUA/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "12:06 PM",
-     "headline": "Student involved in rollover crash near Huntersville high school",
-     "summary": "A student was involved in a rollover crash outside their Huntersville school Tuesday.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Student involved in rollover crash near Huntersville high school",
-       "url": "https://www.wsoctv.com/news/local/rollover-crash-under-investigation-near-huntersville-high-school/H3BHJJLTKBGJPMA64ZJVY2HCWI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "12:04 PM",
-     "headline": "Recall alert: 81K Jeeps recalled for potentially exceeding of tire speed rating",
-     "summary": "Certain 2023-2027 Jeep Compass models face a recall over potential tire failures caused by faulty engine software.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Recall alert: 81K Jeeps recalled for potentially exceeding of tire speed rating",
-       "url": "https://www.wsoctv.com/news/trending/recall-alert-81k-jeeps-recalled-potential-exceeding-tire-speed-rating/RRIFZ474SBBSDKUEPTJB4F2FKQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:55 AM",
-     "headline": "Here’s how a partial government shutdown could affect you and your family",
-     "summary": "A partial government shutdown could affect federal workers, benefits, passports, parks and services. See what may continue and what could be delayed.",
+     "time": "5:18 PM",
+     "headline": "25-year-old FedEx worker dies after accident at facility, officials say",
+     "summary": "A 25-year-old FedEx worker died after an accident at FedEx Ground in Twinsburg, Ohio, officials said. Twinsburg police are investigating.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Here’s how a partial government shutdown could affect you and your family",
-       "url": "https://www.wbtv.com/2026/12/08/heres-how-partial-government-shutdown-could-affect-you-your-family/",
+       "title": "25-year-old FedEx worker dies after accident at facility, officials say",
+       "url": "https://www.wbtv.com/2026/12/08/25-year-old-fedex-worker-dies-after-accident-facility-officials-say/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:48 AM",
-     "headline": "FORECAST: Cooler weather returns",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "time": "5:16 PM",
+     "headline": "Texts reveal CMS consultant sought to hide identity from district",
+     "summary": "Newly obtained emails and text messages show a consultant at the center of an ongoing Charlotte-Mecklenburg Schools investigation sought to conceal his firm’s involvement with the district.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "FORECAST: Cooler weather returns",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-cooler-weather-returns/2IKWESXXB5FXFH25JWL76WB3JI/",
+       "title": "Texts reveal CMS consultant sought to hide identity from district",
+       "url": "https://www.wsoctv.com/news/local/texts-reveal-cms-consultant-sought-hide-identity-district/UL3QHEOOXBGA3HZME2DMF4YPXU/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:43 AM",
-     "headline": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices",
-     "summary": "Researchers say in a report that rapid growth of data centers across America is delaying the closure of fossil fuel plants and raising electricity prices.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices",
-       "url": "https://www.wbtv.com/2026/12/08/report-links-data-center-growth-delayed-fossil-fuel-plant-closures-higher-electricity-prices/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:38 AM",
-     "headline": "Kennedy Center Honors go on while historic venue remains closed",
-     "summary": "The 49th Kennedy Center Honors moved to Capital One Arena due to renovations, featuring honorees like Paul Anka and Andy Garcia.",
+     "time": "5:14 PM",
+     "headline": "SBI investigating Anson County Utilities Department after complaints",
+     "summary": "The State Bureau of Investigation is investigating Anson County’s Utilities Department following allegations of missing equipment and billing errors, Anson County Chairman Jamie Caudle confirmed Tuesday.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Kennedy Center Honors go on while historic venue remains closed",
-       "url": "https://www.wsoctv.com/news/trending/kennedy-center-honors-go-while-historic-venue-remains-closed/M3QPGCIL3FFCLCACMHCPZVCA6A/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:34 AM",
-     "headline": "Over 2,000 gather in Charlotte to welcome home deployed airmen",
-     "summary": "More than 2,000 Airmen and family members gathered Saturday at the Charlotte Air National Guard Base for a welcome home celebration and family day.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Over 2,000 gather in Charlotte to welcome home deployed airmen",
-       "url": "https://www.wsoctv.com/news/local/over-2000-gather-charlotte-welcome-home-deployed-airmen/H4CQBNH4TFH2XMY7KPM4LABNRU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:34 AM",
-     "headline": "Neighbor kicks down door to save dog during apartment fire",
-     "summary": "A woman in Ohio is thankful for her neighbor who kicked down her apartment door to save her dog during a fire Tuesday.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Neighbor kicks down door to save dog during apartment fire",
-       "url": "https://www.wbtv.com/2026/12/08/neighbor-kicks-down-door-save-dog-during-apartment-fire/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:22 AM",
-     "headline": "Michael Jackson’s jacket from ‘Thriller’ music video sells for $13.3M at auction",
-     "summary": "The jacket worn by the King of Pop is now the most expensive piece of clothing from a music video ever sold at an auction.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Michael Jackson’s jacket from ‘Thriller’ music video sells for $13.3M at auction",
-       "url": "https://www.wsoctv.com/news/trending/michael-jacksons-jacket-thriller-video-sells-133m-auction/G6L47IVWIJD7ZH4QJJ7PHHIAGQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:20 AM",
-     "headline": "3 new Mecklenburg County commissioners sworn in",
-     "summary": "The Mecklenburg County Commission swore in three new members Monday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "3 new Mecklenburg County commissioners sworn in",
-       "url": "https://www.wsoctv.com/news/local/3-new-mecklenburg-county-commissioners-sworn/2P2ZA63AUFGTZCGUNN2CWRGZXE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:18 AM",
-     "headline": "Mobile driver’s licenses delayed in North Carolina: Here’s when they could launch",
-     "summary": "Mobile licenses were previously on track to launch by the end of 2026.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Mobile driver’s licenses delayed in North Carolina: Here’s when they could launch",
-       "url": "https://www.wbtv.com/2026/12/08/mobile-drivers-licenses-delayed-north-carolina-heres-when-they-could-launch/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:12 AM",
-     "headline": "‘I’m going to kill you’: Neighbor recalls encounter with man fatally shot by Gaston County homeowner",
-     "summary": "The neighbor said he was home Sunday night when the man knocked on his front door.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘I’m going to kill you’: Neighbor recalls encounter with man fatally shot by Gaston County homeowner",
-       "url": "https://www.wbtv.com/2026/12/08/im-going-kill-you-neighbor-recalls-encounter-with-man-fatally-shot-by-gaston-county-homeowner/",
+       "title": "SBI investigating Anson County Utilities Department after complaints",
+       "url": "https://www.wsoctv.com/news/local/sbi-investigating-anson-county-utilities-department-after-complaints/H5YHOQ3SZNERTKXJZO6GX7EKYQ/",
        "bias": 0
       }
      ]
@@ -699,210 +715,210 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "11:59 AM",
-     "headline": "Man Utd fan group rules out protest before Leipzig game",
-     "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+     "time": "5:57 PM",
+     "headline": "Seven things Solak thinks: Do Chargers risk losing Justin Herbert? Should Dak Prescott request a trade?",
+     "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Man Utd fan group rules out protest before Leipzig game",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Seven things Solak thinks: Do Chargers risk losing Justin Herbert? Should Dak Prescott request a trade?",
+       "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:58 AM",
-     "headline": "Athletes should not be punished if their country is at war - Coventry",
-     "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
+     "time": "5:57 PM",
+     "headline": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
+     "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Athletes should not be punished if their country is at war - Coventry",
-       "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Power Rankings: Best and worst teams after 13 weeks, plus X factors for the final stretch",
+       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:53 AM",
-     "headline": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
-     "summary": "Lupoi's speech about toughness didn't sit well with some Cal starters. After the NC State loss, Ron Rivera started showing up to nearly every meeting",
+     "time": "5:57 PM",
+     "headline": "Champions League live updates: Barça top City; Slavia stun Bayern",
+     "summary": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Champions League live updates: Barça top City; Slavia stun Bayern",
+       "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:56 PM",
+     "headline": "Shams' NBA buzz: What we're hearing on AD, expansion and more",
+     "summary": "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Shams' NBA buzz: What we're hearing on AD, expansion and more",
+       "url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:56 PM",
+     "headline": "How Houston, Alabama, Duke and Georgia can pull out wins",
+     "summary": "A blockbuster doubleheader goes down Tuesday for the Jimmy V Classic at Madison Square Garden.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "How Houston, Alabama, Duke and Georgia can pull out wins",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:56 PM",
+     "headline": "Michigan eyes Jake Dickert of CFP-bound Wake Forest in Wolverines' search for next coach",
+     "summary": "Michigan's search remains active as the Wolverines evaluate multiple candidates, with a fast-moving process expected to gain clarity soon",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "A pregame speech, a locker room on edge and the end of Tosh Lupoi's short-lived run at Cal",
-       "url": "https://www.cbssports.com/college-football/news/cal-football-tosh-lupoi-exit-ron-rivera-takeover/",
+       "title": "Michigan eyes Jake Dickert of CFP-bound Wake Forest in Wolverines' search for next coach",
+       "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:48 AM",
-     "headline": "Fanatics Sportsbook Arkansas promo code: Use CBSFAN26 for up to $1,000 in FanCash when app launches Wednesday",
-     "summary": "Fanatics Sportsbook becomes the third major betting app in Arkansas this week. Here's what new users can get with promo code CBSFAN26, and what's on the board for the first couple of weeks.",
+     "time": "5:56 PM",
+     "headline": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
+     "summary": "Of the top 11 teams in the preseason AP poll, six fell way short of expectations. What went wrong? What's next?",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
+       "url": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:56 PM",
+     "headline": "Heisman race: Utah's Devon Dampier makes strong closing argument",
+     "summary": "Jeremiah Smith likely is out of reach, but the Utes QB had an amazing late-season push in our points race.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Heisman race: Utah's Devon Dampier makes strong closing argument",
+       "url": "https://www.espn.com/college-football/story/_/id/50714697/heisman-race-utah-devon-dampier",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "5:54 PM",
+     "headline": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
+     "summary": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Fanatics Sportsbook Arkansas promo code: Use CBSFAN26 for up to $1,000 in FanCash when app launches Wednesday",
-       "url": "https://www.cbssports.com/betting/news/fanatics-sportsbook-arkansas-promo-code-use-cbsfan26-for-up-to-1000-in-fancash-when-app-launches-wednesday/",
+       "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
+       "url": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:48 AM",
-     "headline": "Spurs vs. Grizzlies prediction, odds, time: 2026 NBA Cup semifinal picks for Dec. 8 from advanced model",
-     "summary": "SportsLine's model reveals its San Antonio Spurs vs. Memphis Grizzlies NBA Cup 2026 semifinal best bets on Tuesday night",
+     "time": "5:45 PM",
+     "headline": "Bears cut former starting CB Stevenson after recent decrease in playing time",
+     "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Spurs vs. Grizzlies prediction, odds, time: 2026 NBA Cup semifinal picks for Dec. 8 from advanced model",
-       "url": "https://www.cbssports.com/betting/news/spurs-grizzlies-prediction-odds-time-2026-nba-cup-semifinal-picks-bets/",
+       "outlet": "ESPN",
+       "title": "Bears cut former starting CB Stevenson after recent decrease in playing time",
+       "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:46 AM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Celtics-Hawks, Spurs-Grizzlies, NBA Cup Tuesday",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, NFL betting on Tuesday",
+     "time": "5:45 PM",
+     "headline": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+     "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Celtics-Hawks, Spurs-Grizzlies, NBA Cup Tuesday",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-celtics-hawks-spurs-grizzlies-nba-cup-tuesday/",
+       "outlet": "ESPN",
+       "title": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+       "url": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:45 AM",
-     "headline": "How Kelvin Sampson has Houston No. 1 again: Chief reason for Cougars' success is 71-year-old coach's intensity",
-     "summary": "Watching a Houston shootround shows why Sampson is the perfect coach at the perfect time for the Cougars",
+     "time": "5:45 PM",
+     "headline": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
+     "summary": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "How Kelvin Sampson has Houston No. 1 again: Chief reason for Cougars' success is 71-year-old coach's intensity",
-       "url": "https://www.cbssports.com/college-basketball/news/houston-coach-kelvin-sampson-cougars-alabama-jimmy-v-classic/",
+       "outlet": "ESPN",
+       "title": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
+       "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:42 AM",
-     "headline": "Ethiopian athlete Gesese killed and body hidden under bed",
-     "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+     "time": "5:45 PM",
+     "headline": "Mora allegedly abused staff, meddled in player medical care at Colorado St.",
+     "summary": "Interviews and documents released by Colorado State suggest former coach Jim Mora abused staff and meddled in player medical care during his brief tenure at the school.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Ethiopian athlete Gesese killed and body hidden under bed",
-       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Mora allegedly abused staff, meddled in player medical care at Colorado St.",
+       "url": "https://www.espn.com/college-football/story/_/id/50725104/mora-tenure-csu-marked-allegations-abuse",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:34 AM",
-     "headline": "Celtics vs. Hawks odds, prediction, NBA Cup picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "summary": "Boston and Atlanta meet on Tuesday in the NBA Cup semifinals",
+     "time": "5:45 PM",
+     "headline": "🏒 NHL trade tiers: Which superstars could be on the move?",
+     "summary": "Here's a look at the shocking superstar possibilities, pending free agents and bargain beauties.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Celtics vs. Hawks odds, prediction, NBA Cup picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-       "url": "https://www.cbssports.com/prediction/news/celtics-vs-hawks-odds-prediction-nba-cup-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+       "outlet": "ESPN",
+       "title": "🏒 NHL trade tiers: Which superstars could be on the move?",
+       "url": "https://www.espn.com/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "time": "11:30 AM",
-     "headline": "Scott Boras isn't buying the cross-sport comparison for why MLB owners insist they need a salary cap",
-     "summary": "Unlike the other sports at the time they installed a cap, MLB is thriving right now",
+     "time": "5:45 PM",
+     "headline": "Sources: Michigan speaks with Wake Forest's Dickert about open job",
+     "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel on Tuesday.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Scott Boras isn't buying the cross-sport comparison for why MLB owners insist they need a salary cap",
-       "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:24 AM",
-     "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks for December 8",
-     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks for December 8",
-       "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-from-top-online-betting-apps-sportsbooks-for-december-8/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:23 AM",
-     "headline": "What could have been: How Cowboys' defense has cost Dak Prescott a Hall of Fame career",
-     "summary": "It was another embarrassing performance by Dallas' defense on Monday as we approach another lost year for Prescott",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "What could have been: How Cowboys' defense has cost Dak Prescott a Hall of Fame career",
-       "url": "https://www.cbssports.com/nfl/news/how-dallas-cowboys-defense-has-cost-dak-prescott-hall-of-fame-career/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:21 AM",
-     "headline": "NFL pretenders and contenders after Week 13: Vikings for real, no faith in Giants or Steelers",
-     "summary": "Breaking down the 14 teams currently holding playoff spots to see who has a legitimate shot to hoist the Lombardi Trophy and who is skating on thin ice",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL pretenders and contenders after Week 13: Vikings for real, no faith in Giants or Steelers",
-       "url": "https://www.cbssports.com/nfl/news/nfl-pretenders-contenders-week-13-playoff-picture-vikings-giants-steelers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:20 AM",
-     "headline": "Former UNC staffer files lawsuit, alleges racial discrimination by ex-GM Michael Lombardi",
-     "summary": "The former employee claims North Carolina fostered a hostile work environment and retaliated against him after raising concerns",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Former UNC staffer files lawsuit, alleges racial discrimination by ex-GM Michael Lombardi",
-       "url": "https://www.cbssports.com/college-football/news/unc-lawsuit-michael-lombardi-racial-discrimination/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "11:20 AM",
-     "headline": "Week 14 Fantasy football waiver wire: Sione Vaki deserves priority as we await Jahmyr Gibbs injury updates",
-     "summary": "The rookie backup offers top-15 upside against a Titans defense that has surrendered seven touchdowns to running backs over its past four games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 14 Fantasy football waiver wire: Sione Vaki deserves priority as we await Jahmyr Gibbs injury updates",
-       "url": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-waiver-wire-sione-vaki-deserves-priority-as-we-await-jahmyr-gibbs-injury-updates/",
+       "outlet": "ESPN",
+       "title": "Sources: Michigan speaks with Wake Forest's Dickert about open job",
+       "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
        "bias": 0
       }
      ]
