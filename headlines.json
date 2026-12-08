@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:12:22Z",
+ "generated_at": "2026-12-08T12:16:05Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,7 +15,7 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "7:02 AM",
+     "time": "6:56 AM",
      "headline": "Germany’s far-right AfD candidate elected state premier of Saxony-Anhalt – Europe live",
      "summary": "Win for candidate Ulrich Siegmund means country now has its first far-right state government since the end of the second world war Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been…",
      "sources": [
@@ -44,20 +44,6 @@
        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "7:05 AM",
-     "headline": "Grid operator issues power supply alert in Great Britain for second day in a row",
-     "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight Business live – latest updates Great Britain faces an electricity squeeze for the second day in a row on Tuesday, the grid operator has warned…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-       "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-       "bias": -1
       }
      ]
     },
@@ -228,6 +214,20 @@
        "bias": -1
       }
      ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "6:35 AM",
+     "headline": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+       "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
     }
    ]
   },
@@ -251,6 +251,20 @@
        "outlet": "PBS NewsHour",
        "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
        "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "time": "7:15 AM",
+     "headline": "Germany's far-right AfD wins state leadership post for first time",
+     "summary": "For the first time since WWII, a German state will have a far-right leader, as the AfD's Ulrich Siegmund secures the Saxony-Anhalt premiership.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Germany's far-right AfD wins state leadership post for first time",
+       "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
        "bias": 0
       }
      ]
@@ -436,20 +450,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-08",
-     "time": "5:00 AM",
-     "headline": "Inside one company's plans to mass-produce nuclear power",
-     "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "Inside one company's plans to mass-produce nuclear power",
-       "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -457,6 +457,20 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-08",
+     "time": "7:09 AM",
+     "headline": "Midweek rain chance coming to Carolinas as temperatures cool: Here’s when",
+     "summary": "Charlotte’s next rain chance will come late Wednesday into Thursday.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Midweek rain chance coming to Carolinas as temperatures cool: Here’s when",
+       "url": "https://www.wbtv.com/2026/12/08/midweek-rain-chance-coming-carolinas-temperatures-cool-heres-when/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-08",
      "time": "6:57 AM",
@@ -649,20 +663,6 @@
        "outlet": "WBTV",
        "title": "West Charlotte residents affected by I-77 project will help guide $300 million in community benefits",
        "url": "https://www.wbtv.com/2026/12/08/west-charlotte-residents-affected-by-i-77-project-will-help-guide-300-million-community-benefits/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "time": "10:49 PM",
-     "headline": "Months away from the 2027 World Military Games, is Charlotte ready?",
-     "summary": "Charlotte leaders fear next year’s Military World Games may not actually happen.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Months away from the 2027 World Military Games, is Charlotte ready?",
-       "url": "https://www.wsoctv.com/news/local/months-away-2027-world-military-games-is-charlotte-ready/LYD5DZIF45BE7OEIRCRGCDFRGQ/",
        "bias": 0
       }
      ]
