@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:17:09Z",
+ "generated_at": "2026-12-09T23:19:10Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -283,6 +283,26 @@
     },
     {
      "date": "2026-12-09",
+     "time": "6:02 PM",
+     "headline": "Miami's diplomatic star rises under Trump as city prepares to host G20",
+     "summary": "Long a magnet for Latin America's money, migrants and political exiles, Miami now is becoming a gathering place for the world's power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week's…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Miami's diplomatic star rises under Trump as city prepares to host G20",
+       "url": "https://www.pbs.org/newshour/politics/miamis-diplomatic-star-rises-under-trump-as-city-prepares-to-host-g20",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
+       "url": "https://abcnews.com/US/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776789",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
      "time": "5:48 PM",
      "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
      "summary": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\"",
@@ -317,6 +337,26 @@
        "outlet": "ABC News",
        "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
        "url": "https://abcnews.com/US/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776787",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "9:38 AM",
+     "headline": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
+     "summary": "Justices are not being asked to decide Wednesday whether the officers' conduct contributed to Petito's death.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
+       "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
+       "url": "https://abcnews.com/US/wireStory/gabby-petitos-parents-bring-wrongful-death-lawsuit-utah-138776538",
        "bias": -1
       }
      ]
@@ -359,20 +399,6 @@
        "outlet": "CBS News",
        "title": "Is The Netanyahu Era Over?",
        "url": "https://www.cbsnews.com/video/is-netanyahu-era-over/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "6:02 PM",
-     "headline": "Miami's diplomatic star rises under Trump as city prepares to host G20",
-     "summary": "Long a magnet for Latin America's money, migrants and political exiles, Miami now is becoming a gathering place for the world's power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week's…",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Miami's diplomatic star rises under Trump as city prepares to host G20",
-       "url": "https://www.pbs.org/newshour/politics/miamis-diplomatic-star-rises-under-trump-as-city-prepares-to-host-g20",
        "bias": 0
       }
      ]
@@ -450,28 +476,14 @@
     {
      "date": "2026-12-09",
      "time": "5:56 PM",
-     "headline": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "summary": "The cousin of the Chinese chef who died after being attacked in the New York subway system says his family is still in shock and says they were stunned that a man who came to the U.S. to find the “American dream” was fatally beaten",
+     "headline": "Supreme Court revives a video privacy case against Paramount-owned website",
+     "summary": "The Supreme Court has revived a case involving a man who claims a Paramount-owned website shared his video-watching history with Facebook without consent",
      "sources": [
       {
        "outlet": "ABC News",
-       "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-       "url": "https://abcnews.com/US/wireStory/cousin-chinese-chef-killed-new-york-family-struggling-138801887",
+       "title": "Supreme Court revives a video privacy case against Paramount-owned website",
+       "url": "https://abcnews.com/US/wireStory/supreme-court-revives-video-privacy-case-paramount-owned-138800443",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:54 PM",
-     "headline": "Andrew Tate charged with sexual activity with 15-year-old girl",
-     "summary": "British police charged Andrew Tate with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and sex trafficking charges he already faces.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Andrew Tate charged with sexual activity with 15-year-old girl",
-       "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/",
-       "bias": 0
       }
      ]
     }
@@ -491,6 +503,20 @@
        "outlet": "WSOC",
        "title": "Charlotte students transform aging basketball court into youth recreation space",
        "url": "https://www.wsoctv.com/news/local/charlotte-students-transform-aging-basketball-court-into-youth-recreation-space/W3X67BTQS5EILBWUHUV7PF6J4M/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "6:11 PM",
+     "headline": "‘You can’t have the prayer group’: Ohio man takes case to court",
+     "summary": "An Ohio man says he was threatened with prosecution over a prayer group in his home. His case is now before the Supreme Court. See what the justices asked.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘You can’t have the prayer group’: Ohio man takes case to court",
+       "url": "https://www.wbtv.com/2026/12/09/you-cant-have-prayer-group-ohio-man-takes-case-court/",
        "bias": 0
       }
      ]
@@ -673,20 +699,6 @@
        "outlet": "WBTV",
        "title": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
        "url": "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "4:37 PM",
-     "headline": "Man who posed as a pilot to get hundreds of free flights banned from US",
-     "summary": "A man who pretended to be a pilot to obtain hundreds of free flights was sentenced Tuesday.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man who posed as a pilot to get hundreds of free flights banned from US",
-       "url": "https://www.wbtv.com/2026/12/09/man-who-posed-pilot-get-hundreds-free-flights-banned-us/",
        "bias": 0
       }
      ]
