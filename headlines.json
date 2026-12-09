@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:45:14Z",
+ "generated_at": "2026-12-09T12:47:55Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,20 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-09",
+     "time": "7:39 AM",
+     "headline": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
+     "summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-09",
      "time": "7:34 AM",
@@ -29,21 +43,21 @@
     },
     {
      "date": "2026-12-09",
-     "time": "7:29 AM",
-     "headline": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
-     "summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’ At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates…",
+     "time": "7:32 AM",
+     "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+     "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs?",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+       "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+       "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-09",
-     "time": "7:28 AM",
+     "time": "7:30 AM",
      "headline": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the…",
      "sources": [
@@ -51,6 +65,20 @@
        "outlet": "The Guardian",
        "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
        "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "7:29 AM",
+     "headline": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+     "summary": "A timeline of events leading up to present day protests across Lebanon.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+       "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -194,34 +222,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "7:00 AM",
-     "headline": "Excitement across Cardiff as city braces for long-awaited Fury v Joshua title fight",
-     "summary": "Principality Stadium set to host match between two of boxing’s biggest stars after nearly decade of stalled talks Cardiff’s Principality Stadium has been draped in banners bearing the faces of Tyson Fury and Anthony Joshua as the city braces for the boxers’…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Excitement across Cardiff as city braces for long-awaited Fury v Joshua title fight",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/09/cardiff-anthony-joshua-tyson-fury-fight-boxing",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "6:49 AM",
-     "headline": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-     "summary": "Eisenkot's first major legislative win repeals the controversial 2025 law that sparked protests across Israel",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-       "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -239,6 +239,48 @@
        "outlet": "ABC News",
        "title": "Why only 1 youth charged in NYC beating death is being prosecuted as an adult",
        "url": "https://abcnews.com/US/wireStory/1-youth-charged-nyc-beating-death-chinese-chef-138776250",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "7:27 AM",
+     "headline": "Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt",
+     "summary": "At least 13 people were hurt after an aerial attack on one of Saudi Arabia’s most prominent skyscrapers. Officials blame the strike at the Kingdom Tower on Iran-back Houthi rebels, who have repeatedly managed to hit targets in the country.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt",
+       "url": "https://www.today.com/video/houthi-attack-on-saudi-arabia-skyscraper-leaves-at-least-13-hurt-274933317894",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "7:21 AM",
+     "headline": "Shutdown Looms in Washington Amid Democratic Shakeup",
+     "summary": "A potential government shutdown is now just 48 hours away with lawmakers on both sides of the aisle working to strike a deal to avoid it. The funding fight comes in the wake of a major shakeup for the Democratic party with Congresswoman Alexandria…",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Shutdown Looms in Washington Amid Democratic Shakeup",
+       "url": "https://www.today.com/video/lawmakers-rush-to-strike-deal-to-avoid-government-shutdown-274933317857",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "7:18 AM",
+     "headline": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+     "summary": "The eyes of the White House and Wall Street are on the Federal Reserve for its final interest rate decision of the year. NBC’s Christine Romans reports for TODAY with what to expect and the impact on your bottom line.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+       "url": "https://www.today.com/video/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026-274933829900",
        "bias": -1
       }
      ]
@@ -394,48 +436,6 @@
        "title": "Russia targeting U.K. banks could impact Americans, experts warn",
        "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:45 AM",
-     "headline": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
-       "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:00 AM",
-     "headline": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
-     "summary": "ICE video appears to contradict Oklahoma City lawyer Yovana Lopez Medina's claim that agents violently shoved her during a routine check-in in March.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
-       "url": "https://www.foxnews.com/politics/ice-video-counters-claim-agents-assaulted-immigration-lawyer-during-client-visit-unrepentant-liar",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:00 AM",
-     "headline": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-     "summary": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
-       "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
-       "bias": -1
       }
      ]
     }
