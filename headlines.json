@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:39:54Z",
+ "generated_at": "2026-12-09T17:43:25Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -16,13 +16,13 @@
     {
      "date": "2026-12-09",
      "time": "12:28 PM",
-     "headline": "Child among two killed in Israeli drone attack on northern Gaza",
-     "summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+     "headline": "Knesset to vote on installing new Israeli government on Thursday",
+     "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s reforms attacking independence of judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to…",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Child among two killed in Israeli drone attack on northern Gaza",
-       "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+       "outlet": "The Guardian",
+       "title": "Knesset to vote on installing new Israeli government on Thursday",
+       "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
        "bias": -1
       }
      ]
@@ -57,27 +57,13 @@
     },
     {
      "date": "2026-12-09",
-     "time": "12:18 PM",
-     "headline": "Civilians wounded in strikes on eastern DRC",
-     "summary": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Civilians wounded in strikes on eastern DRC",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
      "time": "12:10 PM",
-     "headline": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
-     "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which…",
+     "headline": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+     "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+       "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
        "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
        "bias": -1
       }
@@ -220,6 +206,20 @@
        "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
        "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "11:46 AM",
+     "headline": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
+     "summary": "New research highlights the spread of antisemitism, conspiracy theories and fabricated content across social media following the deadly Bondi Beach terror attack.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
+       "url": "https://www.foxnews.com/world/online-antisemitism-surged-after-bondi-beach-terror-attack-new-report-reveals-anniversary-nears",
+       "bias": 1
       }
      ]
     }
@@ -479,7 +479,7 @@
     },
     {
      "date": "2026-12-09",
-     "time": "12:28 PM",
+     "time": "12:37 PM",
      "headline": "Give back at Channel 9’s Coats for Kids Collection Day",
      "summary": "Today is our biggest coat collection day of the year.",
      "sources": [
@@ -487,6 +487,20 @@
        "outlet": "WSOC",
        "title": "Give back at Channel 9’s Coats for Kids Collection Day",
        "url": "https://www.wsoctv.com/news/local/give-back-with-channel-9s-largest-coats-kids-collection-day/CXGS6AFLJRBG3HG6VB7ZONFCPU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "time": "12:35 PM",
+     "headline": "Hello, Dolly: Cincinnati zoo names baby giraffe after late country music legend",
+     "summary": "The female calf was born on Nov. 16, and her name, honoring the country music legend, was chosen by a patron who earned the opportunity after winning a drawing.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Hello, Dolly: Cincinnati zoo names baby giraffe after late country music legend",
+       "url": "https://www.wsoctv.com/news/trending/hello-dolly-cincinnati-zoo-names-baby-giraffe-after-late-country-music-legend/IAUHU6F4LNHQVI5K2YWVT7QREI/",
        "bias": 0
       }
      ]
@@ -658,20 +672,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "11:30 AM",
-     "headline": "Immigration orders to leave the country hit a record spike at 95%",
-     "summary": "Immigration court judges ordered a record share of immigrants to leave the country in October, according to a Tuesday report, reflecting increasing demands by the Trump administration for more deportations and voluntary departures.",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Immigration orders to leave the country hit a record spike at 95%",
-       "url": "https://ncnewsline.com/2026/12/09/repub/immigration-orders-to-leave-the-country-hit-a-record-spike-at-95/",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -679,6 +679,20 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-09",
+     "time": "12:40 PM",
+     "headline": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+     "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+       "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-09",
      "time": "12:37 PM",
@@ -759,20 +773,6 @@
        "outlet": "CBS Sports",
        "title": "Arizona joins Duke in signing up for multiyear rights deal with Amazon Prime Video that will pay out millions",
        "url": "https://www.cbssports.com/college-basketball/news/arizona-basketball-amazon-prime-video-multiyear-rights-deal/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "12:18 PM",
-     "headline": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
-     "summary": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
