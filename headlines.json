@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-09T23:19:10Z",
+ "generated_at": "2026-12-10T12:41:33Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -14,212 +12,224 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-09",
-     "time": "6:05 PM",
-     "headline": "Is The Netanyahu Era Over?",
-     "summary": "Gadi Eisenkot is set to become Israel's 15th prime minister, ending Benjamin Netanyahu's tenure as the country's longest serving leader. Eisenkot's fragile coalition relies on the support of parties that represent conflicting voting blocs such as Ra'am, an…",
+     "date": "2026-12-10",
+     "time": "6:20 AM",
+     "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+       "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "US confirms FBI’s Patel made unannounced trip to Russia",
+       "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "1:07 AM",
+     "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "summary": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person…",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Colombia president says his helicopter targeted in drone attack",
+       "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:39 AM",
+     "headline": "Colombian president says his chopper was targeted by drone strike",
+     "summary": "Colombia's President Abelardo de la Espriella said attackers targeted his helicopter with a drone, but it missed and crashed into a house where officials reported two people were killed.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Is The Netanyahu Era Over?",
-       "url": "https://www.cbsnews.com/video/is-netanyahu-era-over/",
+       "title": "Colombian president says his chopper was targeted by drone strike",
+       "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:00 PM",
-     "headline": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
-     "summary": "In letter to New York mayor, Todd Blanche scolds Mamdani and claims ‘surge of federal law enforcement resources’ is needed Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case…",
+     "date": "2026-12-10",
+     "time": "7:25 AM",
+     "headline": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
+     "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+       "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:59 PM",
-     "headline": "One year on, has Australia’s social media ban for under-16s worked?",
-     "summary": "In a world-first social media ban, countries globally pattern after Australia's move.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "One year on, has Australia’s social media ban for under-16s worked?",
-       "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:55 PM",
-     "headline": "Sexual strangulation targeted in $5.8m plan as Plibersek says people ‘don’t know how dangerous this is’",
-     "summary": "Social services minister launches campaign against practice, which is being ‘fed to young people through violent pornography’ Get our breaking news email , free app or daily news podcast The government has launched a multimillion-dollar campaign to raise…",
+     "date": "2026-12-10",
+     "time": "7:24 AM",
+     "headline": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
+     "summary": "Delayed filing shows CEO will give up bonus until 2028 as company rewards other executives for handling of scandal Nvidia has cut Jensen Huang’s annual salary to just $1 after reinstating him as chief executive amid a scandal over his extramarital…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Sexual strangulation targeted in $5.8m plan as Plibersek says people ‘don’t know how dangerous this is’",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
+       "title": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
+       "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:54 PM",
-     "headline": "Andrew Tate charged with sexual activity with 15-year-old girl",
-     "summary": "British police charged Andrew Tate with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and sex trafficking charges he already faces.",
+     "date": "2026-12-10",
+     "time": "7:19 AM",
+     "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+     "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Andrew Tate charged with sexual activity with 15-year-old girl",
-       "url": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl/",
+       "outlet": "NPR World",
+       "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:17 AM",
+     "headline": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
+     "summary": "As UK awaits PM’s 10-year plan, critics say mooted policies are a ‘political fudge’ to appease private finance “Water is a symbol of what has gone wrong with Britain,” Andy Burnham told Labour’s conference this autumn.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
+       "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:15 AM",
+     "headline": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+     "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:14 AM",
+     "headline": "Nigeria demands justice after citizen is shot dead by South African police",
+     "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Nigeria demands justice after citizen is shot dead by South African police",
+       "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:49 PM",
-     "headline": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-     "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts…",
+     "date": "2026-12-10",
+     "time": "7:09 AM",
+     "headline": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+     "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks Sign up for the Breaking News US email to get newsletter alerts in your inbox Hello and welcome to the US politics live blog.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+       "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:48 PM",
-     "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
-     "summary": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
-       "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:39 PM",
-     "headline": "Amazon trials step-climbing robot delivery dog in Texas",
-     "summary": "Company says the new system is ‘collaborative’ and joins fleet of unmanned warehouse robots and aerial drones It has unnerving red eyes, feet that work as wheels and it won’t let kerbs or tree roots get in the way of you and your parcel.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Amazon trials step-climbing robot delivery dog in Texas",
-       "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:39 PM",
-     "headline": "Australians in ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
-     "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Get our breaking news email , free app or daily news podcast Tony Burke says Australia is in a new era of…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Australians in ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:38 PM",
-     "headline": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-     "summary": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-       "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:37 PM",
-     "headline": "US attorney general claims New York City needs ‘surge’ of federal officers",
-     "summary": "Todd Blanche sends letter to Zohran Mamdani echoing offer from Trump and citing string of ‘major crime incidents’ on the subway Todd Blanche has claimed a surge of federal law enforcement officers is “the only path forward” for New York City as Donald Trump’s…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "US attorney general claims New York City needs ‘surge’ of federal officers",
-       "url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:27 PM",
-     "headline": "Family of murdered teen drops civil suit against singer D4vd",
-     "summary": "The parents of Celeste Rivas Hernandez say they will focus on the criminal trial of D4vd, the former rising star accused of her murder The family of 14-year-old Celeste Rivas Hernandez have dropped their wrongful death lawsuit against D4vd, a pop singer who…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Family of murdered teen drops civil suit against singer D4vd",
-       "url": "https://www.theguardian.com/us-news/2026/dec/09/family-of-murdered-teen-drops-d4vd-civil-suit",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:26 PM",
-     "headline": "One killed in drone attack that Colombian president says targeted him",
-     "summary": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+     "date": "2026-12-10",
+     "time": "7:05 AM",
+     "headline": "Netanyahu out, Eisenkot in: What changes for Iran?",
+     "summary": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "One killed in drone attack that Colombian president says targeted him",
-       "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+       "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
+       "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:24 PM",
-     "headline": "France deports pro-Palestine Swedish academic",
-     "summary": "Swedish academic and pro-Palestine activist Andreas Malm was deported from France ahead of a planned seminar.",
+     "date": "2026-12-10",
+     "time": "7:02 AM",
+     "headline": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+     "summary": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "France deports pro-Palestine Swedish academic",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+       "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+       "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:21 PM",
-     "headline": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
-     "summary": "Russian President Vladimir Putin vowed to seize all of Ukraine's Zaporizhzhia region as Kyiv's military mocked his general for faking battlefield wins.",
+     "date": "2026-12-10",
+     "time": "7:00 AM",
+     "headline": "Louisiana priest accused of sexual misconduct returns to US despite orders to remain in Lebanon, diocese says",
+     "summary": "Baton Rouge bishop says Charbel Jamhoury, suspended over coercive behavior, returned ‘in direct disobedience’ A Catholic priest suspended over allegations of sexually coercive behavior in Louisiana ’s capital city with an adult congregant and ordered back to…",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
-       "url": "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims",
-       "bias": 1
+       "outlet": "The Guardian",
+       "title": "Louisiana priest accused of sexual misconduct returns to US despite orders to remain in Lebanon, diocese says",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/louisiana-church-priest-sexually-coercive-behavior",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:00 AM",
+     "headline": "Starvation is being used as a weapon of war in Sudan, investigators warn",
+     "summary": "UK minister says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Starvation is being used as a weapon of war in Sudan, investigators warn",
+       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "6:52 AM",
+     "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers UK politics live – latest updates Eritreans have been banned from visiting the UK in an unprecedented move by a UK government.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+       "bias": -1
       }
      ]
     }
@@ -230,259 +240,211 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-09",
-     "time": "3:24 PM",
-     "headline": "House passes narrow short-term funding bill to avoid shutdown",
-     "summary": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
+     "date": "2026-12-10",
+     "time": "7:39 AM",
+     "headline": "Colombian president says his chopper was targeted by drone strike",
+     "summary": "Colombia's President Abelardo de la Espriella said attackers targeted his helicopter with a drone, but it missed and crashed into a house where officials reported two people were killed.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "House passes narrow short-term funding bill to avoid shutdown",
-       "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-       "bias": 0
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
-       "url": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "The House tees up a short-term government funding bill to avoid a looming shutdown",
-       "url": "https://abcnews.com/US/wireStory/house-tees-short-term-government-funding-bill-avoid-138792871",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "2:02 PM",
-     "headline": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
-     "summary": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged he had cheated on her.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Iconic 'revenge dress' worn by Princess Diana auctioned $7.2 million",
-       "url": "https://www.pbs.org/newshour/world/iconic-revenge-dress-worn-by-princess-diana-auctioned-7-2-million",
-       "bias": 0
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Princess Diana's iconic \"revenge dress\" sold for nearly $7.2 million",
-       "url": "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-       "url": "https://abcnews.com/US/wireStory/princess-dianas-iconic-black-revenge-dress-sells-auction-138791738",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "6:02 PM",
-     "headline": "Miami's diplomatic star rises under Trump as city prepares to host G20",
-     "summary": "Long a magnet for Latin America's money, migrants and political exiles, Miami now is becoming a gathering place for the world's power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week's…",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Miami's diplomatic star rises under Trump as city prepares to host G20",
-       "url": "https://www.pbs.org/newshour/politics/miamis-diplomatic-star-rises-under-trump-as-city-prepares-to-host-g20",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
-       "url": "https://abcnews.com/US/wireStory/miamis-diplomatic-star-rises-trump-city-prepares-host-138776789",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:48 PM",
-     "headline": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
-     "summary": "One day after Ukrainian President Volodymyr Zelenskyy said the Trump administration doesn't want Ukraine to win its war with Russia, Secretary of State Marco Rubio chided Zelenskyy for his \"ungrateful statement.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
-       "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
-       "bias": 0
-      },
-      {
-       "outlet": "NBC News",
-       "title": "Rubio calls Zelenskyy’s comments ‘ungrateful’",
-       "url": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "4:58 PM",
-     "headline": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-     "summary": "New York Rep. Alexandria Ocasio-Cortez's decision to forgo a presidential campaign and instead run for Senate not only means the Democratic Party's nominating contest is left with a wide-open progressive lane.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-       "url": "https://www.pbs.org/newshour/politics/as-women-like-ocasio-cortez-pass-on-running-for-president-the-2028-field-may-be-overwhelmingly-male",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-       "url": "https://abcnews.com/US/wireStory/women-ocasio-cortez-pass-running-president-2028-field-138776787",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "9:38 AM",
-     "headline": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
-     "summary": "Justices are not being asked to decide Wednesday whether the officers' conduct contributed to Petito's death.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
-       "url": "https://www.cbsnews.com/news/gabby-petito-wrongful-death-lawsuit-moab-police-utah/",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Gabby Petito's parents bring wrongful death lawsuit to Utah Supreme Court",
-       "url": "https://abcnews.com/US/wireStory/gabby-petitos-parents-bring-wrongful-death-lawsuit-utah-138776538",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "6:11 PM",
-     "headline": "House passes bill to limit stock trading by presidents, lawmakers",
-     "summary": "The House on Wednesday passed expanded stock trading limits aimed at preventing lawmakers, presidents, vice presidents and Supreme Court justices from profiting off of their positions.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "House passes bill to limit stock trading by presidents, lawmakers",
-       "url": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/",
+       "title": "Colombian president says his chopper was targeted by drone strike",
+       "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:08 PM",
-     "headline": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
-     "summary": "The House voted to pass a bill to keep the government funded through March 19 and avert a shutdown when money expires at the end of the week.",
+     "date": "2026-12-10",
+     "time": "7:25 AM",
+     "headline": "Jensen Huang to Testify Before House Intelligence Committee",
+     "summary": "Nvidia CEO Jensen Huang will return to Capitol Hill Thursday morning for a high-stakes hearing with the House Intelligence Committee. The closed-door meeting is expected to press Huang on contradictions between his testimony in early December and the…",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
-       "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+       "title": "Jensen Huang to Testify Before House Intelligence Committee",
+       "url": "https://www.today.com/video/jensen-huang-returns-to-capitol-hill-for-classified-hearing-275016261828",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:05 PM",
-     "headline": "Is The Netanyahu Era Over?",
-     "summary": "Gadi Eisenkot is set to become Israel's 15th prime minister, ending Benjamin Netanyahu's tenure as the country's longest serving leader. Eisenkot's fragile coalition relies on the support of parties that represent conflicting voting blocs such as Ra'am, an…",
+     "date": "2026-12-10",
+     "time": "7:19 AM",
+     "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+     "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:00 AM",
+     "headline": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
+     "summary": "Bill Gates denies his foundation has ever received taxpayer money after Elon Musk called USAID a \"Bill Gates slush fund\" in a flurry of X attacks.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
+       "url": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:00 AM",
+     "headline": "Sneak peek: The Missing Fiancée",
+     "summary": "ALL NEW: A newly engaged woman disappears on vacation. A shadowy figure dragging a suitcase becomes key to the case. \"48 Hours\" correspondent Natalie Morales reports Saturday, Dec. 12 at 10/9c on CBS and streaming on Paramount+.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Is The Netanyahu Era Over?",
-       "url": "https://www.cbsnews.com/video/is-netanyahu-era-over/",
+       "title": "Sneak peek: The Missing Fiancée",
+       "url": "https://www.cbsnews.com/video/sneak-peek-the-missing-fiancee/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:01 PM",
-     "headline": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card",
-     "summary": "The Arctic, along with its ice, snow and permafrost, is warming about three times the global average. And that has profound implications for people, wildlife and the planet.",
+     "date": "2026-12-10",
+     "time": "6:55 AM",
+     "headline": "Wilmington library pushes back on Biden Presidential Center plan",
+     "summary": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's presidential center.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card",
-       "url": "https://www.pbs.org/newshour/science/record-greening-worsening-ocean-acidification-heres-whats-in-the-2026-arctic-report-card",
+       "outlet": "CBS News",
+       "title": "Wilmington library pushes back on Biden Presidential Center plan",
+       "url": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:00 PM",
-     "headline": "WATCH: Trump hosts Hanukkah reception at the White House",
-     "summary": "The president used the White House Hanukkah celebration to brag of the U.S. military: \"We just absolutely obliterated Iran's nuclear program.\"",
+     "date": "2026-12-10",
+     "time": "6:48 AM",
+     "headline": "Judge to rule if Luigi Mangione's state murder trial can move forward",
+     "summary": "Luigi Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO Brian Thompson in his federal case. A New York judge will now determine if his state case will continue.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "WATCH: Trump hosts Hanukkah reception at the White House",
-       "url": "https://www.pbs.org/newshour/politics/watch-trump-hosts-hanukkah-reception-at-the-white-house",
+       "outlet": "CBS News",
+       "title": "Judge to rule if Luigi Mangione's state murder trial can move forward",
+       "url": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:00 PM",
-     "headline": "The Fed gears up for a longer fight against inflation",
-     "summary": "Even with gas prices falling last month, overall inflation continues to dog consumers — and will for the next few years, according to the Federal Reserve.",
+     "date": "2026-12-10",
+     "time": "6:44 AM",
+     "headline": "Crocodiles used to disappear gang victims found in \"torture center\"",
+     "summary": "Ecuador's defense ministry announced Wednesday that it had found about a dozen crocodiles believed to be used by a criminal gang to \"disappear\" their victims.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Crocodiles used to disappear gang victims found in \"torture center\"",
+       "url": "https://www.cbsnews.com/news/crocodiles-used-disappear-victims-gang-ecuador-torture-center/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "6:14 AM",
+     "headline": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
+     "summary": "Sen. Rand Paul has not decided yet whether he will mount a 2028 presidential bid but said that the conservative movement is \"very weak.\"",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
+       "url": "https://www.foxnews.com/politics/rand-paul-undecided-2028-presidential-bid-says-early-lead-jd-vance-melting-away",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "6:04 AM",
+     "headline": "To finally win a Super Bowl, the Bills need Josh Allen to play more like Josh Allen",
+     "summary": "If the NFL season ended today, the Buffalo Bills would be the No. 1 seed in the AFC, have a first-round bye to start the playoffs, and would play every one of their postseason games prior to the Super Bowl at home.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "The Fed gears up for a longer fight against inflation",
-       "url": "https://www.nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368",
+       "title": "To finally win a Super Bowl, the Bills need Josh Allen to play more like Josh Allen",
+       "url": "https://www.nbcnews.com/sports/nfl/finally-win-super-bowl-bills-need-josh-allen-play-josh-allen-rcna613596",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:56 PM",
-     "headline": "Ed Schuyler Jr., AP’s 'Fast Eddie' who covered Ali, Tyson and Secretariat, dies at 91",
-     "summary": "Longtime Associated Press sports writer Ed Schuyler Jr. has died at 91",
+     "date": "2026-12-10",
+     "time": "6:00 AM",
+     "headline": "Nvidia's Jensen Huang to face House panel in classified hearing today",
+     "summary": "The Nvidia executive returns to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
      "sources": [
       {
-       "outlet": "ABC News",
-       "title": "Ed Schuyler Jr., AP’s 'Fast Eddie' who covered Ali, Tyson and Secretariat, dies at 91",
-       "url": "https://abcnews.com/US/wireStory/ed-schuyler-jr-aps-fast-eddie-covered-ali-138799962",
-       "bias": -1
+       "outlet": "CBS News",
+       "title": "Nvidia's Jensen Huang to face House panel in classified hearing today",
+       "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+       "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:56 PM",
-     "headline": "Nancy Pelosi's exiting advice to House Democratic leaders: 'Just do the bills'",
-     "summary": "Speaker Emerita Nancy Pelosi has just one bit of advice to Democratic Leader Hakeem Jeffries and the generation preparing to take charge of the House in the new Congress: “Just do the bills.”",
+     "date": "2026-12-10",
+     "time": "5:55 AM",
+     "headline": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
+     "summary": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
      "sources": [
       {
-       "outlet": "ABC News",
-       "title": "Nancy Pelosi's exiting advice to House Democratic leaders: 'Just do the bills'",
-       "url": "https://abcnews.com/US/wireStory/nancy-pelosis-exiting-advice-house-democratic-leaders-bills-138800061",
-       "bias": -1
+       "outlet": "Politico",
+       "title": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
+       "url": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
+       "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:56 PM",
-     "headline": "Supreme Court revives a video privacy case against Paramount-owned website",
-     "summary": "The Supreme Court has revived a case involving a man who claims a Paramount-owned website shared his video-watching history with Facebook without consent",
+     "date": "2026-12-10",
+     "time": "5:45 AM",
+     "headline": "Dems descend on Downing Street",
+     "summary": "Dems descend on Downing Street lead image",
      "sources": [
       {
-       "outlet": "ABC News",
-       "title": "Supreme Court revives a video privacy case against Paramount-owned website",
-       "url": "https://abcnews.com/US/wireStory/supreme-court-revives-video-privacy-case-paramount-owned-138800443",
+       "outlet": "Politico",
+       "title": "Dems descend on Downing Street",
+       "url": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "5:00 AM",
+     "headline": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
+     "summary": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
+       "url": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "5:00 AM",
+     "headline": "This California city already had a soda tax. Voters just agreed to double it",
+     "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "This California city already had a soda tax. Voters just agreed to double it",
+       "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
        "bias": -1
       }
      ]
@@ -494,204 +456,204 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-09",
-     "time": "6:15 PM",
-     "headline": "Charlotte students transform aging basketball court into youth recreation space",
-     "summary": "Youth leaders from The 704 Way and student-athletes from Charlotte-Mecklenburg Schools gathered Wednesday to help transform the basketball court at INLIVIAN’s Cedar Knoll Apartments.",
+     "date": "2026-12-10",
+     "time": "7:11 AM",
+     "headline": "AI attacks hit unemployment systems in at least 17 states; some take systems offline",
+     "summary": "The attacks could impact the ability of workers to file for unemployment insurance.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Charlotte students transform aging basketball court into youth recreation space",
-       "url": "https://www.wsoctv.com/news/local/charlotte-students-transform-aging-basketball-court-into-youth-recreation-space/W3X67BTQS5EILBWUHUV7PF6J4M/",
+       "title": "AI attacks hit unemployment systems in at least 17 states; some take systems offline",
+       "url": "https://www.wsoctv.com/news/trending/ai-attacks-hit-unemployment-systems-least-17-states-some-take-systems-offline/ODTAWF5N75B6XP6LNHJLHPNCMU/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "6:11 PM",
-     "headline": "‘You can’t have the prayer group’: Ohio man takes case to court",
-     "summary": "An Ohio man says he was threatened with prosecution over a prayer group in his home. His case is now before the Supreme Court. See what the justices asked.",
+     "date": "2026-12-10",
+     "time": "7:05 AM",
+     "headline": "Tracking rain and storm chances, mountain snow in the Carolinas",
+     "summary": "The highest mountain elevations could get several inches of snow.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "‘You can’t have the prayer group’: Ohio man takes case to court",
-       "url": "https://www.wbtv.com/2026/12/09/you-cant-have-prayer-group-ohio-man-takes-case-court/",
+       "title": "Tracking rain and storm chances, mountain snow in the Carolinas",
+       "url": "https://www.wbtv.com/2026/12/10/tracking-rain-storm-chances-mountain-snow-carolinas/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:58 PM",
-     "headline": "Hickory road to close for weeks after storm damage",
-     "summary": "Cleanup from last weekend’s storms could take weeks in Hickory after flooding damaged roads and the city’s drainage system.",
+     "date": "2026-12-10",
+     "time": "6:54 AM",
+     "headline": "Morganton teams up with state environmental officials to track foul odor source",
+     "summary": "Morganton city leaders are teaming up with state officials to track down the source of a foul odor.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Hickory road to close for weeks after storm damage",
-       "url": "https://www.wsoctv.com/news/local/heavy-rain-damages-storm-drain-water-line-closes-road-hickory/JACQCOJC3FCOXCREQBV6YSMC5Q/",
+       "title": "Morganton teams up with state environmental officials to track foul odor source",
+       "url": "https://www.wsoctv.com/news/local/morganton-teams-up-with-state-environmental-officials-track-foul-odor-source/44RZAYBOLNEWBD3YW24ZBZOQLQ/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:58 PM",
-     "headline": "‘This was my best friend’: Small business closing after former employee stole thousands of dollars",
-     "summary": "The owner of a cleaning business in Cincinnati says a woman she trusted to run her office stole thousands of dollars from her company.",
+     "date": "2026-12-10",
+     "time": "6:21 AM",
+     "headline": "Former NBA player Malik Beasley pleads guilty to altering play in gambling scheme",
+     "summary": "“In those games, I changed the way I played,” the nine-year NBA veteran told the court.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Former NBA player Malik Beasley pleads guilty to altering play in gambling scheme",
+       "url": "https://www.wsoctv.com/news/trending/former-nba-player-malik-beasley-pleads-guilty-altering-play-gambling-scheme/HVXEEIG63RBPVA5IA3RANRC4BY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "6:18 AM",
+     "headline": "New details emerge about the night a deputy ran over and killed a 16-year-old girl",
+     "summary": "A newly-released crash report is providing more details about what happened the night a 16-year-old girl died after she was run over by a deputy.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "‘This was my best friend’: Small business closing after former employee stole thousands of dollars",
-       "url": "https://www.wbtv.com/2026/12/09/this-was-my-best-friend-small-business-closing-after-former-employee-stole-thousands-dollars/",
+       "title": "New details emerge about the night a deputy ran over and killed a 16-year-old girl",
+       "url": "https://www.wbtv.com/2026/12/10/new-details-emerge-about-night-deputy-ran-over-killed-16-year-old-girl/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:58 PM",
-     "headline": "Matheson Avenue Bridge closure extended again",
-     "summary": "The Charlotte Department of Transportation has extended the closure of Matheson Avenue Bridge due to additional repairs.",
+     "date": "2026-12-10",
+     "time": "6:07 AM",
+     "headline": "Consumer Reports releases latest car reliability rankings",
+     "summary": "Buying a car is a major investment, and reliability can mean the difference between years of trouble-free driving and costly trips to the repair shop.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Matheson Avenue Bridge closure extended again",
-       "url": "https://www.wsoctv.com/news/local/matheson-avenue-bridge-closure-extended-again/5KJTWM6Z6NHZDGKV26GMUE75DM/",
+       "title": "Consumer Reports releases latest car reliability rankings",
+       "url": "https://www.wsoctv.com/news/local/consumer-reports-releases-latest-car-reliability-rankings/DTUBCVEXDVD6DPOBVOHWXLKWYA/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:58 PM",
-     "headline": "Duke Energy upgrading Uptown energy grid",
-     "summary": "Uptown Charlotte is growing, but as new apartments go up, businesses move in, and visitors flock to events, the city needs more energy to keep things running and more light to keep everyone safe.",
+     "date": "2026-12-10",
+     "time": "5:53 AM",
+     "headline": "Suspect in custody after shooting at Fort Mill housing complex",
+     "summary": "A suspect is in custody, and one person is recovering after a shooting at a Fort Mill housing complex Wednesday night.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Duke Energy upgrading Uptown energy grid",
-       "url": "https://www.wsoctv.com/news/local/duke-energy-upgrading-uptown-energy-grid/U3ASYE2EPNCJLP3CVMD3V2WPAY/",
+       "title": "Suspect in custody after shooting at Fort Mill housing complex",
+       "url": "https://www.wsoctv.com/news/local/suspect-custody-after-shooting-fort-mill-housing-complex/6JETVVLGNJAWBKKWAPSLDF3X7M/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:57 PM",
-     "headline": "Former McBee police captain pleads guilty in ticket quota scandal",
-     "summary": "A former McBee police captain pleaded guilty Wednesday to misconduct charges involving an alleged ticket quota scheme and his handling of a child abuse investigation.",
+     "date": "2026-12-10",
+     "time": "5:41 AM",
+     "headline": "FORECAST: Cool temperatures and precipitation linger",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Former McBee police captain pleads guilty in ticket quota scandal",
-       "url": "https://www.wsoctv.com/news/local/former-mcbee-police-captain-pleads-guilty-ticket-quota-scandal/NACX5W32RFGMRJTS5G3WBHOCEY/",
+       "title": "FORECAST: Cool temperatures and precipitation linger",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-cool-temperatures-precipitation-linger/327Z2EJJLZAFVGMOGW6LIQBEBI/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:28 PM",
-     "headline": "Waxhaw leaders call for oversight after fiber installation damage",
-     "summary": "Waxhaw town leaders are calling for more oversight of fiber installation companies following more than 100 damage complaints from residents.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Waxhaw leaders call for oversight after fiber installation damage",
-       "url": "https://www.wsoctv.com/news/local/waxhaw-leaders-call-oversight-after-fiber-installation-damage/XCN2MWDYJFHKXK6HEVNVRFWQ54/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:27 PM",
-     "headline": "$5,000 reward offered after man found shot to death inside camper",
-     "summary": "The Alexander County Sheriff’s Office is offering a reward of up to $5,000 for information regarding the homicide of Trenton Kade Tarlton.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "$5,000 reward offered after man found shot to death inside camper",
-       "url": "https://www.wsoctv.com/news/local/5000-reward-offered-information-alexander-county-homicide/B5ALM7RC6NHEXJKS6K6BYKWAUE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:27 PM",
-     "headline": "Give back at Channel 9’s Coats for Kids Collection Day",
-     "summary": "Today is our biggest coat collection day of the year.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Give back at Channel 9’s Coats for Kids Collection Day",
-       "url": "https://www.wsoctv.com/news/local/give-back-with-channel-9s-largest-coats-kids-collection-day/CXGS6AFLJRBG3HG6VB7ZONFCPU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:12 PM",
-     "headline": "Police seek person in menorah theft at Mooresville park",
-     "summary": "Mooresville police are asking for the public’s help identifying a person suspected of stealing a menorah decoration from a downtown park.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Police seek person in menorah theft at Mooresville park",
-       "url": "https://www.wsoctv.com/news/local/police-seek-suspect-menorah-theft-mooresville-park/N4U3HBESY5CYLLN7RCL2DEGDJE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "5:01 PM",
-     "headline": "Mom of chef beaten to death on subway still doesn’t know her son died, reports say",
-     "summary": "The mother of a chef who died after being beaten in a New York City subway station has not been told about his death, the family’s attorney said.",
+     "date": "2026-12-10",
+     "time": "5:22 AM",
+     "headline": "Infant found alive in bouncy chair near parents’ bodies at ‘gruesome’ scene, sheriff says",
+     "summary": "Authorities say an infant was found alive and unharmed in a bouncy chair near her parents’ bodies at the scene of an alleged murder-suicide.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Mom of chef beaten to death on subway still doesn’t know her son died, reports say",
-       "url": "https://www.wbtv.com/2026/12/09/mom-chef-beaten-death-subway-still-doesnt-know-her-son-died-reports-say/",
+       "title": "Infant found alive in bouncy chair near parents’ bodies at ‘gruesome’ scene, sheriff says",
+       "url": "https://www.wbtv.com/2026/12/10/infant-found-alive-bouncy-chair-near-parents-bodies-gruesome-scene-sheriff-says/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:00 PM",
-     "headline": "North Carolina charter schools added 4,000 students this year, but many lost students",
-     "summary": "North Carolina’s charter school membership grew by more than 4,000 students this school year, but the growth wasn’t distributed evenly. New schools — many of them virtual — drove much of that increase, while more than 100 established schools lost students…",
+     "date": "2026-12-10",
+     "time": "5:04 AM",
+     "headline": "Is it time for Brian Moynihan to go? Some BofA executives and investors wonder — aloud",
+     "summary": "Is it time for Bank of America’s CEO to go? That’s a question some bank executives and investors are asking, according to a recent article published by The Wall Street Journal.",
      "sources": [
       {
-       "outlet": "NC Newsline",
-       "title": "North Carolina charter schools added 4,000 students this year, but many lost students",
-       "url": "https://ncnewsline.com/2026/12/09/north-carolina-charter-schools-added-4000-students-but-many-schools-lost-students-this-year/",
+       "outlet": "WFAE",
+       "title": "Is it time for Brian Moynihan to go? Some BofA executives and investors wonder — aloud",
+       "url": "https://www.wfae.org/business/2026-12-10/is-it-time-for-brian-moynihan-to-go-some-bofa-executives-and-investors-wonder-aloud",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "4:56 PM",
-     "headline": "FORECAST: Scattered showers and cool temperatures persist across the region",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "date": "2026-12-10",
+     "time": "12:10 AM",
+     "headline": "‘A vicious attack’: Police say tips led to dog owner’s arrest following deadly Charlotte attack",
+     "summary": "2 dogs attacked 2 people, killing 1, in northwest Charlotte in November",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "FORECAST: Scattered showers and cool temperatures persist across the region",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-scattered-showers-cool-temperatures-persist-across-region/ADJA2KQ3G5DKTA3XUZ62IPHFQE/",
+       "outlet": "WBTV",
+       "title": "‘A vicious attack’: Police say tips led to dog owner’s arrest following deadly Charlotte attack",
+       "url": "https://www.wbtv.com/2026/12/10/vicious-attack-police-say-tips-led-dog-owners-arrest-following-deadly-charlotte-attack/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:09 AM",
+     "headline": "Uptown Charlotte streetlights getting brighter in push to improve safety",
+     "summary": "Hundreds of street lights getting converted to LEDs in Uptown",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Uptown Charlotte streetlights getting brighter in push to improve safety",
+       "url": "https://www.wbtv.com/2026/12/10/uptown-charlotte-streetlights-getting-brighter-push-improve-safety/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:09 AM",
+     "headline": "Recycling facility creating bad smells, loud noises in Rock Hill neighborhood, residents say",
+     "summary": "South Carolina environmental officials investigate complaints made in October, December",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Recycling facility creating bad smells, loud noises in Rock Hill neighborhood, residents say",
+       "url": "https://www.wbtv.com/2026/12/09/recycling-facility-creating-bad-smells-loud-noises-rock-hill-neighborhood-residents-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:06 AM",
+     "headline": "Neighbors respond after Charlotte dog owner charged in deadly dog attack",
+     "summary": "Man accused of involuntary manslaughter in November attack that killed 50-year-old",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Neighbors respond after Charlotte dog owner charged in deadly dog attack",
+       "url": "https://www.wbtv.com/2026/12/10/neighbors-respond-after-charlotte-dog-owner-charged-deadly-dog-attack/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-09",
-     "time": "4:55 PM",
+     "time": "10:58 PM",
      "headline": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
      "summary": "More rounds of rain expected starting Wednesday night, with snow likely in the mountains",
      "sources": [
@@ -710,211 +672,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-09",
-     "time": "6:00 PM",
-     "headline": "'You cannot handle the heat' - Hearn & White clash",
-     "summary": "Eddie Hearn and Dana White finally come face-to-face over a video call as their increasingly personal rivalry takes another twist during Tyson Fury and Anthony Joshua's fight week.",
+     "date": "2026-12-10",
+     "time": "7:35 AM",
+     "headline": "Ferrari champions? Horner at Alpine? Revisiting our bold predictions",
+     "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "'You cannot handle the heat' - Hearn & White clash",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Ferrari champions? Horner at Alpine? Revisiting our bold predictions",
+       "url": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:45 PM",
-     "headline": "NFL Week 14 injuries: Update on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
-     "summary": "A complete rundown of every team's current injury situation",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
+     "summary": "Jake Dickert acknowledged to his Wake Forest players his interest in the vacant Michigan job, but no final decision has been made, sources said",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NFL Week 14 injuries: Update on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+       "outlet": "ESPN",
+       "title": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
+       "url": "https://www.espn.com/college-football/story/_/id/50736108/jake-dickert-acknowledges-michigan-interest-wake",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:45 PM",
-     "headline": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League",
-     "summary": "The French striker scored a first-half brace for the visitors at the Emirates on Wednesday",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
+     "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League",
-       "url": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/",
+       "outlet": "ESPN",
+       "title": "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
+       "url": "https://www.espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:40 PM",
-     "headline": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-     "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
+     "summary": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
+       "url": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:36 PM",
-     "headline": "Use FanDuel promo code to get $200 in bonus bets for BYU-Utah State, Maple Leafs-Stars, college basketball",
-     "summary": "Sign up and bet on on Wedesday with the latest FanDuel promo code to get your bonus bets",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Hidalgo, Notre Dame take down UConn to remain undefeated",
+     "summary": "A big basket by Hannah Hidalgo sealed No. 9 Notre Dame's rally over No. 6 UConn on Wednesday night.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Use FanDuel promo code to get $200 in bonus bets for BYU-Utah State, Maple Leafs-Stars, college basketball",
-       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-byu-utah-state-maple-leafs-stars-college-basketball/",
+       "outlet": "ESPN",
+       "title": "Hidalgo, Notre Dame take down UConn to remain undefeated",
+       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50737431/hannah-hidalgo-seals-notre-dame-win-uconn",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:26 PM",
-     "headline": "Liverpool stunned as Porto fight back to win at Anfield",
-     "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+     "summary": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Liverpool stunned as Porto fight back to win at Anfield",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+       "url": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:21 PM",
-     "headline": "Beier scores stoppage-time winner as Dortmund beat Inter",
-     "summary": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Mixon, signed to Seahawks' practice squad, wants to 'put the league on notice'",
+     "summary": "Veteran running back Joe Mixon, signed to the Seahawks' practice squad Wednesday, said not being able to play for almost two years because of a foot injury was \"the toughest thing I've ever been through.\"",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
-       "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Mixon, signed to Seahawks' practice squad, wants to 'put the league on notice'",
+       "url": "https://www.espn.com/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:17 PM",
-     "headline": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-     "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "No. 11 Kentucky downs No. 5 Louisville late, moves to 11-0 with rivalry win",
+     "summary": "Diana Collins ' layup with 4 seconds left helped No. 11 Kentucky to a 66-65 victory over No. 5 Louisville on Wednesday night.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "No. 11 Kentucky downs No. 5 Louisville late, moves to 11-0 with rivalry win",
+       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50738486/kentucky-downs-louisville-moves-11-0",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:08 PM",
-     "headline": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
-     "summary": "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
+     "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
+       "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:05 PM",
-     "headline": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-     "summary": "Slavia Prague end a 19-year wait for a Champions League win as they cause a huge shock in Germany, beating Bayern Munich 5-3 at the Allianz Arena, to keep alive their hopes of progressing from the league phase.",
+     "date": "2026-12-10",
+     "time": "7:33 AM",
+     "headline": "📈 NFL Power Rankings: Best and worst teams after 13 weeks, plus X factors",
+     "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "📈 NFL Power Rankings: Best and worst teams after 13 weeks, plus X factors",
+       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:03 PM",
-     "headline": "Bratislava remain only winless team after defeat to Shakhtar",
-     "summary": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
+     "date": "2026-12-10",
+     "time": "7:30 AM",
+     "headline": "Ranking all 76 teams in CFP history: Where do this year's teams fit?",
+     "summary": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Bratislava remain only winless team after defeat to Shakhtar",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Ranking all 76 teams in CFP history: Where do this year's teams fit?",
+       "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "5:00 PM",
-     "headline": "West Virginia vs. Pittsburgh picks, odds, prediction, time: 2026 college basketball betting preview, best bets",
-     "summary": "Here's everything bettors need to know for Pitt vs. West Virginia in the Backyard Basketball Classic from PPG Paints Arena",
+     "date": "2026-12-10",
+     "time": "7:30 AM",
+     "headline": "From the Pop-Tarts Bowl to the CFP, we make a prediction for every postseason game",
+     "summary": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "West Virginia vs. Pittsburgh picks, odds, prediction, time: 2026 college basketball betting preview, best bets",
-       "url": "https://www.cbssports.com/betting/news/west-virginia-vs-pittsburgh-picks-odds-prediction-time-2026-college-basketball-betting-preview-best-bets/",
+       "outlet": "ESPN",
+       "title": "From the Pop-Tarts Bowl to the CFP, we make a prediction for every postseason game",
+       "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "4:59 PM",
-     "headline": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-     "summary": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:27 AM",
+     "headline": "Top impact player for each Sweet 16 team",
+     "summary": "The Sweet 16 kicks off today! Which players could make a big impact on their team's sucess' in the tournament?",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Top impact player for each Sweet 16 team",
+       "url": "https://www.espn.com/college-sports/story/_/id/50735594/2026-ncaa-volleyball-tournament-sweet-16-players",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "4:59 PM",
-     "headline": "Barcelona strike late to beat Manchester City",
-     "summary": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:23 AM",
+     "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with the Patriots",
+     "summary": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Barcelona strike late to beat Manchester City",
-       "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Bad luck or sign of things to come? A.J. Brown's first six months with the Patriots",
+       "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "time": "4:59 PM",
-     "headline": "Villa fall short of impressive win as PSG snatch late draw",
-     "summary": "Aston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw at Villa Park to maintain their unbeaten record in the league phase of the Champions League.",
+     "date": "2026-12-10",
+     "time": "7:23 AM",
+     "headline": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
+     "summary": "Hockenson hadn't been the same since a 2023 knee injury, but he's had a renaissance this season.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Villa fall short of impressive win as PSG snatch late draw",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
+       "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
        "bias": 0
       }
      ]
