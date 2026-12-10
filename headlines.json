@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:43:39Z",
+ "generated_at": "2026-12-10T17:45:17Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,26 +13,6 @@
    "id": "world",
    "name": "World",
    "items": [
-    {
-     "date": "2026-12-10",
-     "time": "6:20 AM",
-     "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-     "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-       "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-       "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
     {
      "date": "2026-12-10",
      "time": "1:07 AM",
@@ -55,27 +35,41 @@
     },
     {
      "date": "2026-12-10",
-     "time": "7:39 AM",
-     "headline": "Colombian president says his chopper was targeted by drone strike",
-     "summary": "Colombia's President Abelardo de la Espriella said attackers targeted his helicopter with a drone, but it missed and crashed into a house where officials reported two people were killed.",
+     "time": "12:31 PM",
+     "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+     "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Colombian president says his chopper was targeted by drone strike",
-       "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+       "outlet": "BBC News",
+       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+       "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:25 AM",
-     "headline": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-     "summary": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests.",
+     "time": "12:29 PM",
+     "headline": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+     "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
+       "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:28 PM",
+     "headline": "Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – UK politics live",
+     "summary": "Tory candidate attacks incumbent amid news Khan plans to seek fourth term as London mayor Sadiq Khan plans to seek fourth term as London mayor The government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – UK politics live",
        "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
        "bias": -1
       }
@@ -83,97 +77,41 @@
     },
     {
      "date": "2026-12-10",
-     "time": "7:24 AM",
-     "headline": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
-     "summary": "Delayed filing shows CEO will give up bonus until 2028 as company rewards other executives for handling of scandal Nvidia has cut Jensen Huang’s annual salary to just $1 after reinstating him as chief executive amid a scandal over his extramarital…",
+     "time": "12:25 PM",
+     "headline": "Putin touts nuclear arsenal during marathon year-end press conference",
+     "summary": "Critics say the event is highly choreographed, questions are vetted and interactions with callers are staged to portray Putin as in touch with the Russian people.",
      "sources": [
       {
-       "outlet": "The Guardian",
-       "title": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
-       "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:19 AM",
-     "headline": "Why is the US Fed raising interest rates and will it curb inflation?",
-     "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-       "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:19 AM",
-     "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-     "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-       "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:17 AM",
-     "headline": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
-     "summary": "As UK awaits PM’s 10-year plan, critics say mooted policies are a ‘political fudge’ to appease private finance “Water is a symbol of what has gone wrong with Britain,” Andy Burnham told Labour’s conference this autumn.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham’s war on neoliberalism",
-       "url": "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:15 AM",
-     "headline": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-     "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – Europe live",
-       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:14 AM",
-     "headline": "Nigeria demands justice after citizen is shot dead by South African police",
-     "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Nigeria demands justice after citizen is shot dead by South African police",
-       "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "Putin touts nuclear arsenal during marathon year-end press conference",
+       "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:09 AM",
-     "headline": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
-     "summary": "The Nvidia CEO will face questions from lawmakers for the fourth time in two weeks Sign up for the Breaking News US email to get newsletter alerts in your inbox Hello and welcome to the US politics live blog.",
+     "time": "12:22 PM",
+     "headline": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+     "summary": "Other state leaders at odds over how to interact with the new far-right premier of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "House intelligence committee to grill Jensen Huang in classified hearing – US politics live",
+       "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+       "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:22 PM",
+     "headline": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+     "summary": "President refuses to endorse either stopgap proposal a day after White House supported Senate; trade comment comes ahead of G20 meeting with Xi Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
        "bias": -1
       }
@@ -181,56 +119,112 @@
     },
     {
      "date": "2026-12-10",
-     "time": "7:05 AM",
-     "headline": "Netanyahu out, Eisenkot in: What changes for Iran?",
-     "summary": "Tehran will watch closely to see if Israel's threshold for war changes, but it will not expect a strategic shift.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
-       "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:02 AM",
-     "headline": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-     "summary": "Undoing some Netanyahu-era laws could be relatively easy for the new Knesset — except those concerning Palestinians.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-       "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:00 AM",
-     "headline": "Louisiana priest accused of sexual misconduct returns to US despite orders to remain in Lebanon, diocese says",
-     "summary": "Baton Rouge bishop says Charbel Jamhoury, suspended over coercive behavior, returned ‘in direct disobedience’ A Catholic priest suspended over allegations of sexually coercive behavior in Louisiana ’s capital city with an adult congregant and ordered back to…",
+     "time": "12:20 PM",
+     "headline": "US stocks tumble amid fears over AI overspending and higher interest rates",
+     "summary": "New data showed inflation remained stubbornly high in November as economy saw annual inflation rise to 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Louisiana priest accused of sexual misconduct returns to US despite orders to remain in Lebanon, diocese says",
-       "url": "https://www.theguardian.com/us-news/2026/dec/10/louisiana-church-priest-sexually-coercive-behavior",
+       "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+       "url": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:00 AM",
-     "headline": "Starvation is being used as a weapon of war in Sudan, investigators warn",
-     "summary": "UK minister says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a…",
+     "time": "12:19 PM",
+     "headline": "Trump asks White House lawyers to review presidential pardon industry",
+     "summary": "A string of high-profile, lucrative clemency cases have faced scrutiny for having monetary ties to Trump’s allies Donald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding presidential pardons after a…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Starvation is being used as a weapon of war in Sudan, investigators warn",
-       "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+       "title": "Trump asks White House lawyers to review presidential pardon industry",
+       "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-pardon-industry",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:14 PM",
+     "headline": "‘I regret nothing’: man who slapped French billionaire insists it was not planned",
+     "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as as he entered a Paris courtroom to stand trial on corruption charges has said he does…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "‘I regret nothing’: man who slapped French billionaire insists it was not planned",
+       "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:09 PM",
+     "headline": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+     "summary": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:08 PM",
+     "headline": "AfD leader joins talks with state premiers for first time",
+     "summary": "German chancellor Friedrich Merz welcomed state premiers, including Ulrich Siegmund of the far-right AfD.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "AfD leader joins talks with state premiers for first time",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:52 AM",
+     "headline": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+     "summary": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+       "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:46 AM",
+     "headline": "How much crime is there on the New York City subway?",
+     "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "How much crime is there on the New York City subway?",
+       "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:45 AM",
+     "headline": "Palestine Action activists’ sentencing corrupts the definition of terrorism, court told",
+     "summary": "Protesters ‘in peril of disproportionate criminalisation’, appeal court hears, after judge’s finding that damage at Israeli-owned defence firm’s UK site had terrorist link The sentencing of four Palestine Action activists as terrorists represented a…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Palestine Action activists’ sentencing corrupts the definition of terrorism, court told",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/10/palestine-action-activists-sentencing-corrupts-the-definition-of-terrorism-court-told",
        "bias": -1
       }
      ]
@@ -243,211 +237,235 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "7:39 AM",
-     "headline": "Colombian president says his chopper was targeted by drone strike",
-     "summary": "Colombia's President Abelardo de la Espriella said attackers targeted his helicopter with a drone, but it missed and crashed into a house where officials reported two people were killed.",
+     "time": "12:29 PM",
+     "headline": "Luigi Mangione's state murder trial will proceed as judge rejects double jeopardy argument",
+     "summary": "A New York judge ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson. NBC News’ Stephanie Gosk, Misty Marris, and Danny Cevallos detail the ruling and what will happen next.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Colombian president says his chopper was targeted by drone strike",
-       "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+       "title": "Luigi Mangione's state murder trial will proceed as judge rejects double jeopardy argument",
+       "url": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "7:25 AM",
-     "headline": "Jensen Huang to Testify Before House Intelligence Committee",
-     "summary": "Nvidia CEO Jensen Huang will return to Capitol Hill Thursday morning for a high-stakes hearing with the House Intelligence Committee. The closed-door meeting is expected to press Huang on contradictions between his testimony in early December and the…",
-     "sources": [
+      },
       {
        "outlet": "NBC News",
-       "title": "Jensen Huang to Testify Before House Intelligence Committee",
-       "url": "https://www.today.com/video/jensen-huang-returns-to-capitol-hill-for-classified-hearing-275016261828",
+       "title": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+       "url": "https://www.nbcnews.com/video/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopardy-argument-275028037972",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:19 AM",
-     "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-     "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+     "time": "12:05 PM",
+     "headline": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+     "summary": "MOSCOW (AP) — President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+       "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:21 AM",
+     "headline": "Trump named honorary FBI special agent at graduation ceremony",
+     "summary": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O'Neal.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump named honorary FBI special agent at graduation ceremony",
+       "url": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/",
+       "bias": 0
+      },
+      {
+       "outlet": "Fox News",
+       "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
+       "url": "https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "4:23 AM",
+     "headline": "Cousin of chef killed says family is struggling to accept his death",
+     "summary": "The cousin of the Chinese chef who died after being attacked in the New York subway system said his family is still in shock, saying that they were stunned that a man who came to the U.S. to find the “American dream” was fatally beaten.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Cousin of chef killed says family is struggling to accept his death",
+       "url": "https://www.nbcnews.com/news/us-news/cousin-chinese-chef-killed-new-york-says-family-struggling-rcna613850",
+       "bias": -1
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+       "url": "https://abcnews.com/US/wireStory/cousin-chinese-chef-killed-new-york-family-struggling-138801887",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:36 PM",
+     "headline": "Trump DOJ finds Nashville illegally favored minority-owned businesses in city contracts",
+     "summary": "The Justice Department said Nashville's Equal Business Opportunity Program imposed racial hiring goals, giving the city 10 days to comply.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Trump DOJ finds Nashville illegally favored minority-owned businesses in city contracts",
+       "url": "https://www.foxnews.com/politics/trump-doj-finds-nashville-illegally-favored-minority-owned-businesses-city-contracts",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:26 PM",
+     "headline": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+     "summary": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
      "sources": [
       {
        "outlet": "NPR",
-       "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-       "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+       "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+       "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:00 AM",
-     "headline": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
-     "summary": "Bill Gates denies his foundation has ever received taxpayer money after Elon Musk called USAID a \"Bill Gates slush fund\" in a flurry of X attacks.",
+     "time": "12:25 PM",
+     "headline": "Putin touts nuclear arsenal during marathon year-end press conference",
+     "summary": "Critics say the event is highly choreographed, questions are vetted and interactions with callers are staged to portray Putin as in touch with the Russian people.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Putin touts nuclear arsenal during marathon year-end press conference",
+       "url": "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:23 PM",
+     "headline": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
+     "summary": "President Donald Trump predicted Thursday that Alexandria Ocasio-Cortez will \"most likely\" win the Senate seat Chuck Schumer is vacating in 2028.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
-       "url": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question",
+       "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
+       "url": "https://www.foxnews.com/politics/trump-predicts-aoc-most-likely-become-senator-gives-her-lot-credit",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:00 AM",
-     "headline": "Sneak peek: The Missing Fiancée",
-     "summary": "ALL NEW: A newly engaged woman disappears on vacation. A shadowy figure dragging a suitcase becomes key to the case. \"48 Hours\" correspondent Natalie Morales reports Saturday, Dec. 12 at 10/9c on CBS and streaming on Paramount+.",
+     "time": "12:22 PM",
+     "headline": "Stocks tumble as investors fret over inflation and interest rates",
+     "summary": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Sneak peek: The Missing Fiancée",
-       "url": "https://www.cbsnews.com/video/sneak-peek-the-missing-fiancee/",
+       "title": "Stocks tumble as investors fret over inflation and interest rates",
+       "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:55 AM",
-     "headline": "Wilmington library pushes back on Biden Presidential Center plan",
-     "summary": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's presidential center.",
+     "time": "12:01 PM",
+     "headline": "U.S. inflation eased in November, new CPI data shows",
+     "summary": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Wilmington library pushes back on Biden Presidential Center plan",
-       "url": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/",
+       "title": "U.S. inflation eased in November, new CPI data shows",
+       "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:48 AM",
-     "headline": "Judge to rule if Luigi Mangione's state murder trial can move forward",
-     "summary": "Luigi Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO Brian Thompson in his federal case. A New York judge will now determine if his state case will continue.",
+     "time": "11:48 AM",
+     "headline": "Thune says Senate will vote on House bill to avoid shutdown",
+     "summary": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Judge to rule if Luigi Mangione's state murder trial can move forward",
-       "url": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
+       "title": "Thune says Senate will vote on House bill to avoid shutdown",
+       "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:44 AM",
-     "headline": "Crocodiles used to disappear gang victims found in \"torture center\"",
-     "summary": "Ecuador's defense ministry announced Wednesday that it had found about a dozen crocodiles believed to be used by a criminal gang to \"disappear\" their victims.",
+     "time": "11:41 AM",
+     "headline": "WATCH: Trump named honorary FBI special agent amid questions on Patel's unannounced Moscow trip",
+     "summary": "\"I'm gonna leave the presidency and do this,\" Trump said. \"I like this job more.\"",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Crocodiles used to disappear gang victims found in \"torture center\"",
-       "url": "https://www.cbsnews.com/news/crocodiles-used-disappear-victims-gang-ecuador-torture-center/",
+       "outlet": "PBS NewsHour",
+       "title": "WATCH: Trump named honorary FBI special agent amid questions on Patel's unannounced Moscow trip",
+       "url": "https://www.pbs.org/newshour/politics/watch-trump-named-honorary-fbi-special-agent-amid-questions-on-patels-unannounced-moscow-trip",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:14 AM",
-     "headline": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
-     "summary": "Sen. Rand Paul has not decided yet whether he will mount a 2028 presidential bid but said that the conservative movement is \"very weak.\"",
+     "time": "11:39 AM",
+     "headline": "Nurse killed by inmate at Tennessee prison, authorities say",
+     "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Nurse killed by inmate at Tennessee prison, authorities say",
+       "url": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:36 AM",
+     "headline": "US troops could leave Europe even if shutdown crisis is averted, Rubio says",
+     "summary": "Secretary of State Marco Rubio declined to rule out withdrawing thousands of U.S. troops from Europe even if Congress averts a government shutdown.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
-       "url": "https://www.foxnews.com/politics/rand-paul-undecided-2028-presidential-bid-says-early-lead-jd-vance-melting-away",
+       "title": "US troops could leave Europe even if shutdown crisis is averted, Rubio says",
+       "url": "https://www.foxnews.com/politics/us-troops-could-leave-europe-even-shutdown-crisis-averted-rubio-says",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:05 AM",
-     "headline": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-     "summary": "At least seven states have taken down their unemployment insurance web portals amid artificial intelligence attacks over the last six days",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-       "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "6:04 AM",
-     "headline": "To finally win a Super Bowl, the Bills need Josh Allen to play more like Josh Allen",
-     "summary": "If the NFL season ended today, the Buffalo Bills would be the No. 1 seed in the AFC, have a first-round bye to start the playoffs, and would play every one of their postseason games prior to the Super Bowl at home.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "To finally win a Super Bowl, the Bills need Josh Allen to play more like Josh Allen",
-       "url": "https://www.nbcnews.com/sports/nfl/finally-win-super-bowl-bills-need-josh-allen-play-josh-allen-rcna613596",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "6:00 AM",
-     "headline": "Nvidia's Jensen Huang to face House panel in classified hearing today",
-     "summary": "The Nvidia executive returns to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
+     "time": "11:29 AM",
+     "headline": "Eisenkot secured support to oust Netanyahu and form new government. Now what?",
+     "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a new government. CBS News' Trevor Phillips and \"The Mossad Files\" host Dav Raviv join with more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Nvidia's Jensen Huang to face House panel in classified hearing today",
-       "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+       "title": "Eisenkot secured support to oust Netanyahu and form new government. Now what?",
+       "url": "https://www.cbsnews.com/video/eisenkot-secures-support-for-new-government-to-oust-netanyahu-now-what/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "5:55 AM",
-     "headline": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
-     "summary": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
-       "url": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "5:45 AM",
-     "headline": "Dems descend on Downing Street",
-     "summary": "Dems descend on Downing Street lead image",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "Dems descend on Downing Street",
-       "url": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "5:00 AM",
-     "headline": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
-     "summary": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward \"artistic excellence\" and away from DEI ahead of America 250.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
-       "url": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum",
-       "bias": 1
       }
      ]
     }
@@ -459,105 +477,147 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "7:11 AM",
-     "headline": "AI attacks hit unemployment systems in at least 17 states; some take systems offline",
-     "summary": "The attacks could impact the ability of workers to file for unemployment insurance.",
+     "time": "12:27 PM",
+     "headline": "Electrical fire displaces residents in northwest Charlotte",
+     "summary": "An accidental electrical fire displaced residents in northwest Charlotte on Wednesday.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "AI attacks hit unemployment systems in at least 17 states; some take systems offline",
-       "url": "https://www.wsoctv.com/news/trending/ai-attacks-hit-unemployment-systems-least-17-states-some-take-systems-offline/ODTAWF5N75B6XP6LNHJLHPNCMU/",
+       "title": "Electrical fire displaces residents in northwest Charlotte",
+       "url": "https://www.wsoctv.com/news/local/electrical-fire-displaces-residents-northwest-charlotte/47G7ACVOFJCU5OLC2JSYHL6URM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:05 AM",
-     "headline": "Tracking rain and storm chances, mountain snow in the Carolinas",
-     "summary": "The highest mountain elevations could get several inches of snow.",
+     "time": "12:26 PM",
+     "headline": "MPTA selects first CEO after nationwide search",
+     "summary": "The Metropolitan Public Transportation Authority announced Thursday that Eulois Cleckley will soon take the driver’s seat of the board.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "MPTA selects first CEO after nationwide search",
+       "url": "https://www.wsoctv.com/news/local/mpta-selects-first-ceo-after-nationwide-search/AR5WTG4DFFCMRBMGD23IJ4NWQM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:17 PM",
+     "headline": "Man pleads guilty in sextortion scheme targeting SC lawmaker’s son",
+     "summary": "A man accused of targeting a South Carolina lawmaker’s son in a sextortion scheme entered a guilty plea on Thursday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Man pleads guilty in sextortion scheme targeting SC lawmaker’s son",
+       "url": "https://www.wsoctv.com/news/local/man-accused-sextortion-scheme-targeting-sc-lawmakers-son-expected-take-plea-deal/ZJIRZMJNJVC7PPQSWTZ65G3DQ4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:16 PM",
+     "headline": "Hemp businesses brace for new federal THC restrictions",
+     "summary": "Hemp businesses in Charlotte and across the country are bracing for new federal restrictions.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Hemp businesses brace for new federal THC restrictions",
+       "url": "https://www.wsoctv.com/news/local/hemp-businesses-brace-new-federal-thc-restrictions/UUZ3N3G7ERD2XOW5OIAQ3WFKVI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:15 PM",
+     "headline": "Bond doubled for Charlotte man charged in deadly dog attack",
+     "summary": "A Charlotte judge doubled the bond for the man charged in a deadly dog attack in northwest Charlotte Thursday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Bond doubled for Charlotte man charged in deadly dog attack",
+       "url": "https://www.wsoctv.com/news/local/bond-doubled-charlotte-man-charged-deadly-dog-attack/7N65RP5KHRD4FO5FD2KO4NURGQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "12:14 PM",
+     "headline": "Federal hemp restrictions set to take effect, affecting Charlotte retailers",
+     "summary": "In 2025, Congress voted to change the federal definition of hemp.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Tracking rain and storm chances, mountain snow in the Carolinas",
-       "url": "https://www.wbtv.com/2026/12/10/tracking-rain-storm-chances-mountain-snow-carolinas/",
+       "title": "Federal hemp restrictions set to take effect, affecting Charlotte retailers",
+       "url": "https://www.wbtv.com/2026/12/10/federal-hemp-restrictions-set-take-effect-friday-affecting-charlotte-retailers/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:54 AM",
-     "headline": "Morganton teams up with state environmental officials to track foul odor source",
-     "summary": "Morganton city leaders are teaming up with state officials to track down the source of a foul odor.",
+     "time": "12:12 PM",
+     "headline": "Boyfriend convicted in shooting death of All-American gymnast Kara Welsh",
+     "summary": "A jury took 4 1/2 hours to convict Chad Richards of first-degree intentional homicide.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Morganton teams up with state environmental officials to track foul odor source",
-       "url": "https://www.wsoctv.com/news/local/morganton-teams-up-with-state-environmental-officials-track-foul-odor-source/44RZAYBOLNEWBD3YW24ZBZOQLQ/",
+       "title": "Boyfriend convicted in shooting death of All-American gymnast Kara Welsh",
+       "url": "https://www.wsoctv.com/news/trending/boyfriend-convicted-shooting-death-all-american-gymnast-kara-welsh/5DJLDXTYVVEU3EDXO35KKZ25MQ/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:21 AM",
-     "headline": "Former NBA player Malik Beasley pleads guilty to altering play in gambling scheme",
-     "summary": "“In those games, I changed the way I played,” the nine-year NBA veteran told the court.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Former NBA player Malik Beasley pleads guilty to altering play in gambling scheme",
-       "url": "https://www.wsoctv.com/news/trending/former-nba-player-malik-beasley-pleads-guilty-altering-play-gambling-scheme/HVXEEIG63RBPVA5IA3RANRC4BY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "6:18 AM",
-     "headline": "New details emerge about the night a deputy ran over and killed a 16-year-old girl",
-     "summary": "A newly-released crash report is providing more details about what happened the night a 16-year-old girl died after she was run over by a deputy.",
+     "time": "12:04 PM",
+     "headline": "Wegmans files zoning application for potential Cornelius store",
+     "summary": "Wegmans has not confirmed plans to build a store in Cornelius.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "New details emerge about the night a deputy ran over and killed a 16-year-old girl",
-       "url": "https://www.wbtv.com/2026/12/10/new-details-emerge-about-night-deputy-ran-over-killed-16-year-old-girl/",
+       "title": "Wegmans files zoning application for potential Cornelius store",
+       "url": "https://www.wbtv.com/2026/12/10/wegmans-files-zoning-application-potential-cornelius-store/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:07 AM",
-     "headline": "Consumer Reports releases latest car reliability rankings",
-     "summary": "Buying a car is a major investment, and reliability can mean the difference between years of trouble-free driving and costly trips to the repair shop.",
+     "time": "12:02 PM",
+     "headline": "Congress abandons Trump’s plan to rename Department of Defense to Department of War",
+     "summary": "Congress left provisions to rename the Department of Defense out of the final defense bill, ending Trump’s Department of War proposal.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Congress abandons Trump’s plan to rename Department of Defense to Department of War",
+       "url": "https://www.wbtv.com/2026/12/10/congress-abandons-trumps-plan-rename-department-defense-department-war/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:58 AM",
+     "headline": "Bank of America to raise overdraft fee 50% for personal and business accounts",
+     "summary": "The Charlotte-based bank will charge $15 per overdraft item starting Feb. 19, up from $10. Its personal and business fee schedules list the change.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Consumer Reports releases latest car reliability rankings",
-       "url": "https://www.wsoctv.com/news/local/consumer-reports-releases-latest-car-reliability-rankings/DTUBCVEXDVD6DPOBVOHWXLKWYA/",
+       "title": "Bank of America to raise overdraft fee 50% for personal and business accounts",
+       "url": "https://www.wsoctv.com/news/local/bank-america-raise-overdraft-fee-50-personal-business-accounts/IZ3UUPPWWZAENH47XFJ5VHGTAM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "5:53 AM",
-     "headline": "Suspect in custody after shooting at Fort Mill housing complex",
-     "summary": "A suspect is in custody, and one person is recovering after a shooting at a Fort Mill housing complex Wednesday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Suspect in custody after shooting at Fort Mill housing complex",
-       "url": "https://www.wsoctv.com/news/local/suspect-custody-after-shooting-fort-mill-housing-complex/6JETVVLGNJAWBKKWAPSLDF3X7M/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "5:41 AM",
+     "time": "11:54 AM",
      "headline": "FORECAST: Cool temperatures and precipitation linger",
      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
@@ -571,98 +631,56 @@
     },
     {
      "date": "2026-12-10",
-     "time": "5:22 AM",
-     "headline": "Infant found alive in bouncy chair near parents’ bodies at ‘gruesome’ scene, sheriff says",
-     "summary": "Authorities say an infant was found alive and unharmed in a bouncy chair near her parents’ bodies at the scene of an alleged murder-suicide.",
+     "time": "11:52 AM",
+     "headline": "From ‘9 to 5′ to ‘Batman’: See this year’s additions to the National Film Registry",
+     "summary": "The Library of Congress named 25 new films to the National Film Registry for 2026, showcasing American cinematic heritage.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Infant found alive in bouncy chair near parents’ bodies at ‘gruesome’ scene, sheriff says",
-       "url": "https://www.wbtv.com/2026/12/10/infant-found-alive-bouncy-chair-near-parents-bodies-gruesome-scene-sheriff-says/",
+       "outlet": "WSOC",
+       "title": "From ‘9 to 5′ to ‘Batman’: See this year’s additions to the National Film Registry",
+       "url": "https://www.wsoctv.com/news/trending/9-5-batman-see-this-years-additions-national-film-registry/RFTN6MUTANGZ3O6AH4KHYXEWNI/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "5:04 AM",
-     "headline": "Is it time for Brian Moynihan to go? Some BofA executives and investors wonder — aloud",
-     "summary": "Is it time for Bank of America’s CEO to go? That’s a question some bank executives and investors are asking, according to a recent article published by The Wall Street Journal.",
+     "time": "11:50 AM",
+     "headline": "North Carolina veterans fight to protect hemp THC products, urge delay of federal ban",
+     "summary": "Matthew Reeves proudly served five years in the U.S. Marine Corps. He credits hemp with helping him manage the pain and depression that he carries from that service.",
      "sources": [
       {
-       "outlet": "WFAE",
-       "title": "Is it time for Brian Moynihan to go? Some BofA executives and investors wonder — aloud",
-       "url": "https://www.wfae.org/business/2026-12-10/is-it-time-for-brian-moynihan-to-go-some-bofa-executives-and-investors-wonder-aloud",
+       "outlet": "NC Newsline",
+       "title": "North Carolina veterans fight to protect hemp THC products, urge delay of federal ban",
+       "url": "https://ncnewsline.com/2026/12/10/north-carolina-veterans-fight-to-protect-hemp-thc-products-urge-delay-of-federal-ban/",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "12:10 AM",
-     "headline": "‘A vicious attack’: Police say tips led to dog owner’s arrest following deadly Charlotte attack",
-     "summary": "2 dogs attacked 2 people, killing 1, in northwest Charlotte in November",
+     "time": "11:42 AM",
+     "headline": "As Trump’s EEOC nominee nears vote, some advocates worry about future of pregnant workers law",
+     "summary": "The U.S. Senate Committee on Health, Education Labor & Pensions will decide Thursday whether to advance the nomination of Matthew Zandi to the U.S. Equal Employment Opportunity Commission.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "‘A vicious attack’: Police say tips led to dog owner’s arrest following deadly Charlotte attack",
-       "url": "https://www.wbtv.com/2026/12/10/vicious-attack-police-say-tips-led-dog-owners-arrest-following-deadly-charlotte-attack/",
-       "bias": 0
+       "outlet": "NC Newsline",
+       "title": "As Trump’s EEOC nominee nears vote, some advocates worry about future of pregnant workers law",
+       "url": "https://ncnewsline.com/2026/12/10/repub/as-trumps-eeoc-nominee-nears-vote-some-advocates-worry-about-future-of-pregnant-workers-law/",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "12:09 AM",
-     "headline": "Uptown Charlotte streetlights getting brighter in push to improve safety",
-     "summary": "Hundreds of street lights getting converted to LEDs in Uptown",
+     "time": "11:36 AM",
+     "headline": "You may experience dynamic pricing at Charlotte-area movie theaters for ‘Dunesday’",
+     "summary": "Prices for concert tickets, airline tickets and theme park trips can rise with demand.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Uptown Charlotte streetlights getting brighter in push to improve safety",
-       "url": "https://www.wbtv.com/2026/12/10/uptown-charlotte-streetlights-getting-brighter-push-improve-safety/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "12:09 AM",
-     "headline": "Recycling facility creating bad smells, loud noises in Rock Hill neighborhood, residents say",
-     "summary": "South Carolina environmental officials investigate complaints made in October, December",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Recycling facility creating bad smells, loud noises in Rock Hill neighborhood, residents say",
-       "url": "https://www.wbtv.com/2026/12/09/recycling-facility-creating-bad-smells-loud-noises-rock-hill-neighborhood-residents-say/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "12:06 AM",
-     "headline": "Neighbors respond after Charlotte dog owner charged in deadly dog attack",
-     "summary": "Man accused of involuntary manslaughter in November attack that killed 50-year-old",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Neighbors respond after Charlotte dog owner charged in deadly dog attack",
-       "url": "https://www.wbtv.com/2026/12/10/neighbors-respond-after-charlotte-dog-owner-charged-deadly-dog-attack/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "time": "10:58 PM",
-     "headline": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
-     "summary": "More rounds of rain expected starting Wednesday night, with snow likely in the mountains",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Mountain snowfall possible along with cold rain showers in Charlotte area: What to expect and when",
-       "url": "https://www.wbtv.com/2026/12/09/cold-rain-showers-charlotte-snow-mountains-latest-forecast/",
+       "title": "You may experience dynamic pricing at Charlotte-area movie theaters for ‘Dunesday’",
+       "url": "https://www.wbtv.com/2026/12/10/you-may-experience-dynamic-pricing-charlotte-area-movie-theaters-dunesday/",
        "bias": 0
       }
      ]
@@ -675,210 +693,210 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "7:12 AM",
-     "headline": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
-     "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "6:45 AM",
-     "headline": "Jake Dickert got Wake Forest to the playoff, but Michigan's interest shows just how much that's worth.",
-     "summary": "The expanded playoff was sold as the ultimate prize. That a 6-6 Michigan could lure Jake Dickert away from a playoff-bound Wake Forest is a devastating indictment of that promise",
+     "time": "12:36 PM",
+     "headline": "Vikings-Patriots predictions for Thursday, plus NFL Week 14 picks and Josh Allen tumbles in our QB rankings",
+     "summary": "Here's everything you need to know about the NFL for Dec. 10",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Jake Dickert got Wake Forest to the playoff, but Michigan's interest shows just how much that's worth.",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-expansion-coaches-not-buying-ultimate-prize/",
+       "title": "Vikings-Patriots predictions for Thursday, plus NFL Week 14 picks and Josh Allen tumbles in our QB rankings",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:43 AM",
-     "headline": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
-     "summary": "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones",
+     "time": "12:35 PM",
+     "headline": "Sutton's predictions v The Twang frontman Phil Etheridge",
+     "summary": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
+       "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "6:03 AM",
-     "headline": "Emery signs new Villa deal until 2031",
-     "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+     "time": "12:25 PM",
+     "headline": "SportsLine Newsletter Thursday, December 10, 2026",
+     "summary": "Today's best bets + Parlay of the Day + Vikings-Patriots TNF + Kings new coach bump?",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Emery signs new Villa deal until 2031",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "SportsLine Newsletter Thursday, December 10, 2026",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "5:35 AM",
-     "headline": "Bristol City sack Skubala after Derby defeat",
-     "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+     "time": "12:23 PM",
+     "headline": "College basketball rankings: West Virginia sends strong message with beatdown of Pitt in The Backyard Brawl",
+     "summary": "The Mountaineers jumped out to a 22-0(!) lead over the Panthers. West Virginia moves up in the Top 25&1 rankings while Pitt moves out",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Bristol City sack Skubala after Derby defeat",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "College basketball rankings: West Virginia sends strong message with beatdown of Pitt in The Backyard Brawl",
+       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-west-virginia-pitt/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "5:30 AM",
-     "headline": "Boos turn to cheers for Cummins before NZ dig in",
-     "summary": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+     "time": "12:23 PM",
+     "headline": "Week 14 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 25-1",
+     "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 14 NFL parlay",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Boos turn to cheers for Cummins before NZ dig in",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Week 14 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 25-1",
+       "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-14-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "5:01 AM",
-     "headline": "Hollioake leaves Kent to become Surrey head coach",
-     "summary": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion.",
+     "time": "12:19 PM",
+     "headline": "Lamar vs. Portland prediction, odds, time: College basketball picks for Thursday, Dec. 10 from advanced model",
+     "summary": "SportsLine's model has locked in its picks for the Lamar Cardinals vs. Portland Pilots on Thursday",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Hollioake leaves Kent to become Surrey head coach",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Lamar vs. Portland prediction, odds, time: College basketball picks for Thursday, Dec. 10 from advanced model",
+       "url": "https://www.cbssports.com/betting/news/lamar-portland-prediction-odds-time-college-basketball-picks-thursday-december-10/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "4:58 AM",
-     "headline": "People with MND can still contribute - Slater's 'life-changing' role",
-     "summary": "Ed Slater, who retired from rugby after being diagnosed with MND, says his new role as an analyst for Worcester Warriors is \"life-changing\".",
+     "time": "12:18 PM",
+     "headline": "Is Polymarket Legal in California? December 2026 Status",
+     "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "People with MND can still contribute - Slater's 'life-changing' role",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqrkgp0jzvvxo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Is Polymarket Legal in California? December 2026 Status",
+       "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "4:46 AM",
-     "headline": "Fury v Joshua - heavyweight title fight predictions",
-     "summary": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
+     "time": "12:11 PM",
+     "headline": "Pereira expects heavyweight title shot if he beats Pavlovich",
+     "summary": "Alex Pereira says there is a \"plan already\" in place to award him another shot at the heavyweight title if he beats Sergei Pavlovich at UFC 335 on Saturday night.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Fury v Joshua - heavyweight title fight predictions",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+       "title": "Pereira expects heavyweight title shot if he beats Pavlovich",
+       "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "3:58 AM",
-     "headline": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
-     "summary": "Stars including Westlife, Joanne McNally and Robbie Keane congratulate Katie Taylor as the boxer will be honoured with the Lifetime Achievement Award at BBC Sport Personality of the Year.",
+     "time": "12:06 PM",
+     "headline": "NBA trade rumors: Could Pacers take calls for Pascal Siakam? Plus more Anthony Davis, Domantas Sabonis chatter",
+     "summary": "If the Pacers don't turn things around by the deadline, they could shake up the trade market as sellers",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
-       "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "NBA trade rumors: Could Pacers take calls for Pascal Siakam? Plus more Anthony Davis, Domantas Sabonis chatter",
+       "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-pacers-pascal-siakam-plus-anthony-davis-domantas-sabonis/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "3:20 AM",
-     "headline": "'I wanted to be perfect... sport's not like that'",
-     "summary": "How Archie McParland overcame serious injury to enjoy a breakthrough year for Northampton Saints and England.",
+     "time": "12:05 PM",
+     "headline": "'Thursday Night Football' prediction, odds, spread, time: Vikings-Patriots picks from expert on a 41-18 roll",
+     "summary": "R.J. White reveals his picks for Minnesota Vikings vs. New England Patriots in the 2026 Week 14 'Thursday Night Football' matchup",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "'I wanted to be perfect... sport's not like that'",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "'Thursday Night Football' prediction, odds, spread, time: Vikings-Patriots picks from expert on a 41-18 roll",
+       "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-spread-time-vikings-patriots-expert-picks-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "3:15 AM",
-     "headline": "Former BBC rugby union correspondent Robertson dies",
-     "summary": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
+     "time": "12:02 PM",
+     "headline": "Wheatley to become Aston Martin team principal",
+     "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Former BBC rugby union correspondent Robertson dies",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
+       "title": "Wheatley to become Aston Martin team principal",
+       "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "2:50 AM",
-     "headline": "Weekly sports quiz: Who are the lowest-ranked team left in the FA Cup?",
-     "summary": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
+     "time": "11:57 AM",
+     "headline": "Wales wing Adams in Six Nations fitness race",
+     "summary": "Josh Adams to be out for Cardiff until January after suffering an Achilles injury - and faces a fitness race for the Six Nations.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Weekly sports quiz: Who are the lowest-ranked team left in the FA Cup?",
-       "url": "https://www.bbc.co.uk/sport/articles/cmrrgp1ne5reo?at_medium=RSS&at_campaign=rss",
+       "title": "Wales wing Adams in Six Nations fitness race",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrg8zj209po?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "1:56 AM",
-     "headline": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-     "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
+     "time": "11:54 AM",
+     "headline": "NFL reveals team winners for 2026 Walter Payton Man of the Year Award",
+     "summary": "Quarterbacks Jordan Love, Caleb Williams and Bryce Young are among the winners representing their teams",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "NFL reveals team winners for 2026 Walter Payton Man of the Year Award",
+       "url": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "1:37 AM",
-     "headline": "Who am I? Plus today's other quizzes",
-     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "time": "11:54 AM",
+     "headline": "Jalen Brunson keeps talking about turning the page, but the Knicks aren't playing like they know how to",
+     "summary": "The championship hangover has been real for the Knicks, who are dealing with problems on and off the court",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Who am I? Plus today's other quizzes",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Jalen Brunson keeps talking about turning the page, but the Knicks aren't playing like they know how to",
+       "url": "https://www.cbssports.com/nba/news/knicks-struggles-jalen-brunson-turn-the-page/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "11:49 AM",
+     "headline": "NBA DFS: Top DraftKings, FanDuel daily Fantasy basketball picks for Thursday, Dec. 10 include Julius Randle",
+     "summary": "SportsLine's Mike McClure, a daily Fantasy pro with more than $2 million in winnings, gives optimal NBA DFS lineup advice for Thursday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NBA DFS: Top DraftKings, FanDuel daily Fantasy basketball picks for Thursday, Dec. 10 include Julius Randle",
+       "url": "https://www.cbssports.com/betting/news/nba-dfs-draftkings-fanduel-daily-fantasy-basketball-picks-thursday-december-10/",
        "bias": 0
       }
      ]
