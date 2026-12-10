@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-10T12:41:33Z",
+ "generated_at": "2026-12-10T12:43:39Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -89,6 +91,20 @@
        "outlet": "The Guardian",
        "title": "Jensen Huang to be paid $1 a year after Nvidia reinstatement",
        "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "time": "7:19 AM",
+     "headline": "Why is the US Fed raising interest rates and will it curb inflation?",
+     "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why is the US Fed raising interest rates and will it curb inflation?",
+       "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -215,20 +231,6 @@
        "outlet": "The Guardian",
        "title": "Starvation is being used as a weapon of war in Sudan, investigators warn",
        "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "6:52 AM",
-     "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-     "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers UK politics live – latest updates Eritreans have been banned from visiting the UK in an unprecedented move by a UK government.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
        "bias": -1
       }
      ]
@@ -367,6 +369,20 @@
     },
     {
      "date": "2026-12-10",
+     "time": "6:05 AM",
+     "headline": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "summary": "At least seven states have taken down their unemployment insurance web portals amid artificial intelligence attacks over the last six days",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+       "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
      "time": "6:04 AM",
      "headline": "To finally win a Super Bowl, the Bills need Josh Allen to play more like Josh Allen",
      "summary": "If the NFL season ended today, the Buffalo Bills would be the No. 1 seed in the AFC, have a first-round bye to start the playoffs, and would play every one of their postseason games prior to the Super Bowl at home.",
@@ -432,20 +448,6 @@
        "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
        "url": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum",
        "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "time": "5:00 AM",
-     "headline": "This California city already had a soda tax. Voters just agreed to double it",
-     "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "This California city already had a soda tax. Voters just agreed to double it",
-       "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-       "bias": -1
       }
      ]
     }
@@ -673,210 +675,210 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "7:35 AM",
-     "headline": "Ferrari champions? Horner at Alpine? Revisiting our bold predictions",
-     "summary": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
+     "time": "7:12 AM",
+     "headline": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+     "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Ferrari champions? Horner at Alpine? Revisiting our bold predictions",
-       "url": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited",
+       "outlet": "BBC Sport",
+       "title": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
-     "summary": "Jake Dickert acknowledged to his Wake Forest players his interest in the vacant Michigan job, but no final decision has been made, sources said",
+     "time": "6:45 AM",
+     "headline": "Jake Dickert got Wake Forest to the playoff, but Michigan's interest shows just how much that's worth.",
+     "summary": "The expanded playoff was sold as the ultimate prize. That a 6-6 Michigan could lure Jake Dickert away from a playoff-bound Wake Forest is a devastating indictment of that promise",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
-       "url": "https://www.espn.com/college-football/story/_/id/50736108/jake-dickert-acknowledges-michigan-interest-wake",
+       "outlet": "CBS Sports",
+       "title": "Jake Dickert got Wake Forest to the playoff, but Michigan's interest shows just how much that's worth.",
+       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-expansion-coaches-not-buying-ultimate-prize/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
-     "summary": "Kayvon Thibodeaux did not appreciate the criticism levied by former NFL quarterback and current WFAN radio morning show host Boomer Esiason.",
+     "time": "6:43 AM",
+     "headline": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
+     "summary": "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Giants OLB Thibodeaux responds to Esiason's critique with profane rant",
-       "url": "https://www.espn.com/nfl/story/_/id/50736737/giants-kayvon-thibodeaux-rant-boomer-esiason-critique",
+       "outlet": "BBC Sport",
+       "title": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
-     "summary": "Saints coach Kellen Moore addressed Jalen Kitna's past after he was among 15 players who worked out for the team, saying the former Florida and UAB quarterback has grown from his 2022 arrest.",
+     "time": "6:03 AM",
+     "headline": "Emery signs new Villa deal until 2031",
+     "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Saints' Moore backs QB Kitna after workout, cites growth since 2022 arrest",
-       "url": "https://www.espn.com/nfl/story/_/id/50736417/saints-kellen-moore-backs-jalen-kitna-workout-team",
+       "outlet": "BBC Sport",
+       "title": "Emery signs new Villa deal until 2031",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Hidalgo, Notre Dame take down UConn to remain undefeated",
-     "summary": "A big basket by Hannah Hidalgo sealed No. 9 Notre Dame's rally over No. 6 UConn on Wednesday night.",
+     "time": "5:35 AM",
+     "headline": "Bristol City sack Skubala after Derby defeat",
+     "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Hidalgo, Notre Dame take down UConn to remain undefeated",
-       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50737431/hannah-hidalgo-seals-notre-dame-win-uconn",
+       "outlet": "BBC Sport",
+       "title": "Bristol City sack Skubala after Derby defeat",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
-     "summary": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
+     "time": "5:30 AM",
+     "headline": "Boos turn to cheers for Cummins before NZ dig in",
+     "summary": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
-       "url": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
+       "outlet": "BBC Sport",
+       "title": "Boos turn to cheers for Cummins before NZ dig in",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Mixon, signed to Seahawks' practice squad, wants to 'put the league on notice'",
-     "summary": "Veteran running back Joe Mixon, signed to the Seahawks' practice squad Wednesday, said not being able to play for almost two years because of a foot injury was \"the toughest thing I've ever been through.\"",
+     "time": "5:01 AM",
+     "headline": "Hollioake leaves Kent to become Surrey head coach",
+     "summary": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Mixon, signed to Seahawks' practice squad, wants to 'put the league on notice'",
-       "url": "https://www.espn.com/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice",
+       "outlet": "BBC Sport",
+       "title": "Hollioake leaves Kent to become Surrey head coach",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "No. 11 Kentucky downs No. 5 Louisville late, moves to 11-0 with rivalry win",
-     "summary": "Diana Collins ' layup with 4 seconds left helped No. 11 Kentucky to a 66-65 victory over No. 5 Louisville on Wednesday night.",
+     "time": "4:58 AM",
+     "headline": "People with MND can still contribute - Slater's 'life-changing' role",
+     "summary": "Ed Slater, who retired from rugby after being diagnosed with MND, says his new role as an analyst for Worcester Warriors is \"life-changing\".",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "No. 11 Kentucky downs No. 5 Louisville late, moves to 11-0 with rivalry win",
-       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50738486/kentucky-downs-louisville-moves-11-0",
+       "outlet": "BBC Sport",
+       "title": "People with MND can still contribute - Slater's 'life-changing' role",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqrkgp0jzvvxo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
-     "summary": "Former NBA player Malik Beasley admitted to manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud.",
+     "time": "4:46 AM",
+     "headline": "Fury v Joshua - heavyweight title fight predictions",
+     "summary": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
-       "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+       "outlet": "BBC Sport",
+       "title": "Fury v Joshua - heavyweight title fight predictions",
+       "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:33 AM",
-     "headline": "📈 NFL Power Rankings: Best and worst teams after 13 weeks, plus X factors",
-     "summary": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and more.",
+     "time": "3:58 AM",
+     "headline": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
+     "summary": "Stars including Westlife, Joanne McNally and Robbie Keane congratulate Katie Taylor as the boxer will be honoured with the Lifetime Achievement Award at BBC Sport Personality of the Year.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "📈 NFL Power Rankings: Best and worst teams after 13 weeks, plus X factors",
-       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+       "outlet": "BBC Sport",
+       "title": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
+       "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:30 AM",
-     "headline": "Ranking all 76 teams in CFP history: Where do this year's teams fit?",
-     "summary": "How do Georgia, unbeaten Utah and the rest of this season's CFP participants measure up?",
+     "time": "3:20 AM",
+     "headline": "'I wanted to be perfect... sport's not like that'",
+     "summary": "How Archie McParland overcame serious injury to enjoy a breakthrough year for Northampton Saints and England.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Ranking all 76 teams in CFP history: Where do this year's teams fit?",
-       "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
+       "outlet": "BBC Sport",
+       "title": "'I wanted to be perfect... sport's not like that'",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:30 AM",
-     "headline": "From the Pop-Tarts Bowl to the CFP, we make a prediction for every postseason game",
-     "summary": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+     "time": "3:15 AM",
+     "headline": "Former BBC rugby union correspondent Robertson dies",
+     "summary": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "From the Pop-Tarts Bowl to the CFP, we make a prediction for every postseason game",
-       "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+       "outlet": "BBC Sport",
+       "title": "Former BBC rugby union correspondent Robertson dies",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:27 AM",
-     "headline": "Top impact player for each Sweet 16 team",
-     "summary": "The Sweet 16 kicks off today! Which players could make a big impact on their team's sucess' in the tournament?",
+     "time": "2:50 AM",
+     "headline": "Weekly sports quiz: Who are the lowest-ranked team left in the FA Cup?",
+     "summary": "How much attention have you paid to what's happened in the world of sport over the past seven days?",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Top impact player for each Sweet 16 team",
-       "url": "https://www.espn.com/college-sports/story/_/id/50735594/2026-ncaa-volleyball-tournament-sweet-16-players",
+       "outlet": "BBC Sport",
+       "title": "Weekly sports quiz: Who are the lowest-ranked team left in the FA Cup?",
+       "url": "https://www.bbc.co.uk/sport/articles/cmrrgp1ne5reo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:23 AM",
-     "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with the Patriots",
-     "summary": "Things haven't gone exactly as planned for the Patriots since trading for Brown, who has missed most of the season with injuries.",
+     "time": "1:56 AM",
+     "headline": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+     "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Bad luck or sign of things to come? A.J. Brown's first six months with the Patriots",
-       "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
+       "outlet": "BBC Sport",
+       "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+       "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "time": "7:23 AM",
-     "headline": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
-     "summary": "Hockenson hadn't been the same since a 2023 knee injury, but he's had a renaissance this season.",
+     "time": "1:37 AM",
+     "headline": "Who am I? Plus today's other quizzes",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
-       "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+       "outlet": "BBC Sport",
+       "title": "Who am I? Plus today's other quizzes",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
