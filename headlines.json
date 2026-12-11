@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:34:35Z",
+ "generated_at": "2026-12-11T12:36:36Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -49,6 +49,20 @@
     },
     {
      "date": "2026-12-11",
+     "time": "7:32 AM",
+     "headline": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
+     "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
+       "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
      "time": "7:31 AM",
      "headline": "Car bomb kills Ukrainian general in centre of Kyiv",
      "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
@@ -58,6 +72,20 @@
        "title": "Car bomb kills Ukrainian general in centre of Kyiv",
        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "7:23 AM",
+     "headline": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+     "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email to get newsletter alerts in your inbox The House is preparing to vote today on a major…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+       "bias": -1
       }
      ]
     },
@@ -105,20 +133,6 @@
     },
     {
      "date": "2026-12-11",
-     "time": "7:04 AM",
-     "headline": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
-     "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
-       "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
      "time": "7:00 AM",
      "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the…",
@@ -148,12 +162,12 @@
     {
      "date": "2026-12-11",
      "time": "6:59 AM",
-     "headline": "‘Remorse? For what?’: Podcaster James English sentenced to community work for domestic abuse",
-     "summary": "Podcast host with links to the far right must complete 220 hours of unpaid work after attacking pregnant ex-partner The manosphere podcaster James English has been sentenced to unpaid community work after he was convicted of attacking his pregnant former…",
+     "headline": "‘Remorse? For what?’: podcaster James English sentenced to community work for attacking pregnant woman",
+     "summary": "Podcast host with links to the far right must complete 220 hours of unpaid work after abusing his former partner The manosphere podcaster James English has been sentenced to unpaid community work after he was convicted of attacking his pregnant former…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘Remorse? For what?’: Podcaster James English sentenced to community work for domestic abuse",
+       "title": "‘Remorse? For what?’: podcaster James English sentenced to community work for attacking pregnant woman",
        "url": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
        "bias": -1
       }
@@ -163,7 +177,7 @@
      "date": "2026-12-11",
      "time": "6:48 AM",
      "headline": "Eritrea condemns UK’s visa ban over migrant returns",
-     "summary": "Home Office has banned all visitors from Eritrea after it refused to take back refused asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+     "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
      "sources": [
       {
        "outlet": "The Guardian",
@@ -183,20 +197,6 @@
        "outlet": "The Guardian",
        "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – as it happened",
        "url": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "6:46 AM",
-     "headline": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-     "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email to get newsletter alerts in your inbox in Washington The US House of Representatives on…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
        "bias": -1
       }
      ]
