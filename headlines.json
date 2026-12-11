@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:41:05Z",
+ "generated_at": "2026-12-11T17:44:41Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -249,6 +249,20 @@
    "items": [
     {
      "date": "2026-12-11",
+     "time": "12:34 PM",
+     "headline": "Israel reacts to Eisenkot's new government, Netanyahu's ousting",
+     "summary": "Israelis are reacting to their newly formed government and the ousting of former Prime Minister Benjamin Netanyahu. Journalist Anouk Lorie joins with more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Israel reacts to Eisenkot's new government, Netanyahu's ousting",
+       "url": "https://www.cbsnews.com/video/israel-reacts-to-eisenkots-new-government-netanyahus-ousting/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
      "time": "12:33 PM",
      "headline": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
      "summary": "Senators are considering the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in January.",
@@ -442,20 +456,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:47 AM",
-     "headline": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
-     "summary": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
-       "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -528,12 +528,12 @@
     {
      "date": "2026-12-11",
      "time": "12:22 PM",
-     "headline": "Tornado confirmed in Cleveland County as NWS surveys storm damage",
-     "summary": "The National Weather Service is surveying widespread storm damage in Cleveland and York counties Friday.",
+     "headline": "2 tornados confirmed in Cleveland County as NWS surveys storm damage",
+     "summary": "The National Weather Service confirmed a tornado touched down in Cleveland County as crews surveyed widespread storm damage Friday.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Tornado confirmed in Cleveland County as NWS surveys storm damage",
+       "title": "2 tornados confirmed in Cleveland County as NWS surveys storm damage",
        "url": "https://www.wsoctv.com/news/local/national-weather-service-survey-possible-tornado-damage-our-area/4CSNISF43ZDQJHVMZ77I46D3OY/",
        "bias": 0
       }
@@ -685,6 +685,20 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-11",
+     "time": "12:38 PM",
+     "headline": "Duckett relishing 'fresh start' post Bazball",
+     "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Duckett relishing 'fresh start' post Bazball",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "time": "12:31 PM",
@@ -877,20 +891,6 @@
        "outlet": "CBS Sports",
        "title": "SportsLine Newsletter Friday, December 11, 2026",
        "url": "https://www.cbssports.com/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:43 AM",
-     "headline": "Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final",
-     "summary": "Sign up with the latest FanDuel promo code to wager on Friday and get your bonus bets",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final",
-       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/",
        "bias": 0
       }
      ]
