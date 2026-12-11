@@ -1,18 +1,88 @@
 {
- "generated_at": "2026-12-11T17:44:41Z",
+ "generated_at": "2026-12-11T23:17:41Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-11",
+     "time": "2:33 PM",
+     "headline": "Punch the monkey dies in Japan, zoo says",
+     "summary": "Punch, the baby orphan monkey who became a viral sensation after he was seen bonding with a plush orangutan toy, has died, a zoo in Japan said. Ramy Inocencio has more.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Punch the monkey dies in Japanese zoo",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "Fox News",
+       "title": "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1",
+       "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+       "bias": 1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Punch the monkey dies in Japan, zoo says",
+       "url": "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/",
+       "bias": 0
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+       "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:05 PM",
+     "headline": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+     "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+       "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+       "bias": -1
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
+       "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "3:31 PM",
+     "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Can Gadi Eisenkot deliver political change in Israel?",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "time": "10:10 AM",
@@ -29,26 +99,6 @@
        "outlet": "NPR World",
        "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
        "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:02 AM",
-     "headline": "Why is Canada launching its first foreign spy agency?",
-     "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own…",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Why is Canada launching its first foreign spy agency?",
-       "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-       "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
        "bias": -1
       }
      ]
@@ -75,13 +125,27 @@
     },
     {
      "date": "2026-12-11",
-     "time": "12:34 PM",
-     "headline": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
-     "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43 Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s…",
+     "time": "6:04 PM",
+     "headline": "Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says",
+     "summary": "Police chief says armed security guard ‘prevented multiple casualties’ by stopping 19-year-old shooter from entering mosque during Friday prayers Full report: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
+       "title": "Milwaukee Islamic center shooting latest updates: one person killed and shooter also dead after ‘targeted attack on the Muslim community’, police chief says",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:00 PM",
+     "headline": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+     "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
        "bias": -1
       }
@@ -89,154 +153,112 @@
     },
     {
      "date": "2026-12-11",
-     "time": "12:26 PM",
-     "headline": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-     "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats moved on Friday to expel a once-respected MP and regional leader who has taken up a position in the new government of the…",
+     "time": "5:57 PM",
+     "headline": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+     "summary": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person is dead and another is wounded after being shot on Friday by an attacker at the Islamic…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-       "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+       "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+       "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:15 PM",
-     "headline": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
-     "summary": "The search for the movement’s new standard-bearer is under way as the 2028 presidential election prepares to kick off.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
-       "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:09 PM",
-     "headline": "Iran orders second nationwide shutdown in a week",
-     "summary": "Iran orders second shutdown in a week amid efforts to save fuel, as their Yemeni Houthi allies tell Riyadh residents to evacuate.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Iran orders second nationwide shutdown in a week",
-       "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:09 PM",
-     "headline": "Burnham faces growing calls within Labour to delay BBC funding announcement",
-     "summary": "Senior party figures voice concerns over backlash to licence fee changes as PM says all funding options remain on table Andy Burnham is facing mounting calls from his ministers and Labour MPs to postpone a controversial announcement about the BBC’s funding…",
+     "time": "5:48 PM",
+     "headline": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+     "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Burnham faces growing calls within Labour to delay BBC funding announcement",
-       "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+       "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+       "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:03 PM",
-     "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-     "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+     "time": "5:21 PM",
+     "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+     "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+       "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:00 PM",
-     "headline": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-     "summary": "New restrictions and stricter work mandates, along with states paying more, have thrown program into disarray For the first time in at least a decade, and maybe ever, Arizona food banks this year will feed more of the state’s residents than the national food…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-       "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:00 PM",
-     "headline": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
-     "summary": "Foreign Minister Sergey Lavrov argues that trusting the West has not worked for Russians.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
-       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:57 AM",
-     "headline": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-     "summary": "Hezbollah, government rhetoric suggests confrontation may happen as dispute over weapons, disarmament grows.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-       "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:54 AM",
-     "headline": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-     "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:54 AM",
-     "headline": "What to know about the new US ban on popular hemp products",
-     "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+     "time": "5:08 PM",
+     "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "What to know about the new US ban on popular hemp products",
-       "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "11:51 AM",
-     "headline": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-     "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains…",
+     "time": "4:57 PM",
+     "headline": "A-level and GCSE exams could feature more multiple choice questions",
+     "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+       "title": "A-level and GCSE exams could feature more multiple choice questions",
+       "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "4:57 PM",
+     "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+     "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+       "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "4:41 PM",
+     "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+     "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+       "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "4:26 PM",
+     "headline": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+       "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -249,192 +271,108 @@
    "items": [
     {
      "date": "2026-12-11",
-     "time": "12:34 PM",
-     "headline": "Israel reacts to Eisenkot's new government, Netanyahu's ousting",
-     "summary": "Israelis are reacting to their newly formed government and the ousting of former Prime Minister Benjamin Netanyahu. Journalist Anouk Lorie joins with more.",
+     "time": "3:41 PM",
+     "headline": "Trump says Putin agreed to holiday ceasefire with Ukraine",
+     "summary": "President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Israel reacts to Eisenkot's new government, Netanyahu's ousting",
-       "url": "https://www.cbsnews.com/video/israel-reacts-to-eisenkots-new-government-netanyahus-ousting/",
+       "title": "Trump says Putin agreed to holiday ceasefire with Ukraine",
+       "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Trump: Putin agreed to holiday ceasefires with Ukraine, finalized prisoner exchange",
+       "url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513",
+       "bias": -1
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+       "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+       "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:33 PM",
-     "headline": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
-     "summary": "Senators are considering the narrower House legislation to keep the government open after trying to assemble a much broader package that included multiple year-end priorities before Democrats take over both chambers in January.",
+     "time": "5:10 PM",
+     "headline": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+     "summary": "The Supreme Court said Friday it will consider how far the Trump administration can go to keep the president's choices for top federal prosecutor jobs in charge without Senate confirmation, a push that's led to showdowns with courts.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
-       "url": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
+       "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+       "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:32 PM",
-     "headline": "Senate advances bill to avoid shutdown, teeing up final vote",
-     "summary": "The Senate advanced a House-passed measure on Friday to keep the government funded and avoid a shutdown, teeing up a final vote.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Senate advances bill to avoid shutdown, teeing up final vote",
-       "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:31 PM",
-     "headline": "Senate clears key hurdle to avert shutdown, but midnight deadline still looms",
-     "summary": "The Senate advanced a short-term continuing resolution to avert a shutdown at midnight, but a final vote on funding through March 19 remains uncertain.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Senate clears key hurdle to avert shutdown, but midnight deadline still looms",
-       "url": "https://www.foxnews.com/politics/senate-clears-key-hurdle-avert-shutdown-midnight-deadline-looms",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:29 PM",
-     "headline": "Don McLean's former classmate remembers the \"American Pie\" singer",
-     "summary": "Gene Devlin, Don McLean's former classmate and friend, joined CBS News with his memories of the legendary singer as fans mourn his death.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Don McLean's former classmate remembers the \"American Pie\" singer",
-       "url": "https://www.cbsnews.com/video/don-mcleans-former-classmate-remembers-the-american-pie-singer/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:27 PM",
-     "headline": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
-     "summary": "U.S. President Donald Trump says Russian President Vladimir Putin has agreed to two holiday ceasefires with Ukraine and finalized a prisoner exchange",
-     "sources": [
+      },
       {
        "outlet": "ABC News",
-       "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
-       "url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513",
+       "title": "Supreme Court to weigh Trump bid to keep attorneys in power without Senate approval",
+       "url": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-bid-us-attorneys-power-138859405",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:19 PM",
-     "headline": "How Eisenkot's leadership style differs from Netanyahu's abrasive approach",
-     "summary": "Newly installed Israeli Prime Minister Gadi Eisenkot has a different approach to politics from Benjamin Netanyahu's. Natan Sachs, a senior fellow at the Middle East Institute, joins with more insight.",
+     "time": "3:58 PM",
+     "headline": "Police respond to shooting at Islamic center in Milwaukee",
+     "summary": "Police are responding to a shooting at an Islamic center in Milwaukee, the mayor's office says. CBS News' Anna Schecter has more.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "How Eisenkot's leadership style differs from Netanyahu's abrasive approach",
-       "url": "https://www.cbsnews.com/video/how-eisenkots-leadership-style-differs-from-netanyahus-abrasive-approach/",
+       "title": "Police respond to shooting at Islamic center in Milwaukee",
+       "url": "https://www.cbsnews.com/video/police-respond-to-shooting-at-islamic-center-in-milwaukee/",
+       "bias": 0
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Shooting at Milwaukee Islamic center leaves 2 dead, including suspect, police say",
+       "url": "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:12 PM",
-     "headline": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
-     "summary": "A car bombing in central Kyiv on Friday killed four people, including a senior Ukrainian military commander, a law enforcement official said, while a Russian strike on a bus in a southeastern Ukrainian city killed 20 people.",
+     "time": "1:46 PM",
+     "headline": "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal",
+     "summary": "Congress voted last year to close a loophole in the 2018 Farm Bill that had allowed products with impairing levels of THC — the main intoxicating compound in marijuana — to be sold around the country, outside of state-legal cannabis markets.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
-       "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20",
+       "title": "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal",
+       "url": "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal",
        "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+       "url": "https://abcnews.com/US/wireStory/hemp-industry-calls-ban-takes-effect-friday-devastating-138838471",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:11 PM",
-     "headline": "Nike's iconic Air Jordan 11 \"Space Jam\" shoes are back",
-     "summary": "Nike is re-releasing the popular shoes Michael Jordan wore during major moments in his career. Content creator TJ Keasal joins with more details.",
+     "time": "1:08 PM",
+     "headline": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
+     "summary": "Defense Secretary Pete Hegseth lacks the authority to punish Democratic Sen. Mark Kelly, a retired Navy captain, for participating in a video that called on troops to resist illegal orders, a divided federal appeals court ruled Friday.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Nike's iconic Air Jordan 11 \"Space Jam\" shoes are back",
-       "url": "https://www.cbsnews.com/video/nikes-iconic-air-jordan-11-space-jam-shoes-are-back/",
+       "outlet": "PBS NewsHour",
+       "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders",
+       "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:09 PM",
-     "headline": "Iran orders second nationwide shutdown in a week",
-     "summary": "Iran orders second shutdown in a week amid efforts to save fuel, as their Yemeni Houthi allies tell Riyadh residents to evacuate.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Iran orders second nationwide shutdown in a week",
-       "url": "https://www.cbsnews.com/news/iran-saudi-arabia-houthis-second-shutdown-threaten-financial-district/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:00 PM",
-     "headline": "This week on \"Sunday Morning\" (Dec. 13)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "This week on \"Sunday Morning\" (Dec. 13)",
-       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:59 AM",
-     "headline": "Dem governor's combat tale shredded by yet another veteran who served with him: 'did not happen'",
-     "summary": "Retired Army Maj. Eric Redlin says Maryland Democratic Gov. Wes Moore never saw direct-fire combat in Afghanistan, disputing his book \"The Work.\"",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Dem governor's combat tale shredded by yet another veteran who served with him: 'did not happen'",
-       "url": "https://www.foxnews.com/politics/dem-governors-combat-tale-shredded-yet-another-veteran-who-served-him-did-not-happen",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:58 AM",
-     "headline": "Sanctuary rules kept ICE in dark on police slaying suspect until news reports broke, official says",
-     "summary": "Hennepin County prosecutors charged Jesdel Rodriguez-Nicholas in Chief Craig Bell's killing as a DHS official says sanctuary rules kept ICE in the dark.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Sanctuary rules kept ICE in dark on police slaying suspect until news reports broke, official says",
-       "url": "https://www.foxnews.com/politics/sanctuary-rules-kept-ice-dark-police-slaying-suspect-until-news-reports-broke-official-says",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:57 AM",
-     "headline": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
-     "summary": "An appeals court backed a federal judge who blocked Defense Secretary Pete Hegseth from retaliating against Sen. Mark Kelly for urging service members to “refuse illegal orders.”",
-     "sources": [
+      },
       {
        "outlet": "NBC News",
        "title": "Pentagon cannot retaliate against Mark Kelly for urging troops to disobey illegal orders, appeals court says",
@@ -445,15 +383,141 @@
     },
     {
      "date": "2026-12-11",
-     "time": "11:50 AM",
-     "headline": "Mississippi Republicans pass state legislative redistricting plan",
-     "summary": "Republican lawmakers in Mississippi passed a new redistricting plan for state Senate and House seats on Friday, diluting Black-majority districts in the state Legislature to draw more districts that are expected to elect Republicans.",
+     "time": "6:07 PM",
+     "headline": "Anthropic's Dario Amodei says we \"should take as much time as we need\" to build AI models safely",
+     "summary": "Anthropic CEO Dario Amodei said tech companies shouldn't build the next generation of AI models if they pose a threat to humanity. \"If we don't believe that we can build the next generation of AI models, you know, without it running rogue and going out of…",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Anthropic's Dario Amodei says we \"should take as much time as we need\" to build AI models safely",
+       "url": "https://www.cbsnews.com/video/anthropics-dario-amodei-says-we-should-take-as-much-time-as-we-need-to-build-ai-models/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:06 PM",
+     "headline": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+     "summary": "At least one person was killed and a second was wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+       "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:59 PM",
+     "headline": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+     "summary": "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, was spotted this week on a Hawaiian island where she will hopefully lay an egg",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+       "url": "https://abcnews.com/US/wireStory/wisdom-believed-worlds-oldest-wild-bird-spotted-biologist-138862087",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:59 PM",
+     "headline": "CISA failed to fully test cybersecurity tools, Inspector General says",
+     "summary": "A new federal watchdog report says that the agency charged with protecting the nation’s critical infrastructure failed to test cybersecurity tools before deploying them across the federal government",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "CISA failed to fully test cybersecurity tools, Inspector General says",
+       "url": "https://abcnews.com/US/wireStory/cisa-failed-fully-test-cybersecurity-tools-inspector-general-138860796",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:58 PM",
+     "headline": "Judge declines to release girl involved in NYC subway clash that led to Chinese chef’s beating death",
+     "summary": "A family court judge has declined to immediately release a 15-year-old girl involved in a New York City subway train confrontation that led to a Chinese chef’s beating death",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Judge declines to release girl involved in NYC subway clash that led to Chinese chef’s beating death",
+       "url": "https://abcnews.com/US/wireStory/judge-declines-release-girl-involved-nyc-subway-clash-138862088",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:58 PM",
+     "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+     "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+       "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:58 PM",
+     "headline": "Gunman in Milwaukee Islamic center shooting is dead, wore white supremacist symbols, police say",
+     "summary": "The gunman in the Milwaukee Islamic center shooting has died, police say. He was wearing white supremacist symbols. CBS News' Anna Schecter reports.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Gunman in Milwaukee Islamic center shooting is dead, wore white supremacist symbols, police say",
+       "url": "https://www.cbsnews.com/video/watch-authorities-hold-press-conference-on-milwaukee-islamic-center-shooting/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:44 PM",
+     "headline": "Senate expected to pass bill to prevent government shutdown",
+     "summary": "The Senate is expected to vote Friday on a bill that would prevent the government from shutting down at midnight, though it would only fund the government through March 19. CBS News' Caitlin Huey-Burns and Ed O'Keefe report.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Senate expected to pass bill to prevent government shutdown",
+       "url": "https://www.cbsnews.com/video/senate-expected-to-pass-bill-to-prevent-government-shutdown-1/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:33 PM",
+     "headline": "Milwaukee police give timeline of 'targeted attack on Muslim community'",
+     "summary": "Police Chief Jeffrey Norman details how events unfolded at Milwaukee’s Islamic Da’wa Center on Friday. One person was killed and another injured. The suspected shooter, who has not been identified, is also dead.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Mississippi Republicans pass state legislative redistricting plan",
-       "url": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
+       "title": "Milwaukee police give timeline of 'targeted attack on Muslim community'",
+       "url": "https://www.nbcnews.com/video/milwaukee-police-give-timeline-of-targeted-attack-on-muslim-community-275138630002",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:25 PM",
+     "headline": "Alleged Milwaukee Islamic center shooter livestreamed attack, sources say",
+     "summary": "The alleged shooter in Friday's Milwaukee Islamic center attack that killed at least one person appears to have livestreamed the act, according to law enforcement sources. CBS News' Anna Schecter and Rodney Harrison have the details.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Alleged Milwaukee Islamic center shooter livestreamed attack, sources say",
+       "url": "https://www.cbsnews.com/video/milwaukee-islamic-center-shooter-livestreamed-the-attack/",
+       "bias": 0
       }
      ]
     }
@@ -465,159 +529,195 @@
    "items": [
     {
      "date": "2026-12-11",
-     "time": "10:20 AM",
-     "headline": "ICE detainer placed on Lyft driver accused of raping passenger in Charlotte",
-     "summary": "A Lyft driver is accused of raping a woman in the backseat of his vehicle in south Charlotte.",
+     "time": "6:03 PM",
+     "headline": "3 killed in crash on Interstate 77 near Rock Hill",
+     "summary": "Three people are dead after a crash that happened Friday on Interstate 77 near Rock Hill, according to the South Carolina State Highway Patrol.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "3 killed in crash on Interstate 77 near Rock Hill",
+       "url": "https://www.wsoctv.com/news/local/3-killed-crash-interstate-77-near-rock-hill/ENGQIRJ3NRDIXBXIUAUB6HSP2U/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:48 PM",
+     "headline": "US Senate inches toward passing stopgap bill as midnight deadline approaches",
+     "summary": "WASHINGTON — The U.S. Senate cleared a procedural hurdle Friday to move a bill that would keep the federal government open until March 19, but had yet to schedule a final vote to avoid a potential funding lapse before a midnight deadline.",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "US Senate inches toward passing stopgap bill as midnight deadline approaches",
+       "url": "https://ncnewsline.com/2026/12/11/repub/us-senate-inches-toward-passing-stopgap-bill-as-midnight-deadline-approaches/",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:47 PM",
+     "headline": "Wedding couple says caterer didn’t show, still owed them refund almost 2 months later",
+     "summary": "A couple says their wedding day took an unexpected turn when their caterer failed to show up, leaving guests scrambling to provide food.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Wedding couple says caterer didn’t show, still owed them refund almost 2 months later",
+       "url": "https://www.wsoctv.com/news/local/wedding-couple-says-caterer-didnt-show-still-owed-them-refund-almost-2-months-later/MOIND7YH5FGZJGU4CMHHVZ7P3A/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:42 PM",
+     "headline": "US Supreme Court blocks reinstatement of legal protections for Venezuelans",
+     "summary": "WASHINGTON — The U.S. Supreme Court Friday granted, for now, the Trump administration’s emergency request to pause a lower court ruling reinstating legal protections for more than 600,000 Venezuelans. The order was unsigned.",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "US Supreme Court blocks reinstatement of legal protections for Venezuelans",
+       "url": "https://ncnewsline.com/2026/12/11/repub/us-supreme-court-blocks-reinstatement-of-legal-protections-for-venezuelans/",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:41 PM",
+     "headline": "Union County detectives investigate death of 67-year-old man",
+     "summary": "Detectives from the Union County Sheriff’s Office are investigating a death and possible homicide after discovering a body Friday inside a local residence.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Union County detectives investigate death of 67-year-old man",
+       "url": "https://www.wsoctv.com/news/local/union-county-detectives-investigate-death-67-year-old-man/WI4UDHS3BZDMFAGQG5GO3ZCCUY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:32 PM",
+     "headline": "2 tornadoes confirmed amid strong storms in Carolinas",
+     "summary": "The twisters touched down in Cleveland and York counties.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "ICE detainer placed on Lyft driver accused of raping passenger in Charlotte",
-       "url": "https://www.wbtv.com/2026/12/11/ice-detainer-placed-lyft-driver-accused-raping-passenger-charlotte/",
-       "bias": 0
-      },
-      {
-       "outlet": "WSOC",
-       "title": "Lyft driver accused of raping passenger in south Charlotte",
-       "url": "https://www.wsoctv.com/news/local/lyft-driver-accused-raping-passenger-south-charlotte/NR6B5VAS2JHOPF3GPMDHN6ZELY/",
+       "title": "2 tornadoes confirmed amid strong storms in Carolinas",
+       "url": "https://www.wbtv.com/2026/12/11/2-tornadoes-confirmed-amid-strong-storms-carolinas/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:33 PM",
-     "headline": "Gift list tips to save you time and money",
-     "summary": "A registry website president says a gift list could help holiday shoppers save time and money. Learn what to check when buying through an online registry.",
+     "time": "5:28 PM",
+     "headline": "‘We take these matters seriously’: Eighth-grade history teacher arrested, accused of child torture",
+     "summary": "A middle school staff member in Alabama has been arrested on a child abuse charge.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Gift list tips to save you time and money",
-       "url": "https://www.wbtv.com/2026/12/11/gift-list-tips-save-you-time-money/",
+       "title": "‘We take these matters seriously’: Eighth-grade history teacher arrested, accused of child torture",
+       "url": "https://www.wbtv.com/2026/12/11/we-take-these-matters-seriously-eighth-grade-history-teacher-arrested-accused-child-torture/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:31 PM",
-     "headline": "Anson County assistant utilities director ‘no longer employed’ amid embezzlement investigation",
-     "summary": "The sheriff’s office reportedly requested the SBI’s assistance with the claims in July.",
+     "time": "5:24 PM",
+     "headline": "‘Best return on investment’: How energy audits save homeowners money on heating and cooling",
+     "summary": "As winter weather comes our way, those cold snaps could bring high winter heating bills. But are you keeping all your heat, heat you’re paying for is staying in your house?",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "‘Best return on investment’: How energy audits save homeowners money on heating and cooling",
+       "url": "https://www.wsoctv.com/news/local/best-return-investment-how-energy-audits-save-homeowners-money-heating-cooling/XCJH4TNCJVDZ5JZIRO6TVJ5HWQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "5:13 PM",
+     "headline": "Records: Deadly Mooresville explosion began with chemical put in unsuitable truck",
+     "summary": "Truck driver's employer cited with numerous federal, state violations",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Anson County assistant utilities director ‘no longer employed’ amid embezzlement investigation",
-       "url": "https://www.wbtv.com/2026/12/11/anson-county-assistant-utilities-director-no-longer-employed-amid-embezzlement-investigation/",
+       "title": "Records: Deadly Mooresville explosion began with chemical put in unsuitable truck",
+       "url": "https://www.wbtv.com/2026/12/11/records-deadly-mooresville-explosion-began-with-chemical-put-unsuitable-truck/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:24 PM",
-     "headline": "Man accused of poisoning adoptive mother with antifreeze after making her breakfast, deputies say",
-     "summary": "A South Carolina man is accused of fatally poisoning his adoptive mother with antifreeze.",
+     "time": "5:05 PM",
+     "headline": "World’s oldest person has died at age 117",
+     "summary": "The world’s oldest person has died at 117 years and 111 days.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Man accused of poisoning adoptive mother with antifreeze after making her breakfast, deputies say",
-       "url": "https://www.wbtv.com/2026/12/11/man-accused-poisoning-adoptive-mother-with-antifreeze-after-making-her-breakfast-deputies-say/",
+       "title": "World’s oldest person has died at age 117",
+       "url": "https://www.wbtv.com/2026/12/11/worlds-oldest-person-has-died-age-117/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:22 PM",
-     "headline": "2 tornados confirmed in Cleveland County as NWS surveys storm damage",
-     "summary": "The National Weather Service confirmed a tornado touched down in Cleveland County as crews surveyed widespread storm damage Friday.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "2 tornados confirmed in Cleveland County as NWS surveys storm damage",
-       "url": "https://www.wsoctv.com/news/local/national-weather-service-survey-possible-tornado-damage-our-area/4CSNISF43ZDQJHVMZ77I46D3OY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:11 PM",
-     "headline": "More than $11M raised for Brooklyn chef beaten to death on NYC subway",
-     "summary": "More than 151,000 donations have been made to a GoFundMe created in honor of a chef brutally beaten on a New York subway train.",
+     "time": "5:04 PM",
+     "headline": "Tow truck driver investigated by WBTV facing four new felonies",
+     "summary": "A Charlotte tow truck driver is facing four felonies and is accused of stealing a car after an investigation by agents at the North Carolina Department of Insurance.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "More than $11M raised for Brooklyn chef beaten to death on NYC subway",
-       "url": "https://www.wbtv.com/2026/12/11/more-than-11m-raised-brooklyn-chef-beaten-death-nyc-subway/",
+       "title": "Tow truck driver investigated by WBTV facing four new felonies",
+       "url": "https://www.wbtv.com/2026/12/11/tow-truck-driver-investigated-by-wbtv-facing-four-new-felonies/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:01 PM",
-     "headline": "Dwyane Wade’s son, Zaire Wade, indicted on attempted murder, animal cruelty charges",
-     "summary": "Zaire Wade, son of Dwyane Wade, pleaded not guilty to attempted murder and animal cruelty charges in Los Angeles court.",
+     "time": "5:03 PM",
+     "headline": "EF-1 tornado touched down in York County amid severe storms, officials say",
+     "summary": "National Weather Service crews surveyed York County storm damage on Friday",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "Dwyane Wade’s son, Zaire Wade, indicted on attempted murder, animal cruelty charges",
-       "url": "https://www.wsoctv.com/news/trending/dwyane-wades-son-zaire-wade-indicted-attempted-murder-animal-cruelty-charges/RDP7ERLSWVEUDGK6BGMK436FUE/",
+       "outlet": "WBTV",
+       "title": "EF-1 tornado touched down in York County amid severe storms, officials say",
+       "url": "https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "11:59 AM",
-     "headline": "Off-duty Hickory police officer hit by SUV while directing traffic",
-     "summary": "A Hickory police officer was taken to the hospital Friday morning after being struck by an SUV while directing traffic.",
+     "time": "4:57 PM",
+     "headline": "Speaker Johnson: ‘I haven’t made a decision about my future’",
+     "summary": "House Speaker Mike Johnson said Thursday he has not made a decision about his future after MS NOW reported that he does not plan to serve the entirety of his term. See his full statement.",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "Off-duty Hickory police officer hit by SUV while directing traffic",
-       "url": "https://www.wsoctv.com/news/local/off-duty-hickory-police-officer-hit-by-suv-while-directing-traffic/5GD7U6TW6RH73J3HX4ACGTP7DM/",
+       "outlet": "WBTV",
+       "title": "Speaker Johnson: ‘I haven’t made a decision about my future’",
+       "url": "https://www.wbtv.com/2026/12/11/speaker-johnson-i-havent-made-decision-about-my-future/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "11:56 AM",
-     "headline": "FORECAST: Sunshine returns before rain moves in Sunday",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "time": "4:51 PM",
+     "headline": "Incident in York resolved, police say",
+     "summary": "York police were investigating an incident in the 400 block of East Liberty Street on Friday morning. Later, they announced it had been resolved but didn’t provide any details.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "FORECAST: Sunshine returns before rain moves in Sunday",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-sunshine-returns-before-rain-moves-sunday/TZE52I3SRNCCNIDTJCGLIGKIQI/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:21 AM",
-     "headline": "Recall alert: 83K lighted bike tassels recalled",
-     "summary": "Over 83,600 Brightz bike tassels were recalled because children could access batteries, posing an ingestion risk.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Recall alert: 83K lighted bike tassels recalled",
-       "url": "https://www.wsoctv.com/news/trending/recall-alert-83k-lighted-bike-tassels-recalled/EETYWYKQKVFPFNEMJD2GDIBWFY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:10 AM",
-     "headline": "York police investigate incident, nearby schools placed on secure status",
-     "summary": "York police are investigating an incident in the 400 block of East Liberty Street on Friday morning.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "York police investigate incident, nearby schools placed on secure status",
+       "title": "Incident in York resolved, police say",
        "url": "https://www.wsoctv.com/news/local/york-police-investigate-incident-nearby-schools-placed-secure-status/24AUSDCHWZGI7JOJUAZDIX2G54/",
        "bias": 0
       }
@@ -625,56 +725,14 @@
     },
     {
      "date": "2026-12-11",
-     "time": "11:06 AM",
-     "headline": "Cox Mill High School senior founds group connecting girls with women in STEM",
-     "summary": "The organization, STEM Aura, holds virtual and in-person sessions that connect high school girls with mentors.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Cox Mill High School senior founds group connecting girls with women in STEM",
-       "url": "https://www.wbtv.com/2026/12/11/cox-mill-high-school-senior-founds-group-connecting-girls-with-women-stem/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:00 AM",
-     "headline": "White House violated lobbying ban in push for SAVE America Act, watchdog finds",
-     "summary": "The White House violated federal law when it set up a webpage that urged Americans to call lawmakers in support of legislation containing voting restrictions, the U.S. Government Accountability Office said in a Thursday decision.",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "White House violated lobbying ban in push for SAVE America Act, watchdog finds",
-       "url": "https://ncnewsline.com/2026/12/11/repub/white-house-violated-lobbying-ban-in-push-for-save-america-act-watchdog-finds/",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "10:58 AM",
-     "headline": "Morning 3: Church leader arrested amid FBI investigation released from jail -- and other news",
-     "summary": "Here are the top stories for the morning of Dec. 11, 2026",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Morning 3: Church leader arrested amid FBI investigation released from jail -- and other news",
-       "url": "https://www.wbtv.com/2026/12/11/morning-3-church-leader-arrested-amid-fbi-investigation-released-jail-other-news/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "10:26 AM",
-     "headline": "‘American Pie’ singer/songwriter Don McLean dies, remembered by stars",
-     "summary": "Don McLean, the musical genius behind 'American Pie' and 'Vincent,' passed away due to complications from heart disease.",
+     "time": "4:48 PM",
+     "headline": "FORECAST: Sunshine Saturday before Sunday rain",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "‘American Pie’ singer/songwriter Don McLean dies, remembered by stars",
-       "url": "https://www.wsoctv.com/news/trending/american-pie-singersongwriter-don-mclean-dies-remembered-by-stars/6R3AXXVLERHLLM3SPEVI6THCHI/",
+       "title": "FORECAST: Sunshine Saturday before Sunday rain",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-sunshine-saturday-before-sunday-rain/PVKYNIQOTZHM7CTB6RH63OPYIY/",
        "bias": 0
       }
      ]
@@ -687,210 +745,210 @@
    "items": [
     {
      "date": "2026-12-11",
-     "time": "12:38 PM",
-     "headline": "Duckett relishing 'fresh start' post Bazball",
-     "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Duckett relishing 'fresh start' post Bazball",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:31 PM",
-     "headline": "Can Connor McDavid catch Wayne Gretzky? Oilers superstar pacing for NHL's best points season in 40 years",
-     "summary": "McDavid is posting prime Gretzky numbers this season and has the Oilers atop the Pacific Division",
+     "time": "6:09 PM",
+     "headline": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+     "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Can Connor McDavid catch Wayne Gretzky? Oilers superstar pacing for NHL's best points season in 40 years",
-       "url": "https://www.cbssports.com/nhl/news/connor-mcdavid-wayne-gretzky-oilers-superstar-nhl/",
+       "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-best-bets-for-week-14-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "12:31 PM",
-     "headline": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
-     "summary": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
-       "url": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:30 PM",
-     "headline": "2026 college football coaching carousel: Tracking hirings and firings",
-     "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026 college football coaching carousel: Tracking hirings and firings",
-       "url": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:29 PM",
-     "headline": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
-     "summary": "After three years in Las Vegas, the historic 9,100-seat venue in Indianapolis emerged as the perfect fit",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Inside the decision to move the NBA Cup final from Las Vegas to historic Hinkle Fieldhouse",
-       "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:29 PM",
-     "headline": "Jake Dickert's late-night Zoom with Michigan players draws scrutiny as Wake Forest moves ahead without coach",
-     "summary": "Michigan's new coach met virtually with Wolverines players from Wake Forest facilities, casting doubt on his CFP role with the Demon Deacons",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Jake Dickert's late-night Zoom with Michigan players draws scrutiny as Wake Forest moves ahead without coach",
-       "url": "https://www.cbssports.com/college-football/news/jake-dickert-zoom-call-michigan-players-wake-forest-cfp/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:28 PM",
-     "headline": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
-     "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
-       "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-playoffs-picks-bets-bowl-games-2026-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:18 PM",
-     "headline": "Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset",
-     "summary": "A new report details the frostbite, injuries, weight loss and fractured relationships that marked McCarthy's turbulent Vikings tenure before he found a fresh start with the Giants",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset",
-       "url": "https://www.cbssports.com/nfl/news/j-j-mccarthy-vikings-tenure-new-york-giants-qb/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:18 PM",
-     "headline": "Fantasy football rankings Week 14: Dave Richard's tough start/sit calls for the final playoff push",
-     "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fantasy football rankings Week 14: Dave Richard's tough start/sit calls for the final playoff push",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-14-dave-richards-tough-startsit-calls-for-the-final-playoff-push/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "12:14 PM",
-     "headline": "Jake Dickert will not coach in CFP: Wake Forest AD nixes coach's plan to stay after taking Michigan job",
-     "summary": "Wake Forest has nixed Dickert's plan to coach in the Rose Bowl",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Jake Dickert will not coach in CFP: Wake Forest AD nixes coach's plan to stay after taking Michigan job",
-       "url": "https://www.cbssports.com/college-football/news/will-jake-dickert-coach-wake-forest-college-football-playoff-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:57 AM",
-     "headline": "Rosenior, a Paris derby and the Ligue 1 title race",
-     "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Rosenior, a Paris derby and the Ligue 1 title race",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:51 AM",
+     "time": "6:06 PM",
      "headline": "Spurs vs. Celtics prediction, odds, time: 2026 NBA Cup Final picks by model on 30-20 run",
-     "summary": "SportsLine's model reveals its San Antonio Spurs vs. Boston Celtics NBA Cup Final best bets on Friday night",
+     "summary": "SportsLine's model reveals its San Antonio Spurs vs. Boston Celtics NBA Cup Final best bets on Friday night with Victor Wembanyama (knee) listed as questionable",
      "sources": [
       {
        "outlet": "CBS Sports",
        "title": "Spurs vs. Celtics prediction, odds, time: 2026 NBA Cup Final picks by model on 30-20 run",
-       "url": "https://www.cbssports.com/betting/news/spurs-celtics-prediction-odds-time-2026-nba-cup-final-picks-bets/",
+       "url": "https://www.cbssports.com/betting/news/spurs-celtics-prediction-odds-start-time-2026-nba-cup-final-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "11:48 AM",
+     "time": "6:06 PM",
+     "headline": "How MLB teams planned for not being able to talk to players during lockout",
+     "summary": "Late-night calls, crash courses and care packages: When baseball's work stoppage started, most standard offseason communication stopped -- until whenever the sport returns.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "How MLB teams planned for not being able to talk to players during lockout",
+       "url": "https://www.espn.com/mlb/story/_/id/50743263/lockout-communication-teams-players-talk",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:06 PM",
+     "headline": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 clubs stand",
+     "summary": "We rate the offseason so far and break down what each club needs to do next.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Did your favorite team get better -- or worse -- before the lockout? Where all 30 clubs stand",
+       "url": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Wake Forest AD says Dickert decision on CFP was his call",
+     "summary": "Jake Dickert won't coach Wake Forest in the College Football Playoff, the school announced Friday.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Wake Forest AD says Dickert decision on CFP was his call",
+       "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+     "summary": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+       "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Sources: Alabama targeting longtime Kiffin assistant Weis Jr. for OC vacancy",
+     "summary": "Alabama is targeting LSU's Charlie Weis Jr. for its offensive coordinator job, and a deal is expected to come together in the near future, sources told ESPN.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Sources: Alabama targeting longtime Kiffin assistant Weis Jr. for OC vacancy",
+       "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Patricia to 'move on' after 2 seasons as Buckeyes' defensive coordinator",
+     "summary": "Matt Patricia will not return as defensive coordinator following an 8-4 season in which Ohio State gave up more than 30 points in three late-season losses.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Patricia to 'move on' after 2 seasons as Buckeyes' defensive coordinator",
+       "url": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "💲 Ferraris? Yachts? MJ's house? What CFB coach buyouts can buy",
+     "summary": "In an annual tradition, college football teams spent a whole lot of money this fall buying out coaches' contracts.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "💲 Ferraris? Yachts? MJ's house? What CFB coach buyouts can buy",
+       "url": "https://www.espn.com/college-football/story/_/id/50746115/college-football-coaching-carousel-buyout",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+     "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+       "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Lions sign TE LaPorta to 4-year, $76M extension, ending contract tension",
+     "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Lions sign TE LaPorta to 4-year, $76M extension, ending contract tension",
+       "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Crimson Tide re-sign starting QB Russell, WR Brooks for '27 season",
+     "summary": "Alabama QB Keelon Russell, who threw for 2,696 yards and 22 TDs in his first season as a starter, has re-signed for 2027 along with leading WR Lotzeir Brooks.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Crimson Tide re-sign starting QB Russell, WR Brooks for '27 season",
+       "url": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:05 PM",
+     "headline": "Paul bets huge sum on ex-rival Joshua to beat Fury",
+     "summary": "Jake Paul said he is betting $1 million on Anthony Joshua to defeat Tyson Fury.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Paul bets huge sum on ex-rival Joshua to beat Fury",
+       "url": "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "time": "6:03 PM",
      "headline": "Tyson Fury vs. Anthony Joshua odds, prediction, time: Boxing picks for Dec. 11 fight card via top expert",
      "summary": "SportsLine's Josh Nagel reveals his Tyson Fury vs. Anthony Joshua best bets for Friday's heavyweight title fight in Wales on Netflix",
      "sources": [
       {
        "outlet": "CBS Sports",
        "title": "Tyson Fury vs. Anthony Joshua odds, prediction, time: Boxing picks for Dec. 11 fight card via top expert",
-       "url": "https://www.cbssports.com/betting/news/tyson-fury-anthony-joshua-odds-prediction-time-december-11-2026-fight-card-picks/",
+       "url": "https://www.cbssports.com/betting/news/tyson-fury-anthony-joshua-odds-prediction-time-december-11-2026-fight-card-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-11",
-     "time": "11:46 AM",
-     "headline": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-     "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-       "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:45 AM",
-     "headline": "SportsLine Newsletter Friday, December 11, 2026",
-     "summary": "Today's best bets + Parlay of the Day + NBA Cup final from Hinkle + Saturday's Army-Navy on CBS",
+     "time": "6:01 PM",
+     "headline": "College football awards 2026: Complete list of winners, where to watch, TV channel, start time",
+     "summary": "A running list of all the major award winners in college football",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "SportsLine Newsletter Friday, December 11, 2026",
-       "url": "https://www.cbssports.com/",
+       "title": "College football awards 2026: Complete list of winners, where to watch, TV channel, start time",
+       "url": "https://www.cbssports.com/college-football/news/college-football-awards-2026-winners-where-to-watch/",
        "bias": 0
       }
      ]
