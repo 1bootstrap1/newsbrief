@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:15:51Z",
+ "generated_at": "2026-12-12T12:18:21Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -465,6 +465,20 @@
    "items": [
     {
      "date": "2026-12-12",
+     "time": "7:11 AM",
+     "headline": "First Alert: Rain returns Sunday, with thunderstorms possible Monday",
+     "summary": "First Alerts issued Sunday, Monday due to storm chances",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "First Alert: Rain returns Sunday, with thunderstorms possible Monday",
+       "url": "https://www.wbtv.com/2026/12/12/first-alert-rain-returns-sunday-with-thunderstorms-possible-monday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "time": "6:53 AM",
      "headline": "FORECAST: Chiller start to your day, cloudy",
      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
@@ -655,20 +669,6 @@
        "outlet": "WBTV",
        "title": "New technology aims to keep Charlotte cyclists safe on busy corridors",
        "url": "https://www.wbtv.com/2026/12/11/new-technology-aims-keep-charlotte-cyclists-safe-busy-corridors/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:35 PM",
-     "headline": "Records: Deadly Mooresville explosion began with chemical put in unsuitable truck",
-     "summary": "Truck driver's employer cited with numerous federal, state violations",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Records: Deadly Mooresville explosion began with chemical put in unsuitable truck",
-       "url": "https://www.wbtv.com/2026/12/11/records-deadly-mooresville-explosion-began-with-chemical-put-unsuitable-truck/",
        "bias": 0
       }
      ]
