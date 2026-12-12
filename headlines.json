@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:18:21Z",
+ "generated_at": "2026-12-12T17:16:29Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,39 +15,45 @@
    "items": [
     {
      "date": "2026-12-12",
-     "time": "5:48 AM",
-     "headline": "Several killed, 700 injured in Serbian explosives factory blast",
-     "summary": "Serbian Interior Ministry official confirms deaths, including a firefighter; says about 700 injured.",
+     "time": "9:52 AM",
+     "headline": "Catalan separatist leader returns to Spain after nine years in exile",
+     "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call…",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Several killed, 700 injured in Serbian explosives factory blast",
-       "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-       "bias": 0
+       "outlet": "The Guardian",
+       "title": "Catalan separatist leader returns to Spain after nine years in exile",
+       "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+       "bias": -1
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+       "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+       "bias": -1
       },
       {
        "outlet": "Al Jazeera",
-       "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
-       "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+       "title": "Exiled Catalan separatist leader returns to Spain",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "5:29 AM",
-     "headline": "Huge blast at Serbian explosives factory injures at least 700 people",
-     "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes…",
+     "time": "9:17 AM",
+     "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
+     "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 people",
        "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
        "bias": -1
       },
       {
        "outlet": "NPR World",
-       "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+       "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
        "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
        "bias": -1
       }
@@ -55,89 +61,55 @@
     },
     {
      "date": "2026-12-12",
-     "time": "2:47 AM",
-     "headline": "Senate passes funding bill to avert US government shutdown",
-     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+     "time": "12:15 PM",
+     "headline": "Belgium's prime minister resigns after failed budget negotiations",
+     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-       "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-       "bias": -1
-      },
-      {
        "outlet": "BBC News",
-       "title": "Senate passes funding bill to avert US government shutdown",
-       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+       "title": "Belgium's prime minister resigns after failed budget negotiations",
+       "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "A 117-year-old American woman is now the world’s oldest person",
-     "summary": "The great-great-great-grandmother was a toddler when the Titanic sank, and nine when women gained the right to vote in the US Naomi Whitehead , a great-great-great-grandmother from Pennsylvania who turned 117 in September, attributes her longevity to never…",
+     "time": "12:00 PM",
+     "headline": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+     "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "A 117-year-old American woman is now the world’s oldest person",
-       "url": "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
+       "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+       "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "Mohsen Mahdawi, Palestinian activist, appeals deportation ruling from obscure DoJ agency",
-     "summary": "Critics argue move would allow government could deport immigrants even if doing so violated right to free speech Mohsen Mahdawi, a Palestinian activist who is fighting against deportation from the US, is appealing a controversial ruling from an obscure but…",
+     "time": "12:00 PM",
+     "headline": "UK seeks Trump backing for major debt deal for poorer countries",
+     "summary": "Exclusive: Treasury officials visit Washington to discuss proposals Gordon Brown is helping to develop for Britain’s G20 presidency next year Senior Treasury officials travelled to Washington DC this week in an attempt to persuade Donald Trump’s…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Mohsen Mahdawi, Palestinian activist, appeals deportation ruling from obscure DoJ agency",
-       "url": "https://www.theguardian.com/us-news/2026/dec/12/mohsen-mahdawi-palestinian-activist-deportation",
+       "title": "UK seeks Trump backing for major debt deal for poorer countries",
+       "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "‘Run for the hills’: New York City braces for another year of SantaCon",
-     "summary": "Billed as a charity event, the annual extravaganza of fights, pee and vomit for costumed revelers is set to hit Manhattan New Yorkers don’t always agree on everything, but once a year there is something that unites the city: a collective hatred of SantaCon…",
+     "time": "11:54 AM",
+     "headline": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+     "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘Run for the hills’: New York City braces for another year of SantaCon",
-       "url": "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:57 AM",
-     "headline": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-     "summary": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-       "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:51 AM",
-     "headline": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
-     "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+       "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
        "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
        "bias": -1
       }
@@ -145,98 +117,126 @@
     },
     {
      "date": "2026-12-12",
-     "time": "6:50 AM",
-     "headline": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-     "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-       "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:43 AM",
-     "headline": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
-     "summary": "Coventry South MP claims she has been the victim of ‘vindictive and harassing treatment’ by party Zarah Sultana has quit Your Party after accusing its leaders of “bullying, intimidating and silencing” her, as well as sending her legal correspondence on the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Zarah Sultana quits Your Party after accusing its leaders of ‘bullying’",
-       "url": "https://www.theguardian.com/politics/2026/dec/12/zarah-sultana-quits-your-party-after-accusing-its-leaders-of-bullying",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:40 AM",
-     "headline": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-     "summary": "Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-       "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:33 AM",
-     "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "summary": "A number of people are dead and hundreds injured, local officials say.",
+     "time": "11:46 AM",
+     "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-       "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+       "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:25 AM",
-     "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+     "time": "11:45 AM",
+     "headline": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+     "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
      "sources": [
       {
-       "outlet": "BBC News",
-       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+       "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:22 AM",
-     "headline": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-     "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.",
+     "time": "11:35 AM",
+     "headline": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-       "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+       "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+       "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:21 AM",
-     "headline": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-     "summary": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+     "time": "11:34 AM",
+     "headline": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+     "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+       "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:29 AM",
+     "headline": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+     "summary": "UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+       "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:27 AM",
+     "headline": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+     "summary": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-       "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+       "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+       "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:19 AM",
+     "headline": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+     "summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+       "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:10 AM",
+     "headline": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+     "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:09 AM",
+     "headline": "Serbia factory blast: What we know about the disaster and its implications",
+     "summary": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Serbia factory blast: What we know about the disaster and its implications",
+       "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -249,94 +249,96 @@
    "items": [
     {
      "date": "2026-12-12",
-     "time": "7:08 AM",
-     "headline": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
-     "summary": "CBS News obtained vials of retatrutide to try to answer an elusive question: Where is it coming from?",
+     "time": "11:45 AM",
+     "headline": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+     "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,300, damaged houses and forced evacuations.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
-       "url": "https://www.cbsnews.com/news/weight-loss-drug-retatrutide-source-investigation/",
+       "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
+       "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+       "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:01 AM",
+     "headline": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
+     "summary": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
+       "url": "https://www.pbs.org/newshour/politics/supreme-court-temporarily-halts-order-that-could-restore-deportation-protections-for-venezuelans",
+       "bias": 0
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Supreme Court halts order reinstating deportation protections for some",
+       "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
-     "summary": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+     "time": "9:25 AM",
+     "headline": "Senate passes House bill to avoid government shutdown",
+     "summary": "The Senate gave final passage to a short-term funding bill just in time to avert a government shutdown. NBC News' Sahil Kapur has more on what the bill means and what happens next.",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
-       "url": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
-       "bias": 1
+       "outlet": "CBS News",
+       "title": "Senate passes House bill to avoid government shutdown",
+       "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Senate passes funding bill to avoid government shutdown",
+       "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735",
+       "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "Data centers are eyesores. Better design could help more than just their looks",
-     "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+     "time": "9:07 AM",
+     "headline": "Shooting at Milwaukee Islamic center was targeted attack, police say",
+     "summary": "A teenage gunman opened fire at a Milwaukee mosque Friday, killing one person and wounding another, before he was shot and killed. Police say it was a targeted attack on the Muslim community.",
      "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Shooting at Milwaukee Islamic center was targeted attack, police say",
+       "url": "https://www.cbsnews.com/video/shooting-at-milwaukee-islamic-center-was-targeted-attack-police-say/",
+       "bias": 0
+      },
       {
        "outlet": "NPR",
-       "title": "Data centers are eyesores. Better design could help more than just their looks",
-       "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+       "title": "What we know about the Milwaukee Islamic center shooting",
+       "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:50 AM",
-     "headline": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
-     "summary": "Some cities are taking action to reduce their reliance on the river and ensure their residents continue to have reliable water sources as a long-term solution to manage a dwindling supply of Colorado River water remains murky",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Cities are stepping up as a long-term solution to Colorado River crisis remains murky",
-       "url": "https://abcnews.com/US/wireStory/cities-stepping-long-term-solution-colorado-river-crisis-138866822",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:42 AM",
-     "headline": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
-     "summary": "Federal prosecutors have likened the killing of UnitedHealthcare CEO Brian Thompson on a New York sidewalk two years ago by Luigi Mangione to an act of terrorism in a filing with the judge who will sentence him next week",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
-       "url": "https://abcnews.com/US/wireStory/prosecutors-liken-killing-unitedhealthcare-ceo-brian-thompson-act-138867129",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:42 AM",
-     "headline": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
-     "summary": "New York City is on track to have its lowest yearly murder total since World War II",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration",
-       "url": "https://abcnews.com/US/wireStory/nyc-pace-fewest-murders-1944-liang-jiecais-killing-138868701",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:38 AM",
+     "time": "7:26 AM",
      "headline": "Federal prosecutors seek life sentence for Luigi Mangione",
      "summary": "Federal prosecutors are urging a judge to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
      "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Federal prosecutors seek life sentence for Luigi Mangione",
+       "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
+       "bias": 0
+      },
       {
        "outlet": "NBC News",
        "title": "Federal prosecutors seek life sentence for Luigi Mangione",
@@ -347,113 +349,141 @@
     },
     {
      "date": "2026-12-12",
-     "time": "6:31 AM",
-     "headline": "Chicago moves to cancel President Andrew Jackson, rename park for civil rights leader",
-     "summary": "Chicago's Park District voted to strip Andrew Jackson's name from Jackson Park, citing his slave ownership and the Indian Removal Act of 1830.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Chicago moves to cancel President Andrew Jackson, rename park for civil rights leader",
-       "url": "https://www.foxnews.com/politics/chicago-moves-cancel-president-andrew-jackson-rename-park-civil-rights-leader",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:30 AM",
-     "headline": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal’",
-     "summary": "Long before his White House chief of staff role, Stephen Miller defended the Duke lacrosse players in 2006, defying 88 faculty members who condemned them.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal’",
-       "url": "https://www.foxnews.com/politics/stephen-miller-lifelong-conservative-fight-rise-white-house-chief-staff-unwaveringly-loyal",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:09 AM",
-     "headline": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
-     "summary": "The Los Angeles Rams’ title beliefs hinged on their superstar-loaded roster, but injuries have whittled away the team’s playmakers and left them just 7-5.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "The NFL’s preseason Super Bowl favorite is playing for its playoff life",
-       "url": "https://www.nbcnews.com/sports/nfl/nfl-super-bowl-favorite-los-angeles-rams-postseason-rcna613825",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:00 AM",
-     "headline": "Anti-white racism, rape allegation, residency questions cloud final two midterm races to decide House split",
-     "summary": "Gabe Firment's insurance deregulation record and Pat Moore's missed tax reform votes face scrutiny in Louisiana's 5th District runoff Saturday.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Anti-white racism, rape allegation, residency questions cloud final two midterm races to decide House split",
-       "url": "https://www.foxnews.com/politics/anti-white-racism-rape-allegation-residency-questions-cloud-final-two-midterm-races-decide-house-split",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:00 AM",
-     "headline": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
-     "summary": "Donald Trump is eyeing a replacement for Pete Hegseth as Venezuela strikes and prolonged Iran engagement raise questions about the Defense secretary.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
-       "url": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "5:48 AM",
-     "headline": "Several killed, 700 injured in Serbian explosives factory blast",
-     "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia.",
+     "time": "12:01 PM",
+     "headline": "This week on \"Sunday Morning\" (Dec. 13)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Several killed, 700 injured in Serbian explosives factory blast",
-       "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+       "title": "This week on \"Sunday Morning\" (Dec. 13)",
+       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "5:30 AM",
-     "headline": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
-     "summary": "The final House races of the 2026 midterms are on tap Saturday in Louisiana, with Republicans looking to avoid any additional embarrassing losses and accomplish something they struggled to do in November: flip a seat that was redrawn for their own partisan…",
+     "time": "11:58 AM",
+     "headline": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
+     "summary": "A federal judge has rejected Boston Marathon bomber Dzhokhar Tsarnaev’s bid to disqualify two jurors in his case, leaving his death sentence in place",
      "sources": [
       {
-       "outlet": "NBC News",
-       "title": "Two runoffs in deep-red Louisiana districts cap off the 2026 elections",
-       "url": "https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911",
+       "outlet": "ABC News",
+       "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias",
+       "url": "https://abcnews.com/US/wireStory/boston-bombers-death-sentence-stands-after-judge-finds-138872463",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "5:15 AM",
-     "headline": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-     "summary": "A lunch order sparks etiquette discussions, a former president receives an apology, and Israel holds a crucial vote.",
+     "time": "11:53 AM",
+     "headline": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+     "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions.",
      "sources": [
       {
-       "outlet": "NBC News",
-       "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-       "url": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931",
-       "bias": -1
+       "outlet": "PBS NewsHour",
+       "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+       "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:34 AM",
+     "headline": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+     "summary": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+       "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:30 AM",
+     "headline": "Mississippi approves new state House and Senate maps to boost Republican seats",
+     "summary": "The new voting maps were denounced by Black Democratic lawmakers, who recounted the state's history of racism while warning that Republicans were making it harder for some Black voters to elect their preferred candidates.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
+       "url": "https://www.pbs.org/newshour/politics/mississippi-approves-new-state-house-and-senate-maps-to-boost-republican-seats",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:10 AM",
+     "headline": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+     "summary": "Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+       "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:19 AM",
+     "headline": "Chef brings Michelin star-winning Korean flavors to the public",
+     "summary": "Chef Hooni Kim's Meju became the first Korean restaurant to earn a Michelin star. Since then, he has striven to tell \"the real story of Korean cuisine,\" and now, his Little Banchan Shop brings those tastes to the masses.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Chef brings Michelin star-winning Korean flavors to the public",
+       "url": "https://www.cbsnews.com/video/chef-hooni-kim-michelin-star-korean-food-little-banchan-shop/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:12 AM",
+     "headline": "How \"Now You See Me\" brings magic to Broadway",
+     "summary": "The blockbuster \"Now You See Me\" movie series made nearly a billion dollars at the worldwide box office. Now, the mind-bending illusions have come to the New York City stage in a new Broadway production.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "How \"Now You See Me\" brings magic to Broadway",
+       "url": "https://www.cbsnews.com/video/how-now-you-see-me-brings-magic-to-broadway/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:00 AM",
+     "headline": "Biden was ‘proud’ of his clemency record — now inmates he freed are accused of returning to their old crimes",
+     "summary": "Charles Edward Harrington, freed early by President Joe Biden's commutation, faces new crack cocaine dealing charges while on supervised release, DOJ says.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Biden was ‘proud’ of his clemency record — now inmates he freed are accused of returning to their old crimes",
+       "url": "https://www.foxnews.com/politics/biden-proud-clemency-record-inmates-freed-accused-returning-old-crimes",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "9:58 AM",
+     "headline": "Movie critic unpacks what fans can expect from the holiday season's new releases",
+     "summary": "This year's holiday movie season is full of excitement, drama and fun for the whole family. Here's what to know about upcoming blockbusters, including superhero flicks, awards darlings and more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Movie critic unpacks what fans can expect from the holiday season's new releases",
+       "url": "https://www.cbsnews.com/video/holiday-season-movies-new-releases/",
+       "bias": 0
       }
      ]
     }
@@ -465,14 +495,188 @@
    "items": [
     {
      "date": "2026-12-12",
-     "time": "7:11 AM",
-     "headline": "First Alert: Rain returns Sunday, with thunderstorms possible Monday",
-     "summary": "First Alerts issued Sunday, Monday due to storm chances",
+     "time": "7:52 AM",
+     "headline": "Charlotte tow truck driver facing multiple felonies",
+     "summary": "A Charlotte man who owns Premium Express Towing is facing four felony charges after investigators accused him of towing trucks from parking lots where his company did not have contracts.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Charlotte tow truck driver facing multiple felonies",
+       "url": "https://www.wsoctv.com/news/local/charlotte-tow-truck-driver-investigated-facing-multiple-felonies/62PEKITI5RFNNJG75X6YMUCDOE/",
+       "bias": 0
+      },
+      {
+       "outlet": "WBTV",
+       "title": "Charlotte tow truck driver investigated by WBTV facing 4 new felonies",
+       "url": "https://www.wbtv.com/2026/12/11/tow-truck-driver-investigated-by-wbtv-facing-four-new-felonies/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:30 AM",
+     "headline": "Meadows Loop Trail at Pisgah National Forest reopens after Hurricane Helene repairs",
+     "summary": "The Grandfather Ranger District on the Pisgah National Forest has partnered with The G5 Trail Collective to reopen the Meadows Loop Trail.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Meadows Loop Trail at Pisgah National Forest reopens after Hurricane Helene repairs",
+       "url": "https://www.wsoctv.com/news/local/meadows-loop-trail-reopens-after-hurricane-helene-repairs/G5OOMDHCNBDMRMHXGHZFFLAER4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:26 AM",
+     "headline": "Passengers sue Alaska Airlines over alleged severe allergic reactions to in-flight meal",
+     "summary": "Two passengers are suing Alaska Airlines after they say they suffered severe allergic reactions to food served.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "First Alert: Rain returns Sunday, with thunderstorms possible Monday",
+       "title": "Passengers sue Alaska Airlines over alleged severe allergic reactions to in-flight meal",
+       "url": "https://www.wbtv.com/2026/12/12/passengers-sue-alaska-airlines-over-alleged-severe-allergic-reactions-in-flight-meal/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:23 AM",
+     "headline": "Woman accused of leaving body of newborn in a box in a cemetery",
+     "summary": "A woman in Alabama is facing felony charges after the body of a newborn was left in a box in a cemetery.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Woman accused of leaving body of newborn in a box in a cemetery",
+       "url": "https://www.wbtv.com/2026/12/12/woman-accused-leaving-body-newborn-box-cemetery/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:04 AM",
+     "headline": "Deadly house fire under investigation in Union County",
+     "summary": "A woman has died after a morning house fire near the 300 block of W. Brief Road in Union County on Saturday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Deadly house fire under investigation in Union County",
+       "url": "https://www.wsoctv.com/news/local/deadly-house-fire-under-investigation-union-county/ZM4UR5KNYBBX5GLHIMXMB6XOV4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:00 AM",
+     "headline": "Charlotte Christian retires Seth Curry’s jersey",
+     "summary": "Former Duke and Charlotte Hornets player Seth Curry had his jersey retired at his high school on Friday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Charlotte Christian retires Seth Curry’s jersey",
+       "url": "https://www.wsoctv.com/news/local/charlotte-christian-retires-seth-currys-jersey/MEBLDRNBYJDPZCKYUSM5663Y6E/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:49 AM",
+     "headline": "Dad didn’t know 9-year-old son took SUV before going on police chase, officials say",
+     "summary": "A 9-year-old boy was taken into custody after leading police on a chase in Louisiana early Friday, officials said.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Dad didn’t know 9-year-old son took SUV before going on police chase, officials say",
+       "url": "https://www.wbtv.com/2026/12/12/dad-didnt-know-9-year-old-son-took-suv-before-going-police-chase-officials-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "10:30 AM",
+     "headline": "Jake Dickert signs six-year deal with Michigan",
+     "summary": "Jake Dickert has finalized a six-year agreement to serve as the 23rd head football coach at Michigan, extending his contract through the 2032 season.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Jake Dickert signs six-year deal with Michigan",
+       "url": "https://www.wsoctv.com/news/local/jake-dickert-signs-six-year-deal-with-michigan/B2ZSDZD2BJD5PODT7XVR36G2HE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "9:35 AM",
+     "headline": "First Alert: Preparing for widespread rain, storm possibility in Charlotte region",
+     "summary": "Rain returns Sunday, with thunderstorm chances returning Monday",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "First Alert: Preparing for widespread rain, storm possibility in Charlotte region",
        "url": "https://www.wbtv.com/2026/12/12/first-alert-rain-returns-sunday-with-thunderstorms-possible-monday/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "8:48 AM",
+     "headline": "Charter Communications HR exec accused of seeking sex with teen boy in Charlotte",
+     "summary": "A 54-year-old vice president of human resources for Charter Communications in North Carolina is accused of trying to meet an undercover FBI agent posing as a 14-year-old boy.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Charter Communications HR exec accused of seeking sex with teen boy in Charlotte",
+       "url": "https://www.wsoctv.com/news/local/charter-communications-hr-exec-accused-seeking-sex-with-teen-boy-charlotte/YNCTXGG5IVBHFMUU2ALLIW4XWM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "8:28 AM",
+     "headline": "Restaurateur invests in Optimist Hall expansion as taco spot eyes 40% sales bump",
+     "summary": "Comal Taco Co. is doubling its footprint at Optimist Hall and expanding its menu by 20% to meet customer demand.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Restaurateur invests in Optimist Hall expansion as taco spot eyes 40% sales bump",
+       "url": "https://www.wsoctv.com/news/local/restaurateur-invests-optimist-hall-expansion-taco-spot-eyes-40-sales-bump/RQMQ4RXRSBDHNGZY3EYIZTDEG4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "8:09 AM",
+     "headline": "Global outsourcing company to cut 536 jobs at southwest Charlotte call center",
+     "summary": "A global outsourcing company plans to lay off more than 500 workers at its southwest Charlotte call center early next year.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Global outsourcing company to cut 536 jobs at southwest Charlotte call center",
+       "url": "https://www.wsoctv.com/news/local/global-outsourcing-company-cut-536-jobs-southwest-charlotte-call-center/DZHWSM4V4RCDPBTZDYKWMQR4MM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "7:46 AM",
+     "headline": "Anson County approves new water rates and account policies",
+     "summary": "Anson County Board of Commissioners approved several new changes that will impact its water department, water rates and rules for customers.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Anson County approves new water rates and account policies",
+       "url": "https://www.wsoctv.com/news/local/anson-county-approves-new-water-rates-account-policies/WIKTZTRNVNEJ5GWPJYJ5TIT55Q/",
        "bias": 0
       }
      ]
@@ -504,174 +708,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:00 AM",
-     "headline": "Feds move to shutter 10 organ donation groups",
-     "summary": "Federal regulators are moving to decertify, or shut down, 10 organ donation organizations serving areas across 13 states. State- and region-based nonprofits known as organ procurement organizations recover organs from deceased donors and work with families…",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Feds move to shutter 10 organ donation groups",
-       "url": "https://ncnewsline.com/2026/12/12/repub/feds-move-to-shutter-10-organ-donation-groups/",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "5:40 AM",
-     "headline": "Father of 6 killed on way home from work; driver faces murder charge in 100 mph crash",
-     "summary": "Family members said Damon Williams was on his way home from work when he was struck and killed.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Father of 6 killed on way home from work; driver faces murder charge in 100 mph crash",
-       "url": "https://www.wbtv.com/2026/12/12/father-6-killed-way-home-work-driver-faces-murder-charge-100-mph-crash/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "2:23 AM",
-     "headline": "May Martinez, mother of Christa Pike victim Colleen Slemmer, has died, family confirms",
-     "summary": "Family confirmed the death of May Martinez.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "May Martinez, mother of Christa Pike victim Colleen Slemmer, has died, family confirms",
-       "url": "https://www.wbtv.com/2026/12/12/may-martinez-mother-christa-pike-victim-colleen-slemmer-has-died-family-confirms/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "1:18 AM",
-     "headline": "School bus driver charged after police say he drove impaired with 17 students aboard",
-     "summary": "Police said none of the students were hurt; additional counts will be added to the case.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "School bus driver charged after police say he drove impaired with 17 students aboard",
-       "url": "https://www.wbtv.com/2026/12/12/school-bus-driver-charged-after-police-say-he-drove-impaired-with-17-students-aboard/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "11:37 PM",
-     "headline": "Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it",
-     "summary": "‘We have to wait and see how the market reacts to the sudden change’",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte dispensaries continue to push back against federal hemp ban while law enforcement supports it",
-       "url": "https://www.wbtv.com/2026/12/12/charlotte-dispensaries-continue-push-back-against-federal-hemp-ban-while-law-enforcement-supports-it/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "10:44 PM",
-     "headline": "EF-1 tornado touched down in York County amid severe storms, officials say",
-     "summary": "National Weather Service crews surveyed York County storm damage on Friday",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "EF-1 tornado touched down in York County amid severe storms, officials say",
-       "url": "https://www.wbtv.com/2026/12/11/ef-1-tornado-touched-down-tega-cay-amid-severe-storms-officials-say/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "10:22 PM",
-     "headline": "‘A good person’: Hoskins community holds vigil for man killed in dog attack",
-     "summary": "A community is coming together after Isaac Cureton was brutally attacked by two pit bulls on November 28.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "‘A good person’: Hoskins community holds vigil for man killed in dog attack",
-       "url": "https://www.wsoctv.com/news/local/good-person-hoskins-community-holds-vigil-man-killed-dog-attack/WVWQGRUHYVANXP2NH4LUABFSRA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:57 PM",
-     "headline": "A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says",
-     "summary": "Federal ban took effect nationwide on Friday, Dec. 11, 2026",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says",
-       "url": "https://www.wbtv.com/2026/12/12/new-federal-ban-will-eviscerate-market-hemp-thc-seltzers-gummies-industry-says/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:50 PM",
-     "headline": "Rain, thunderstorm chances to return to Charlotte region: What to know",
-     "summary": "First Alerts issued Sunday, Monday due to storm chances",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Rain, thunderstorm chances to return to Charlotte region: What to know",
-       "url": "https://www.wbtv.com/2026/12/12/rain-thunderstorm-chances-return-charlotte-region-what-know/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:46 PM",
-     "headline": "1 hurt after shooting in east Charlotte",
-     "summary": "MEDIC says one person was taken to the hospital after a shooting that blocked a part of The Plaza in east Charlotte Friday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "1 hurt after shooting in east Charlotte",
-       "url": "https://www.wsoctv.com/news/local/1-hurt-after-shooting-east-charlotte/LF23CEDT6RFU3NMDEHPJ3LBZFU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:41 PM",
-     "headline": "2 tornadoes confirmed amid strong storms in Carolinas",
-     "summary": "The twisters touched down in Cleveland and York counties.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "2 tornadoes confirmed amid strong storms in Carolinas",
-       "url": "https://www.wbtv.com/2026/12/11/2-tornadoes-confirmed-amid-strong-storms-carolinas/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "time": "9:40 PM",
-     "headline": "New technology aims to keep Charlotte cyclists safe on busy corridors",
-     "summary": "On Thomas Avenue in the Plaza Midwood neighborhood, new road markings showed cyclists where to stop.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "New technology aims to keep Charlotte cyclists safe on busy corridors",
-       "url": "https://www.wbtv.com/2026/12/11/new-technology-aims-keep-charlotte-cyclists-safe-busy-corridors/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -681,210 +717,210 @@
    "items": [
     {
      "date": "2026-12-12",
-     "time": "7:00 AM",
-     "headline": "2026 WWE Wrestlepalooza card: Complete list of matches and participants in Perth, Australia",
-     "summary": "Wrestlepalooza takes place on Saturday with three title matches set to be at stake",
+     "time": "12:06 PM",
+     "headline": "All you need to know about World Darts Championship",
+     "summary": "All the tournament details for the 2027 World Darts Championship at London's Alexandra Palace.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "2026 WWE Wrestlepalooza card: Complete list of matches and participants in Perth, Australia",
-       "url": "https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-match-card-matches-date/",
+       "outlet": "BBC Sport",
+       "title": "All you need to know about World Darts Championship",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:50 AM",
+     "time": "12:05 PM",
+     "headline": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+     "summary": "Weis' nasty, run-first approach should help unlock Russell's massive potential",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Charlie Weis Jr. is bringing attitude back to Alabama's offense, and Keelon Russell will reap the benefits",
+       "url": "https://www.cbssports.com/college-football/news/charlie-weis-jr-attitude-alabamas-offense-keelon-russell/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "12:01 PM",
+     "headline": "Army vs. Navy 2026 uniforms: Ivy Soldiers, Special Warfare Division to be honored by Black Knights, Midshipmen",
+     "summary": "Army and Navy will pay tribute to the 4th Infantry Division and the Navy Special Warfare division with this year's unis",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Army vs. Navy 2026 uniforms: Ivy Soldiers, Special Warfare Division to be honored by Black Knights, Midshipmen",
+       "url": "https://www.cbssports.com/college-football/news/army-navy-game-2026-uniforms/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "12:00 PM",
+     "headline": "Where to watch UFC 335, start times and more key info for tonight's fight card featuring Oliveira vs. Lopes",
+     "summary": "Complete schedule and viewing information so you can watch UFC 335 live in Las Vegas on Saturday across Paramount+",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Where to watch UFC 335, start times and more key info for tonight's fight card featuring Oliveira vs. Lopes",
+       "url": "https://www.cbssports.com/ufc/news/where-watch-ufc-335-start-time-channel/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:56 AM",
+     "headline": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+     "summary": "Aiyuk remains on Washington's practice squad",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+       "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:53 AM",
+     "headline": "Kansas vs. UConn odds, picks: Betting preview, start time for Saturday college basketball matchup",
+     "summary": "The Jayhawks face a big test in their first true road game when they take on UConn on Saturday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Kansas vs. UConn odds, picks: Betting preview, start time for Saturday college basketball matchup",
+       "url": "https://www.cbssports.com/betting/news/kansas-vs-uconn-odds-picks-betting-preview-start-time-for-saturday-college-basketball-matchup/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:52 AM",
      "headline": "Knicks vs. Heat prediction, odds, time: 2026 NBA picks for Saturday, Dec. 12 from proven model",
      "summary": "SportsLine's model reveals its Miami vs. New York NBA best bets on Saturday",
      "sources": [
       {
        "outlet": "CBS Sports",
        "title": "Knicks vs. Heat prediction, odds, time: 2026 NBA picks for Saturday, Dec. 12 from proven model",
-       "url": "https://www.cbssports.com/betting/news/knicks-heat-prediction-odds-time-2026-nba-picks-saturday-december-12/",
+       "url": "https://www.cbssports.com/betting/news/knicks-heat-prediction-odds-time-2026-nba-picks-bets-saturday-december-12/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "6:48 AM",
-     "headline": "Sports presenter Mike Bushell leaving BBC after 37 years",
-     "summary": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
-       "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:27 AM",
-     "headline": "FIA rejects McLaren bid to overturn Norris penalty",
-     "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "FIA rejects McLaren bid to overturn Norris penalty",
-       "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "5:37 AM",
-     "headline": "Australia face battle to save first Test against New Zealand",
-     "summary": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Australia face battle to save first Test against New Zealand",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "5:18 AM",
-     "headline": "Who are Republic of Ireland's World Cup opponents?",
-     "summary": "BBC Sport NI looks at Republic of Ireland's World Cup Group H opponents USA, Sweden and Philippines.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Who are Republic of Ireland's World Cup opponents?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "5:00 AM",
-     "headline": "Where to watch WWE Wrestlepalooza 2026: Start time, live stream, card and matches on Saturday in Saudi Arabia",
-     "summary": "Complete viewing information for 2026 WWE Wrestlepalooza in Perth, Australia",
+     "time": "11:51 AM",
+     "headline": "Kentucky vs. Louisville odds, college basketball picks, prediction, time: Betting preview, Saturday best bets",
+     "summary": "Here's everything bettors need to know for Kentucky vs. Louisville on Saturday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Where to watch WWE Wrestlepalooza 2026: Start time, live stream, card and matches on Saturday in Saudi Arabia",
-       "url": "https://www.cbssports.com/wwe/news/wwe-wrestlepalooza-2026-start-time-live-stream-where-to-watch/",
+       "title": "Kentucky vs. Louisville odds, college basketball picks, prediction, time: Betting preview, Saturday best bets",
+       "url": "https://www.cbssports.com/betting/news/kentucky-vs-louisville-odds-college-basketball-picks-prediction-time-betting-preview-saturday-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "4:12 AM",
-     "headline": "Emotional Joshua reflects on beating Fury",
-     "summary": "Anthony Joshua reflects on beating Tyson Fury, paying tribute to the friends he lost in a car crash and saying that he's not ready to retire.",
+     "time": "11:49 AM",
+     "headline": "Miami vs. Texas odds, picks, college basketball prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+     "summary": "The Miami Hurricanes and Texans Longhorns meet on the hardwood, and you can get in on the action at Polymarket",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Emotional Joshua reflects on beating Fury",
-       "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Miami vs. Texas odds, picks, college basketball prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+       "url": "https://www.cbssports.com/prediction/news/miami-vs-texas-odds-picks-college-basketball-prediction-use-polymarket-promo-code-cbssports-for-25-bonus/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "3:31 AM",
-     "headline": "Is teenage superstar Lamine Yamal at risk of burnout?",
-     "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+     "time": "11:44 AM",
+     "headline": "NFL Week 14 anytime TD best bets: Anthony Richardson and Josh Allen find pay dirt Sunday",
+     "summary": "Bijan Robinson offers rare value, and Josh Allen is primed for goal-line redemption",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "NFL Week 14 anytime TD best bets: Anthony Richardson and Josh Allen find pay dirt Sunday",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-anytime-td-best-bets-anthony-richardson-josh-allen/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "3:06 AM",
-     "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
-     "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+     "time": "11:36 AM",
+     "headline": "Chelsea hammer rivals Lionesses as London remains royal blue",
+     "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-       "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+       "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "2:54 AM",
-     "headline": "Maresca faces Chelsea reunion after bitter separation",
-     "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+     "time": "11:26 AM",
+     "headline": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from proven model",
+     "summary": "SportsLine's model reveals its Green Bay vs. Buffalo picks for their 'Sunday Night Football' matchup",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Maresca faces Chelsea reunion after bitter separation",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "2:33 AM",
-     "headline": "Busy schedule exposes Liverpool squad - will they act in January?",
-     "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+     "time": "11:18 AM",
+     "headline": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
+     "summary": "Need some last-minute advice on how to bet the Week 14 slate? Allow us to be of assistance",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "2:01 AM",
-     "headline": "Who am I? Plus today's other quizzes",
-     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "time": "11:17 AM",
+     "headline": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
+     "summary": "The USWNT star was the first to score in Chelsea's five-goal barrage",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Who am I? Plus today's other quizzes",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
+       "url": "https://www.cbssports.com/soccer/news/alyssa-thompson-leads-chelsea-5-1-victory-london-city-lionesses/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-12",
-     "time": "1:21 AM",
-     "headline": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-     "summary": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
+     "time": "11:15 AM",
+     "headline": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
+     "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-       "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "1:21 AM",
-     "headline": "Tottenham boost European hopes with narrow win over Charlton",
-     "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Tottenham boost European hopes with narrow win over Charlton",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
+       "url": "https://www.cbssports.com/betting/news/college-football-odds-spreads-picks-predictions-2026-27-bowl-season-playoffs-best-bets/",
        "bias": 0
       }
      ]
