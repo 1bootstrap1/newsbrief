@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-12T17:16:29Z",
+ "generated_at": "2026-12-12T17:18:12Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -75,6 +73,20 @@
     },
     {
      "date": "2026-12-12",
+     "time": "12:02 PM",
+     "headline": "Iran shuts down schools, offices as energy shortage bites",
+     "summary": "Authorities in Iran closed schools and government offices for the second time in a week.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran shuts down schools, offices as energy shortage bites",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "time": "12:00 PM",
      "headline": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
      "summary": "The summit may be taking place at a Trump golf course, but the PM is likely to find it anything but relaxing When the prime minister travels to Miami on Sunday, his three days of winter sun at Donald Trump’s golf resort are likely to be anything but relaxing.",
@@ -97,6 +109,34 @@
        "outlet": "The Guardian",
        "title": "UK seeks Trump backing for major debt deal for poorer countries",
        "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "12:00 PM",
+     "headline": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+     "summary": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+       "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:58 AM",
+     "headline": "Myanmar nationals returned from Malaysia despite risks of persecution",
+     "summary": "Malaysia has sent 1,450 Myanmar nationals back to a country where they risk persecution and forced military conscription",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -195,48 +235,6 @@
        "outlet": "Al Jazeera",
        "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
        "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:19 AM",
-     "headline": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
-     "summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
-       "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:10 AM",
-     "headline": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-     "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:09 AM",
-     "headline": "Serbia factory blast: What we know about the disaster and its implications",
-     "summary": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Serbia factory blast: What we know about the disaster and its implications",
-       "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -515,6 +513,20 @@
     },
     {
      "date": "2026-12-12",
+     "time": "12:11 PM",
+     "headline": "Woman found dead in a wash in 1989 identified nearly 40 years later",
+     "summary": "A woman whose remains were found nearly four decades ago in an Arizona wash has been identified.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Woman found dead in a wash in 1989 identified nearly 40 years later",
+       "url": "https://www.wbtv.com/2026/12/12/woman-found-dead-wash-1989-identified-nearly-40-years-later/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "time": "11:30 AM",
      "headline": "Meadows Loop Trail at Pisgah National Forest reopens after Hurricane Helene repairs",
      "summary": "The Grandfather Ranger District on the Pisgah National Forest has partnered with The G5 Trail Collective to reopen the Meadows Loop Trail.",
@@ -694,20 +706,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "6:52 AM",
-     "headline": "One dead after early Saturday morning crash, MEDIC says",
-     "summary": "A fatal crash is under investigation in north Charlotte.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "One dead after early Saturday morning crash, MEDIC says",
-       "url": "https://www.wsoctv.com/news/local/one-dead-after-early-saturday-morning-crash-medic-says/ZPQITHNLRJD6PDPVOFAV4GNBJU/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -715,6 +713,20 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-12",
+     "time": "12:07 PM",
+     "headline": "Army-Navy 25 years after 9/11: Psychological toll, lives lost, bonds eternal",
+     "summary": "Ahead of the anniversary, ESPN talked to dozens of players about bonds built and lives transformed.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Army-Navy 25 years after 9/11: Psychological toll, lives lost, bonds eternal",
+       "url": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-12",
      "time": "12:06 PM",
@@ -767,6 +779,20 @@
        "outlet": "CBS Sports",
        "title": "Where to watch UFC 335, start times and more key info for tonight's fight card featuring Oliveira vs. Lopes",
        "url": "https://www.cbssports.com/ufc/news/where-watch-ufc-335-start-time-channel/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:57 AM",
+     "headline": "The history of Heisman hype, from billboards and bandages to popcorn and pancakes",
+     "summary": "Twenty-five years ago, it was a Joey Harrington billboard in New York. But campaigns have taken many forms over the years. Watch the 2026 Heisman ceremony at 7 p.m. ET on ABC.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "The history of Heisman hype, from billboards and bandages to popcorn and pancakes",
+       "url": "https://www.espn.com/college-football/story/_/id/50736107/heisman-trophy-hype-campaigns",
        "bias": 0
       }
      ]
@@ -829,6 +855,20 @@
     },
     {
      "date": "2026-12-12",
+     "time": "11:50 AM",
+     "headline": "Wrestlepalooza 2026 takeaways: The 946 aren't done with Seth Rollins",
+     "summary": "The 946 continues to prove \"Ain't nobody safe\" after beating Seth Rollins and CM Punk at Wrestlepalooza.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Wrestlepalooza 2026 takeaways: The 946 aren't done with Seth Rollins",
+       "url": "https://www.espn.com/wwe/story/_/id/50760878/wwe-wrestlepalooza-takeaways-946-seth-rollins-sami-zayn",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "time": "11:49 AM",
      "headline": "Miami vs. Texas odds, picks, college basketball prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
      "summary": "The Miami Hurricanes and Texans Longhorns meet on the hardwood, and you can get in on the action at Polymarket",
@@ -871,56 +911,14 @@
     },
     {
      "date": "2026-12-12",
-     "time": "11:26 AM",
-     "headline": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from proven model",
-     "summary": "SportsLine's model reveals its Green Bay vs. Buffalo picks for their 'Sunday Night Football' matchup",
+     "time": "11:31 AM",
+     "headline": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+     "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:18 AM",
-     "headline": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-     "summary": "Need some last-minute advice on how to bet the Week 14 slate? Allow us to be of assistance",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:17 AM",
-     "headline": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
-     "summary": "The USWNT star was the first to score in Chelsea's five-goal barrage",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Alyssa Thompson leads Chelsea to 5-1 victory over London City Lionesses",
-       "url": "https://www.cbssports.com/soccer/news/alyssa-thompson-leads-chelsea-5-1-victory-london-city-lionesses/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "time": "11:15 AM",
-     "headline": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-     "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-       "url": "https://www.cbssports.com/betting/news/college-football-odds-spreads-picks-predictions-2026-27-bowl-season-playoffs-best-bets/",
+       "outlet": "ESPN",
+       "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+       "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
        "bias": 0
       }
      ]
