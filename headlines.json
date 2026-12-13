@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T12:11:14Z",
+ "generated_at": "2026-12-13T12:13:10Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -23,6 +23,20 @@
        "outlet": "The Guardian",
        "title": "Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral",
        "url": "https://www.theguardian.com/politics/2026/dec/13/reform-apologises-attack-tory-mp-richard-holden-missed-eu-vote",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "7:04 AM",
+     "headline": "How AI deepfakes are being used against Arab women",
+     "summary": "Arab women say they have few legal protections when deepfakes are used against them.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "How AI deepfakes are being used against Arab women",
+       "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -208,20 +222,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "5:33 AM",
-     "headline": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-     "summary": "Google Maps guides drivers to Israeli settlements but omits most checkpoints Palestinians face in occupied West Bank.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-       "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -280,6 +280,20 @@
        "title": "Did GOP efforts to redistrict the House turn into a dummymander?",
        "url": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "7:00 AM",
+     "headline": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
+     "summary": "Subway murders have more than doubled during New York City Mayor Zohran Mamdani's first year, with ten homicides per MTA data, a record high.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
+       "url": "https://www.foxnews.com/politics/mamdani-history-mourning-inmates-looms-apology-delayed-response-subway-horror",
+       "bias": 1
       }
      ]
     },
@@ -434,20 +448,6 @@
        "title": "New law bans Japanese princess from becoming empress, prompting protests",
        "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "4:00 AM",
-     "headline": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
-     "summary": "Voting rights groups including Mi Familia Vota say the GOP targets Latino voters as the Supreme Court weighs Arizona's proof of citizenship laws.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
-       "url": "https://www.foxnews.com/politics/voting-rights-groups-allege-hidden-motive-gop-bid-end-noncitizen-voting-state-made-artificial-barrier",
-       "bias": 1
       }
      ]
     }
