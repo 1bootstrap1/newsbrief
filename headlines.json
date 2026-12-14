@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:20:24Z",
+ "generated_at": "2026-12-14T09:58:32Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,217 +14,229 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-13",
-     "time": "11:18 AM",
-     "headline": "Eisenkot vows to establish inquiry on Oct. 7 attack security failures",
-     "summary": "The Oct. 7, 2023, attack by Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 others hostage.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Eisenkot vows to establish inquiry on Oct. 7 attack security failures",
-       "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
-       "bias": 0
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-       "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:58 AM",
-     "headline": "Somalia relaunches national airline after 35-year absence from the skies",
-     "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Somalia relaunches national airline after 35-year absence from the skies",
-       "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:55 AM",
-     "headline": "India and Canada strike landmark trade deal after years of tensions",
-     "summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "India and Canada strike landmark trade deal after years of tensions",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:47 AM",
-     "headline": "France’s Greens vote to back Melenchon for president",
-     "summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "France’s Greens vote to back Melenchon for president",
-       "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:45 AM",
-     "headline": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-     "summary": "Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi Buckingham Palace passed on a warning to Luxembourg’s prime minister after it emerged that a banker described by…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:43 AM",
-     "headline": "TV actor Lee Majors dies aged 87",
-     "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+     "date": "2026-12-14",
+     "time": "4:43 AM",
+     "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "TV actor Lee Majors dies aged 87",
-       "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:03 AM",
+     "headline": "What to know as Trump prepares to host G20 summit at Doral resort",
+     "summary": "President Trump is set to host the G20 global gathering at his Doral resort, where he will also meet for the fourth and final time this year with Chinese leader Xi Jinping {shee jeen peeng}.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Trump to host G20 global summit in Doral",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-to-host-g20-global-summit-in-doral",
+       "bias": -1
+      },
+      {
+       "outlet": "CBS News",
+       "title": "What to know as Trump prepares to host G20 summit at Doral resort",
+       "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:41 AM",
-     "headline": "Iran’s FM makes historic Libya visit in push for African ties",
-     "summary": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+     "date": "2026-12-14",
+     "time": "1:50 AM",
+     "headline": "Nithya Raman sworn in as Los Angeles mayor",
+     "summary": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, was sworn in on Sunday as the 44th mayor of Los…",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Iran’s FM makes historic Libya visit in push for African ties",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+       "title": "Nithya Raman sworn in as Los Angeles mayor",
+       "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+       "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:39 AM",
-     "headline": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-     "summary": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-       "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:35 AM",
-     "headline": "BBC chief suggests he does not support household levy through council tax",
-     "summary": "Matt Brittin says licence fee payers could pay less if every household contributed, as ministers prepare to publish proposals Matt Brittin, the director general of the BBC, has indicated he does not support funding the corporation through a levy on council…",
+     "date": "2026-12-14",
+     "time": "4:47 AM",
+     "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+     "summary": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June A cross-party group of MPs has written to Shabana Mahmood, the home secretary, calling for an urgent review into security for the Duke of Sussex…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "BBC chief suggests he does not support household levy through council tax",
-       "url": "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
+       "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:32 AM",
-     "headline": "Jerusalem Daily: Israelis protest new government",
-     "summary": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+     "date": "2026-12-14",
+     "time": "4:41 AM",
+     "headline": "China, Japan and South Korea bring competing interests to G20",
+     "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Jerusalem Daily: Israelis protest new government",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+       "title": "China, Japan and South Korea bring competing interests to G20",
+       "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:32 AM",
-     "headline": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-     "summary": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards Muslims Zohran Mamdani has accused Republican leaders of fomenting the “normalization of bigotry” towards Muslims in America that has in turn…",
+     "date": "2026-12-14",
+     "time": "4:35 AM",
+     "headline": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+     "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
-       "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
+       "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:17 AM",
-     "headline": "Arsenal end winless run to take charge at the top of Premier League",
-     "summary": "Premier League champions end six-match winless streak in all competitions with 4-1 home football win over Bournemouth.",
+     "date": "2026-12-14",
+     "time": "4:31 AM",
+     "headline": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+     "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia Denmark’s foreign minister Lars Løkke Rasmussen says he would like to see further restrictions on Russians, including non-essential travel visa bans.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Arsenal end winless run to take charge at the top of Premier League",
-       "url": "https://www.aljazeera.com/sports/2026/12/13/arsenal-end-winless-run-to-take-charge-at-the-top-of-premier-league?traffic_source=rss",
+       "outlet": "The Guardian",
+       "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
+       "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:07 AM",
-     "headline": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-     "summary": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
+     "date": "2026-12-14",
+     "time": "4:20 AM",
+     "headline": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+     "summary": "The Iran-backed group has organised nearly two weeks of rallies to keep up pressure on authorities over a weapons case.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-       "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+       "title": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+       "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:02 AM",
-     "headline": "Should Israel be suspended from international basketball?",
-     "summary": "Palestinian basketball player Musa Khaled Musa has become the 1,023rd athlete killed by Israel since October 2023.",
+     "date": "2026-12-14",
+     "time": "4:19 AM",
+     "headline": "Scores killed as earthquake strikes mountainous Chinese region",
+     "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Should Israel be suspended from international basketball?",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss",
+       "outlet": "BBC News",
+       "title": "Scores killed as earthquake strikes mountainous Chinese region",
+       "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:15 AM",
+     "headline": "Burnham will call out Putin if he joins G20 via video",
+     "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Burnham will call out Putin if he joins G20 via video",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:08 AM",
+     "headline": "Palestinian human rights lawyer discusses Israel's new government",
+     "summary": "Leila Fadel speaks with Palestinian human rights attorney Diana Butto about the new Israeli government, the role of the Arab parties and its plans for Gaza.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Palestinian human rights lawyer discusses Israel's new government",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "11:00 AM",
-     "headline": "Six Colombian soldiers killed in attack near Venezuelan border",
-     "summary": "President Abelardo de la Espriella vows to pursue those responsible as violence by armed groups escalates.",
+     "date": "2026-12-14",
+     "time": "4:07 AM",
+     "headline": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+     "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-       "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+       "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+       "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:07 AM",
+     "headline": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+     "summary": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago next week to meet with President Trump.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:06 AM",
+     "headline": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+     "summary": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:04 AM",
+     "headline": "Former chief economist on key issues at the G20 summit",
+     "summary": "NPR's Michel Martin speaks to Heidi Crebo-Rediker of the Council on Foreign Relations about the G20 economic summit that President Trump hosts this week at his Miami golf course.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "Former chief economist on key issues at the G20 summit",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit",
        "bias": -1
       }
      ]
@@ -235,6 +247,198 @@
    "id": "national",
    "name": "Regional & National",
    "items": [
+    {
+     "date": "2026-12-14",
+     "time": "12:52 AM",
+     "headline": "At least 61 killed in strong earthquake in China",
+     "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "At least 61 killed in strong earthquake in China",
+       "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Strong earthquake in northwest China has killed at least 37 and injured 88",
+       "url": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:03 AM",
+     "headline": "Merriam-Webster declares 'agency' its word of the year",
+     "summary": "Merriam-Webster has chosen “agency” as its 2026 word of the year",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Merriam-Webster declares 'agency' its word of the year",
+       "url": "https://abcnews.com/US/wireStory/merriam-webster-declares-agency-word-year-138898038",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:02 AM",
+     "headline": "NEWSBRIEF: TRUMP G20 AT DORAL, CONGRESS' UNFINISHED BUSINESS, TRUMP'S LISA COOK 'HEARING'",
+     "summary": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "NEWSBRIEF: TRUMP G20 AT DORAL, CONGRESS' UNFINISHED BUSINESS, TRUMP'S LISA COOK 'HEARING'",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/newsbrief-trump-g20-at-doral-congress-unfinished-business-trumps-lisa-cook-hearing",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:27 AM",
+     "headline": "Russia likely behind energy hack, British prime minister says",
+     "summary": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack on U.K. infrastructure, according to Andy Burnham.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Russia likely behind energy hack, British prime minister says",
+       "url": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:18 AM",
+     "headline": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+     "summary": "Steven Mylrea flew a small plane over the Cuban capital on Dec. 4​, dropping leaflets calling for free elections and free speech on the island.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+       "url": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:44 AM",
+     "headline": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+     "summary": "World leaders are gathering at President Donald Trump's Miami-area golf club for the Group of 20 summit",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Trump's Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+       "url": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:06 AM",
+     "headline": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death",
+     "summary": "A 17-year-old is being arraigned on murder charges in connection with the fatal beating of a Chinese immigrant in the New York City subway that has sparked global outrage",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death",
+       "url": "https://abcnews.com/US/wireStory/17-year-faces-arraignment-murder-charges-chinese-immigrants-138897677",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "1:46 AM",
+     "headline": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+     "summary": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "1:42 AM",
+     "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+     "summary": "Police are searching for a suspect after a 19-year-old man was shot and killed inside a Foot Locker store at a mall in Bloomington, Indiana, prompting evacuations at the mall and a lockdown at nearby Indiana University",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+       "url": "https://abcnews.com/US/wireStory/man-killed-suspect-flees-after-shooting-indiana-shopping-138892631",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "1:42 AM",
+     "headline": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+     "summary": "Nithya Raman is the 44th mayor of Los Angeles",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+       "url": "https://abcnews.com/US/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889519",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "1:27 AM",
+     "headline": "The Bills’ game, and season, was in trouble. Then came Josh Allen’s comeback.",
+     "summary": "Josh Allen’s five-touchdown performance kept the Buffalo Bills in play for the AFC’s top playoff seed, and ended concerns that the former MVP had fallen into a rut.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "The Bills’ game, and season, was in trouble. Then came Josh Allen’s comeback.",
+       "url": "https://www.nbcnews.com/sports/nfl/buffalo-bills-josh-allen-green-bay-packers-nfl-result-rcna614444",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "9:20 PM",
+     "headline": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+     "summary": "Majors became a big star as the title character in \"The Six Million Dollar Man,\" playing Steve Austin, an injured astronaut who is rebuilt by the government with atom-powered artificial limbs and other parts that give him superhuman strength, speed and…",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+       "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+       "url": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+       "url": "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+       "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-13",
      "time": "11:17 AM",
@@ -263,215 +467,41 @@
     },
     {
      "date": "2026-12-13",
-     "time": "11:07 AM",
-     "headline": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
-     "summary": "The runoffs result in a net Republican gain of one seat in the state, enabled by a major Supreme Court decision that hollowed out a key part of the Voting Rights Act that was meant to promote minority representation.",
+     "time": "11:19 PM",
+     "headline": "San Francisco woman fatally shot by off-duty CBP officer",
+     "summary": "A family member has identified 50-year-old Olivia Kim Quinn as the woman who San Francisco police say was shot and killed by an off-duty U.S. Customs and Border Protection officer in a “road rage incident.” SFPD said the CBP officer is not an immigration…",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
-       "url": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms",
-       "bias": 0
+       "outlet": "NBC News",
+       "title": "San Francisco woman fatally shot by off-duty CBP officer",
+       "url": "https://www.nbcnews.com/video/san-francisco-woman-fatally-shot-by-off-duty-cbp-officer-275214405559",
+       "bias": -1
       },
       {
+       "outlet": "ABC News",
+       "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say",
+       "url": "https://abcnews.com/US/wireStory/off-duty-border-patrol-officer-fatally-shot-driver-138876101",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "6:40 PM",
+     "headline": "Philadelphia will host 2028 Democratic National Convention",
+     "summary": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.",
+     "sources": [
+      {
        "outlet": "CBS News",
-       "title": "Republicans win last 2 House seats in midterms",
-       "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+       "title": "Philadelphia will host 2028 Democratic National Convention",
+       "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
        "bias": 0
       },
       {
        "outlet": "NBC News",
-       "title": "Republicans win two House runoffs in Louisiana",
-       "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+       "title": "Democrats choose Philadelphia to host 2028 national convention",
+       "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:19 AM",
-     "headline": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
-     "summary": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
-       "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR",
-       "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-       "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:15 PM",
-     "headline": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-     "summary": "The following is the transcript of the interview with Rep. Dan Crenshaw, Republican of Texas, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 13, 2026.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Transcript: Rep. Dan Crenshaw on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-       "url": "https://www.cbsnews.com/news/dan-crenshaw-texas-republican-face-the-nation-transcript-12-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:11 PM",
-     "headline": "Serbia increases security at military facilities following deadly blasts, acting president says",
-     "summary": "An investigation has been underway into what caused the explosions. Authorities said they did not rule out sabotage.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-       "url": "https://www.pbs.org/newshour/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:00 PM",
-     "headline": "This week on \"Sunday Morning\" (Dec. 13)",
-     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "This week on \"Sunday Morning\" (Dec. 13)",
-       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:54 AM",
-     "headline": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-     "summary": "The banking industry has been gathering political allies, marshaling lobbyists and starting public outreach campaigns to stop Washington from taking a bite out of one of its biggest profit centers.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-       "url": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:50 AM",
-     "headline": "Milwaukee Islamic center comes together after targeted shooting",
-     "summary": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Milwaukee Islamic center comes together after targeted shooting",
-       "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:32 AM",
-     "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "summary": "Puigdemont, the 63-year-old former president of the northeastern Spanish region, had been a fugitive from Spanish justice until recently. He lived in Waterloo, Belgium, where he described himself as a political exile after Catalonia's 2017 declaration of…",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-       "url": "https://www.pbs.org/newshour/world/catalan-separatist-puigdemont-returns-to-spain-after-9-years-in-self-imposed-exile",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:21 AM",
-     "headline": "San Francisco woman shot and killed by off-duty CBP officer identified by family",
-     "summary": "A family member has identified the woman who San Francisco police say was shot and killed by an off-duty U.S.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "San Francisco woman shot and killed by off-duty CBP officer identified by family",
-       "url": "https://www.nbcnews.com/news/us-news/san-francisco-woman-shot-killed-duty-cbp-officer-identified-family-rcna614314",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:18 AM",
-     "headline": "Eisenkot vows to establish inquiry on Oct. 7 attack security failures",
-     "summary": "The Oct. 7, 2023, attack by Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 others hostage.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Eisenkot vows to establish inquiry on Oct. 7 attack security failures",
-       "url": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "10:44 AM",
-     "headline": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
-     "summary": "Israel’s new foreign minister has signaled a major diplomatic reset with its Western allies and prominent critics, just days after Prime Minister Gadi Eisenkot took power.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
-       "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "10:30 AM",
-     "headline": "Nature: Spearfish Canyon in South Dakota",
-     "summary": "We leave you this Sunday with mountain goats hitting the heights at Spearfish Canyon in the Black Hills of South Dakota. Videographer: Kevin Kjergaard.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Nature: Spearfish Canyon in South Dakota",
-       "url": "https://www.cbsnews.com/video/nature-spearfish-canyon-in-south-dakota/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "10:27 AM",
-     "headline": "The origins of the spiritual \"Kumbaya\"",
-     "summary": "It's one of the most famous songs ever sung, as a prayer or as a protest. But no one was really sure about where \"Kumbaya\" came from. Correspondent Lee Cowan talks with folklorists who uncovered a century-old recording, and with musicians who recognized it as…",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "The origins of the spiritual \"Kumbaya\"",
-       "url": "https://www.cbsnews.com/video/the-origins-of-the-spiritual-kumbaya/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "10:15 AM",
-     "headline": "Photos of the week",
-     "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Dec. 6-12, 2026.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Photos of the week",
-       "url": "https://www.cbsnews.com/video/photos-of-the-week-121326/",
-       "bias": 0
       }
      ]
     }
@@ -483,139 +513,131 @@
    "items": [
     {
      "date": "2026-12-13",
-     "time": "11:56 AM",
-     "headline": "Unnamed company eyes $898M Gaston County investment that includes 1,000 jobs",
-     "summary": "An unnamed company is considering an $898 million investment in Gaston County that would create 1,028 jobs.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Unnamed company eyes $898M Gaston County investment that includes 1,000 jobs",
-       "url": "https://www.wsoctv.com/news/local/unnamed-company-eyes-898m-gaston-county-investment-that-includes-1000-jobs/4D3AJ3VHRVDY3NFGXOEBHDGPWQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:05 AM",
-     "headline": "Father and child killed by train in suspected murder-suicide, police say",
-     "summary": "A father and child were killed by a Metrolink train near San Fernando Road and Grandview Avenue in Glendale, police said.",
+     "time": "10:09 PM",
+     "headline": "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+     "summary": "Bryce Young threw for 312 yards and a career-high four touchdowns, Chuba Hubbard ran for 174 yards and three scores, and the Carolina Panthers tied their single-game scoring record with a 52-35 victory over the New Orleans Saints on Sunday.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Father and child killed by train in suspected murder-suicide, police say",
-       "url": "https://www.wbtv.com/2026/12/13/father-child-killed-by-train-suspected-murder-suicide-police-say/",
+       "title": "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+       "url": "https://www.wbtv.com/2026/12/14/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/",
+       "bias": 0
+      },
+      {
+       "outlet": "WSOC",
+       "title": "Bryce Young, Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35",
+       "url": "https://www.wsoctv.com/news/local/bryce-young-chuba-hubbard-combine-7-tds-panthers-defeat-saints-52-35/XHZ736IKSBF4TPPHO4W6HBIHM4/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "10:52 AM",
-     "headline": "Garden-inspired rooftop venue targets 2027 opening in Charlotte’s ‘next it area’",
-     "summary": "Dear Charlotte wants to become an escape in Steele Creek.",
+     "time": "10:13 PM",
+     "headline": "Volunteer pilots deliver gifts, essential supplies to Statesville Regional Airport",
+     "summary": "Christmas cheer is taking flight for families still recovering from Hurricane Helene.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Garden-inspired rooftop venue targets 2027 opening in Charlotte’s ‘next it area’",
-       "url": "https://www.wsoctv.com/news/local/garden-inspired-rooftop-venue-targets-2027-opening-charlottes-next-it-area/4KL4MB5ME5ETBIF7GQA4VUVFYA/",
+       "title": "Volunteer pilots deliver gifts, essential supplies to Statesville Regional Airport",
+       "url": "https://www.wsoctv.com/news/local/volunteer-pilots-deliver-gifts-essential-supplies-statesville-regional-airport/BPRYQCTHKBGB3MXLN2OQLGME5Y/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "10:49 AM",
-     "headline": "Grover bounces back from tornado damage to hold annual Christmas parade",
-     "summary": "‘We’re all exhausted, but it’s worth it for the town’",
+     "time": "10:12 PM",
+     "headline": "Jonathon Brooks’ first career touchdown triggers emotional response from Panthers teammates, coach",
+     "summary": "Jonathan Brooks' first career touchdown set off a wave of emotions for his Carolina Panthers teammates and coaches.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Grover bounces back from tornado damage to hold annual Christmas parade",
-       "url": "https://www.wbtv.com/2026/12/13/grover-bounces-back-tornado-damage-hold-annual-christmas-parade/",
+       "title": "Jonathon Brooks’ first career touchdown triggers emotional response from Panthers teammates, coach",
+       "url": "https://www.wbtv.com/2026/12/14/jonathon-brooks-first-career-touchdown-triggers-emotional-response-panthers-teammates-coach/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "9:25 AM",
-     "headline": "Raleigh seen as potential site for Pelicans relocation",
-     "summary": "A new report from The Times-Picayune and NOLA.com in New Orleans identifies the Raleigh-Durham area as one of four regions where potential suitors have expressed interest in relocating the New Orleans Pelicans.",
+     "time": "9:55 PM",
+     "headline": "Lake Norman and Iredell Annual Toys for Tots Toy Run held in Statesville",
+     "summary": "On Sunday, riders revved up at the Westside Twins Motorcycle Company in Statesville for the Lake Norman and Iredell Annual Toys for Tots Toy Run.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Raleigh seen as potential site for Pelicans relocation",
-       "url": "https://www.wsoctv.com/news/local/raleigh-seen-potential-site-pelicans-relocation/LHILI2CF3ZCDJBX5L54ACAEYMU/",
+       "title": "Lake Norman and Iredell Annual Toys for Tots Toy Run held in Statesville",
+       "url": "https://www.wsoctv.com/news/local/lake-norman-iredell-annual-toys-tots-toy-run-held-statesville/QVRRDKJ4EJCQHASGIZDNTD5WVA/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "9:18 AM",
-     "headline": "Great Wolf Lodge giving away waterpark passes for toys donated to Toys for Tots",
-     "summary": "The Great Wolf Lodge is offering a free day pass for any new or unwrapped toy donated.",
+     "time": "9:12 PM",
+     "headline": "Mother pleads for justice after her son was killed at Salisbury home",
+     "summary": "On Dec. 5, Marlow was shot and killed inside a home in the 1500 block of Council Street in Salisbury. A few days later, police charged 22-year-old Dylan Isaiah Thomas with first-degree murder.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Great Wolf Lodge giving away waterpark passes for toys donated to Toys for Tots",
-       "url": "https://www.wsoctv.com/news/local/great-wolf-lodge-giving-away-waterpark-passes-toys-donated-toys-tots/TIEEMCEQKZGPZNPLOR4IYR4TIE/",
+       "title": "Mother pleads for justice after her son was killed at Salisbury home",
+       "url": "https://www.wsoctv.com/news/local/mother-begs-justice-after-her-son-was-killed-salisbury-hope/KRP3XI3DXFBU7PYYP7NU6FAKJY/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "9:10 AM",
-     "headline": "Former SBI agent charged with assault on female colleague",
-     "summary": "A former high-ranking agent with the North Carolina State Bureau of Investigation (SBI) is facing an assault charge involving a fellow agent.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Former SBI agent charged with assault on female colleague",
-       "url": "https://www.wsoctv.com/news/local/former-sbi-agent-charged-with-assault-female-colleague/WU4RJPHZ5RGCHPP5ZZZILAPJP4/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "8:23 AM",
-     "headline": "Charlotte plans new bid for Army-Navy game with decision possible by July 2027",
-     "summary": "Charlotte sports and tourism executives are interested in what happens with the Army-Navy game beginning in January, when the two military academies begin considering sites for 2029, 2031 and 2033.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Charlotte plans new bid for Army-Navy game with decision possible by July 2027",
-       "url": "https://www.wsoctv.com/news/local/charlotte-plans-new-bid-army-navy-game-with-decision-possible-by-july-2027/LNSIFMQULVGOHBAASS4WBX3MWA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "7:39 AM",
-     "headline": "Lake Norman board rejects future 7 Brew, gas station, citing bad traffic",
-     "summary": "Citing already bad traffic, the Mooresville Board of Commissioners rejected a proposal for a 7 Brew coffee shop and a Circle K gas station-convenience store along N.C. 150 near Lake Norman Monday night.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Lake Norman board rejects future 7 Brew, gas station, citing bad traffic",
-       "url": "https://www.wsoctv.com/news/local/lake-norman-board-rejects-future-7-brew-gas-station-citing-bad-traffic/IGAEQW5N2FHJRPRXXTNOLTO6QA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "7:28 AM",
-     "headline": "First Alert: Rain returns to Charlotte, with storms possible Monday",
-     "summary": "Rain returns Sunday, with thunderstorm chances returning Monday",
+     "time": "9:09 PM",
+     "headline": "11 people hospitalized with apparent overdoses in this county, sheriff says",
+     "summary": "Nearly a dozen people were hospitalized with apparent overdoses in one county on Saturday.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "First Alert: Rain returns to Charlotte, with storms possible Monday",
+       "title": "11 people hospitalized with apparent overdoses in this county, sheriff says",
+       "url": "https://www.wbtv.com/2026/12/14/11-people-hospitalized-with-apparent-overdoses-this-county-sheriff-says/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "8:55 PM",
+     "headline": "Motorcyclist killed in Lancaster County crash",
+     "summary": "A motorcyclist was killed in a crash in Lancaster County on Saturday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Motorcyclist killed in Lancaster County crash",
+       "url": "https://www.wsoctv.com/news/local/motorcyclist-killed-lancaster-county-crash/HH3ME3RUYFE2LFUJVIKN2TEI4U/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "7:51 PM",
+     "headline": "FORECAST: Heavy rain tonight into the morning drive Monday",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Heavy rain tonight into the morning drive Monday",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-heavy-rain-tonight-into-morning-drive-monday/IOWYNDRTSZBITN7OAEAUFJKTFA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "7:30 PM",
+     "headline": "First Alert: Tracking heavy rain and thunderstorms chances for the Monday morning commute",
+     "summary": "Colder, drier air moves into the region starting on Wednesday",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "First Alert: Tracking heavy rain and thunderstorms chances for the Monday morning commute",
        "url": "https://www.wbtv.com/2026/12/13/first-alert-rain-returns-charlotte-with-storms-possible-monday/",
        "bias": 0
       }
@@ -623,70 +645,84 @@
     },
     {
      "date": "2026-12-13",
-     "time": "7:05 AM",
-     "headline": "FORECAST: Rain chances increasing to end the weekend",
-     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "time": "5:31 PM",
+     "headline": "Kidnapping suspect captured in Gastonia",
+     "summary": "Trevis Miller, a man wanted in connection with a kidnapping case in Gastonia, has been captured.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "FORECAST: Rain chances increasing to end the weekend",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-rain-chances-increasing-end-weekend/2OTHQ2D7PBEL5PNOUXMGEWSZRY/",
+       "title": "Kidnapping suspect captured in Gastonia",
+       "url": "https://www.wsoctv.com/news/local/kidnapping-suspect-captured-gastonia/ICEW5QH45VHCZBA2AENSSQ4HWU/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "12:05 AM",
-     "headline": "Miller helps the Hornets rally from a 23-point deficit to beat the Wizards 96-90",
-     "summary": "Brandon Miller scored 25 points and the Charlotte Hornets erased an early 23-point deficit and a late 11-point margin en route to a 96-90 victory over the Washington Wizards on Saturday night.",
+     "time": "4:55 PM",
+     "headline": "2-year-old injured in Drexel Christmas Parade to make ‘full recovery,’ town says",
+     "summary": "Child injured after falling off, under parade trailer",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Miller helps the Hornets rally from a 23-point deficit to beat the Wizards 96-90",
-       "url": "https://www.wbtv.com/2026/12/13/miller-helps-hornets-rally-23-point-deficit-beat-wizards-96-90/",
+       "title": "2-year-old injured in Drexel Christmas Parade to make ‘full recovery,’ town says",
+       "url": "https://www.wbtv.com/2026/12/13/2-year-old-injured-drexel-christmas-parade-make-full-recovery-town-says/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-12",
-     "time": "9:49 PM",
-     "headline": "‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve",
-     "summary": "Saturday was Jacky Liang Day and across the country, there were vigils held to honor a man who was only trying to provide for his family.",
+     "date": "2026-12-13",
+     "time": "4:43 PM",
+     "headline": "Two-year-old expected to make full recovery after falling off trailer during Christmas parade",
+     "summary": "A young child was injured at a Christmas parade in Burke County on Saturday.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "‘Justice for Jacky’: Dozens gather to remember chef brutally killed in NYC on Thanksgiving Eve",
-       "url": "https://www.wsoctv.com/news/local/justice-jacky-dozens-gather-remember-chef-brutally-killed-nyc-thanksgiving-eve/37HNIDEQWZCZ5JWE3WKVPFBZXU/",
+       "title": "Two-year-old expected to make full recovery after falling off trailer during Christmas parade",
+       "url": "https://www.wsoctv.com/news/local/2-year-old-injured-during-drexel-christmas-parade/PCYYM7I2WFD55N3B2ICAVPH7KE/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-12",
-     "time": "9:03 PM",
-     "headline": "Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final",
-     "summary": "Charlotte FC blanked in Eastern Conference final",
+     "date": "2026-12-13",
+     "time": "4:18 PM",
+     "headline": "Former principal accused of putting paper towels in special needs child’s mouth found guilty",
+     "summary": "The jury has reached a verdict in the trial of former Indian Creek Elementary School principal Anastagia Carter.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Yusuf and Miller score goals, Revolution beat Charlotte 2-0, advance to MLS Cup final",
-       "url": "https://www.wbtv.com/2026/12/13/yusuf-miller-score-goals-revolution-beat-charlotte-2-0-advance-mls-cup-final/",
+       "title": "Former principal accused of putting paper towels in special needs child’s mouth found guilty",
+       "url": "https://www.wbtv.com/2026/12/13/former-principal-accused-putting-paper-towels-special-needs-childs-mouth-found-guilty/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-12",
-     "time": "8:54 PM",
-     "headline": "Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run",
-     "summary": "New England Revolution defeats Charlotte FC 2-0 on Saturday, Dec. 12",
+     "date": "2026-12-13",
+     "time": "3:32 PM",
+     "headline": "‘Grave concerns’: Department of Labor penalizes Kroger over hiring practices",
+     "summary": "The U.S. Department of Labor has suspended processing of applications for some foreign workers for The Kroger Co.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Charlotte FC falls to New England in Eastern Conference final, ending historic postseason run",
-       "url": "https://www.wbtv.com/2026/12/13/charlotte-falls-new-england-eastern-conference-final-ending-historic-postseason-run/",
+       "title": "‘Grave concerns’: Department of Labor penalizes Kroger over hiring practices",
+       "url": "https://www.wbtv.com/2026/12/13/grave-concerns-department-labor-penalizes-kroger-over-hiring-practices/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "time": "2:56 PM",
+     "headline": "Week Ahead in Washington: Week of December 13",
+     "summary": "A meeting of the world’s largest economies and an end to the 119th Congress. This is your Week Ahead in Washington for the week of December 13.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Week Ahead in Washington: Week of December 13",
+       "url": "https://www.wbtv.com/2026/12/13/week-ahead-washington-week-december-13/",
        "bias": 0
       }
      ]
@@ -698,211 +734,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-13",
-     "time": "12:16 PM",
-     "headline": "Patriots' Tommy DeVito could miss upcoming game vs. Chiefs with rib injury, per report",
-     "summary": "Behren Morton and Brandon Allen are New England's current QB options if DeVito can't go",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Patriots' Tommy DeVito could miss upcoming game vs. Chiefs with rib injury, per report",
-       "url": "https://www.cbssports.com/nfl/news/patriots-tommy-devito-could-miss-upcoming-game-vs-chiefs-with-rib-injury/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:15 PM",
-     "headline": "LSU, Lane Kiffin giving 'strong consideration' to internal OC option after Charlie Weis Jr. jumps to Alabama",
-     "summary": "The Tigers reportedly have their eye on a top-candidate to call plays and lead the offense in 2027",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "LSU, Lane Kiffin giving 'strong consideration' to internal OC option after Charlie Weis Jr. jumps to Alabama",
-       "url": "https://www.cbssports.com/college-football/news/lsu-lane-kiffin-joe-cox-internal-offensive-corrdinator-charlie-weis-alabama/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:14 PM",
-     "headline": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from advanced model",
-     "summary": "SportsLine's model reveals its Green Bay vs. Buffalo picks for their 'Sunday Night Football' matchup",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from advanced model",
-       "url": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks-snf-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:14 PM",
-     "headline": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14",
-     "summary": "Jahmyr Gibbs and Quinshon Judkins miss practice again, while Jayden Daniels, Tee Higgins and Cam Skattebo trend toward playing",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14",
-       "url": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-injury-jahmyr-gibbs-dandre-swift-update/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "12:14 PM",
-     "headline": "Wife's tip sparks Scutt fightback & Dekker downs Dobey",
-     "summary": "Connor Scutt thanks his wife for the coaching tip that sparked a stunning turnaround in his victory, while 16th seed Chris Dobey loses in sudden death to Cor Dekker.",
+     "date": "2026-12-14",
+     "time": "4:56 AM",
+     "headline": "Vasseur resigns as Ferrari team boss after difficult season",
+     "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Wife's tip sparks Scutt fightback & Dekker downs Dobey",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss",
+       "title": "Vasseur resigns as Ferrari team boss after difficult season",
+       "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "time": "12:02 PM",
-     "headline": "Week 14 NFL odds, lines, totals, spreads for every game, including Chiefs-Bengals, Rams-49ers, more",
-     "summary": "See the latest Week 14 NFL odds, spreads, moneylines and totals for every game, including Bengals-Chiefs, 49ers-Rams and Packers-Bills.",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 14 NFL odds, lines, totals, spreads for every game, including Chiefs-Bengals, Rams-49ers, more",
-       "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-lines-spreads-odds-totals/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:59 AM",
-     "headline": "College Football Playoff bracket: Top picks, 2026-27 CFP predictions from proven model",
-     "summary": "SportsLine's model has revealed its college football picks for all 11 games in the 2026-27 CFP bracket",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College Football Playoff bracket: Top picks, 2026-27 CFP predictions from proven model",
-       "url": "https://www.cbssports.com/betting/news/college-football-playoff-bracket-game-top-picks-2026-27-cfp-matchup-predictions-best-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:57 AM",
-     "headline": "All you need to know about World Darts Championship",
-     "summary": "All the tournament details for the 2027 World Darts Championship at London's Alexandra Palace.",
+     "date": "2026-12-14",
+     "time": "4:32 AM",
+     "headline": "Carse recalled and in contention for first Test",
+     "summary": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "All you need to know about World Darts Championship",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
+       "title": "Carse recalled and in contention for first Test",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:44 AM",
+     "headline": "Man City appeal against financial breaches verdict set to start",
+     "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Man City appeal against financial breaches verdict set to start",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:12 AM",
+     "headline": "New Zealand superstar Barrett to join Bristol",
+     "summary": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "New Zealand superstar Barrett to join Bristol",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:12 AM",
+     "headline": "New Zealand's Barrett signs two-year Bristol deal",
+     "summary": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "New Zealand's Barrett signs two-year Bristol deal",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "3:00 AM",
+     "headline": "The English coaches set to battle the Lionesses in Brazil",
+     "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "The English coaches set to battle the Lionesses in Brazil",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:32 AM",
+     "headline": "Battles England must win to have any chance of beating SA",
+     "summary": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Battles England must win to have any chance of beating SA",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:26 AM",
+     "headline": "'Exceptional' McCann proving key man for Ulster",
+     "summary": "Ulster head coach Richie Murphy believes David McCann is \"maturing\" as a player this season.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "'Exceptional' McCann proving key man for Ulster",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p9wrzp9go?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:12 AM",
+     "headline": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
+     "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
+       "url": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "2:03 AM",
+     "headline": "Who am I? Plus today's other quizzes",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Who am I? Plus today's other quizzes",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "1:41 AM",
+     "headline": "'Brain team & the professor' - how Hull City are defying the odds",
+     "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "'Brain team & the professor' - how Hull City are defying the odds",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "12:18 AM",
+     "headline": "Coulson's unconventional route to darts' biggest stage",
+     "summary": "Derek Coulson has enjoyed an unconventional route to the World Darts Championship, and the Welshman hopes to feel the love when he faces Rob Cross on debut.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Coulson's unconventional route to darts' biggest stage",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "12:17 AM",
+     "headline": "Uncapped Owen fuelled by tough month with Wales",
+     "summary": "Dragons centre Aneurin Owen is hungry for more after being a member of Wales' squad for the Nations Championship.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Uncapped Owen fuelled by tough month with Wales",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "12:09 AM",
+     "headline": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+     "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+       "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-13",
-     "time": "11:53 AM",
-     "headline": "College basketball rankings: Sean Miller has Texas undefeated, just behind No. 1 Houston in Top 25 And 1",
-     "summary": "The Longhorns needed overtime to defeat Miami to improve to 11-0",
+     "time": "10:45 PM",
+     "headline": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
+     "summary": "The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "College basketball rankings: Sean Miller has Texas undefeated, just behind No. 1 Houston in Top 25 And 1",
-       "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-texas-sean-miller-undefeated-houston-top-25-and-1/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:49 AM",
-     "headline": "Colts vs. Eagles odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-     "summary": "Here's everything bettors need to know for Colts vs. Eagles in NFL Week 14",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Colts vs. Eagles odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-       "url": "https://www.cbssports.com/betting/news/colts-vs-eagles-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:44 AM",
-     "headline": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-     "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-betting-advice-spread-picks-game-predictions-week-14-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:34 AM",
-     "headline": "Self-learning AI releases NFL picks, score predictions for every Week 14 game",
-     "summary": "SportsLine AI evaluated the Week 14 NFL odds and revealed its NFL score predictions and best NFL picks",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Self-learning AI releases NFL picks, score predictions for every Week 14 game",
-       "url": "https://www.cbssports.com/betting/news/nfl-picks-ai-score-predictions-game-projections-betting-advice-strategy-week-14-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:33 AM",
-     "headline": "Week 14 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 13",
-     "summary": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 14 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 13",
-       "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-sunday-december-13/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:29 AM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL Week 14 picks, Bengals-Chiefs, Packers-Bills",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL Week 14 picks, Bengals-Chiefs, Packers-Bills",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-nfl-week-14-picks-bengals-chiefs-packers-bills/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "time": "11:29 AM",
-     "headline": "NFL picks against the spread, Week 14 2026: Expert ATS picks, best bets, predictions, player props for Dec. 13",
-     "summary": "The SportsLine experts have locked in their top Week 14 picks from this week's NFL schedule. See who they are backing and fading here",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL picks against the spread, Week 14 2026: Expert ATS picks, best bets, predictions, player props for Dec. 13",
-       "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-14-2026-expert-ats-picks-best-bets-predictions-player-props-for-dec-13/",
+       "title": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
+       "url": "https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/",
        "bias": 0
       }
      ]
