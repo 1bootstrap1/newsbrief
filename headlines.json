@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:58:32Z",
+ "generated_at": "2026-12-14T09:59:16Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -83,20 +83,6 @@
        "outlet": "The Guardian",
        "title": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
        "url": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "time": "4:41 AM",
-     "headline": "China, Japan and South Korea bring competing interests to G20",
-     "summary": "What will be on the agenda as the East Asian nations with a combined GDP of more than $28 trillion attend the summit.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "China, Japan and South Korea bring competing interests to G20",
-       "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -237,6 +223,20 @@
        "outlet": "NPR World",
        "title": "Former chief economist on key issues at the G20 summit",
        "url": "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "time": "4:03 AM",
+     "headline": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica Energy in a deal valued…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+       "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
        "bias": -1
       }
      ]
