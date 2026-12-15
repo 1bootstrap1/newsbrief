@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:37:30Z",
+ "generated_at": "2026-12-15T08:40:03Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -51,20 +51,6 @@
        "outlet": "NPR World",
        "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
        "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "time": "3:20 AM",
-     "headline": "Sudan’s army bombs RSF military headquarters in Nyala",
-     "summary": "This is a breaking news story.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Sudan’s army bombs RSF military headquarters in Nyala",
-       "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -219,6 +205,20 @@
        "outlet": "The Guardian",
        "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
        "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "time": "2:29 AM",
+     "headline": "Venezuelan political prisoners freed after mass pardon",
+     "summary": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Venezuelan political prisoners freed after mass pardon",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
        "bias": -1
       }
      ]
