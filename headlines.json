@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:00:21Z",
+ "generated_at": "2026-12-16T05:01:36Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,6 +15,34 @@
    "items": [
     {
      "date": "2026-12-15",
+     "time": "11:54 PM",
+     "headline": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+     "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "time": "11:49 PM",
+     "headline": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+     "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+       "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "time": "11:49 PM",
      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
@@ -24,6 +52,20 @@
        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "time": "11:44 PM",
+     "headline": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+     "summary": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+       "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -178,48 +220,6 @@
        "title": "Barcelona team bus attacked by Zaragoza fans",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "time": "9:09 PM",
-     "headline": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-     "summary": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "time": "9:07 PM",
-     "headline": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-     "summary": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-       "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "time": "8:58 PM",
-     "headline": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-     "summary": "Iran claims its armed forces have orders to break the U.S. blockade of ports in the Strait of Hormuz, and Mohsen Rezaei touted new aircraft technology.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
-       "url": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
-       "bias": 1
       }
      ]
     }
