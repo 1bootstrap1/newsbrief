@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:16:04Z",
+ "generated_at": "2026-12-16T20:17:29Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -527,6 +527,20 @@
     },
     {
      "date": "2026-12-16",
+     "time": "2:53 PM",
+     "headline": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
+     "summary": "Google will allow students to use its search tools without artificial intelligence features as part of a billion-dollar settlement with the Federal Trade Commission, the tech giant said Wednesday.",
+     "sources": [
+      {
+       "outlet": "NC Newsline",
+       "title": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
+       "url": "https://ncnewsline.com/2026/12/16/repub/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "time": "2:47 PM",
      "headline": "Hunter found dead a day after going missing in South Carolina",
      "summary": "Divers found the duck hunter’s body near the Charleston-Georgetown County line.",
@@ -661,20 +675,6 @@
        "outlet": "WSOC",
        "title": "Monte Moore, Athletics broadcasting legend, dies at 96",
        "url": "https://www.wsoctv.com/news/trending/monte-moore-athletics-broadcasting-legend-dies-96/46MZF5SNSFCEXMW3YCLXYPKCLY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "1:05 PM",
-     "headline": "Gaston County K-9 tracks down Charlotte shooting suspect after 2-story jump",
-     "summary": "K-9 Max and his handler, Cpl. Honeycutt, were waiting in the backyard, police said.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Gaston County K-9 tracks down Charlotte shooting suspect after 2-story jump",
-       "url": "https://www.wbtv.com/2026/12/16/gaston-county-k-9-tracks-down-charlotte-shooting-suspect-after-2-story-jump/",
        "bias": 0
       }
      ]
