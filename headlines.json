@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:12:36Z",
+ "generated_at": "2026-12-17T17:12:55Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,14 +15,14 @@
    "items": [
     {
      "date": "2026-12-17",
-     "time": "11:56 AM",
-     "headline": "House overrides Trump’s veto of Epstein bill – live",
-     "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US…",
+     "time": "12:02 PM",
+     "headline": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
+     "summary": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this US politics live – latest updates Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "House overrides Trump’s veto of Epstein bill – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+       "title": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
        "bias": -1
       },
       {
@@ -50,6 +50,20 @@
        "title": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
        "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:56 AM",
+     "headline": "House overrides Trump’s veto of Epstein bill – live",
+     "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "House overrides Trump’s veto of Epstein bill – live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+       "bias": -1
       }
      ]
     },
@@ -154,12 +168,12 @@
     {
      "date": "2026-12-17",
      "time": "11:38 AM",
-     "headline": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+     "headline": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+       "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
        "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
        "bias": -1
       }
@@ -218,20 +232,6 @@
        "title": "Bank of England leaves interest rates on hold at 4%",
        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "time": "11:18 AM",
-     "headline": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
-     "summary": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
-       "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-       "bias": 1
       }
      ]
     }
