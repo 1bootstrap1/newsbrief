@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:24:30Z",
+ "generated_at": "2026-12-17T17:12:36Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,218 +14,224 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-16",
-     "time": "6:56 AM",
-     "headline": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
-     "summary": "Officials say as many as 1,000 people could be at risk after eating hippo meat from carcasses tainted by naturally occurring anthrax.",
+     "date": "2026-12-17",
+     "time": "11:56 AM",
+     "headline": "House overrides Trump’s veto of Epstein bill – live",
+     "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US…",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
-       "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
+       "outlet": "The Guardian",
+       "title": "House overrides Trump’s veto of Epstein bill – live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+       "bias": -1
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "9:55 AM",
+     "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+     "summary": "Ukraine's leader Volodymyr Zelenskyy says President Trump's claim that he doesn't want a peace deal is \"nonsense,\" and he is ready to make a \"fair compromise.\"",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       },
       {
-       "outlet": "BBC News",
-       "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-       "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "Zelenskyy calls Trump claim Ukraine doesn't want peace \"nonsense\"",
+       "url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "9:14 PM",
-     "headline": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
-     "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma , who is the deputy chair of a…",
+     "date": "2026-12-17",
+     "time": "11:52 AM",
+     "headline": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+     "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
-       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+       "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+       "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "9:07 PM",
-     "headline": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-     "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "9:05 PM",
-     "headline": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-     "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:52 PM",
-     "headline": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-     "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-       "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:51 PM",
-     "headline": "Two catchy songs, one familiar tune and a $10m dispute",
-     "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Two catchy songs, one familiar tune and a $10m dispute",
-       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:48 PM",
-     "headline": "Security Council fails to break deadlock over next UN secretary-general",
-     "summary": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+     "date": "2026-12-17",
+     "time": "11:51 AM",
+     "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+     "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Security Council fails to break deadlock over next UN secretary-general",
-       "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+       "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+       "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "8:42 PM",
-     "headline": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-     "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-       "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:28 PM",
-     "headline": "Young Africans hired to play video games for Chinese players",
-     "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Young Africans hired to play video games for Chinese players",
-       "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:24 PM",
-     "headline": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-     "summary": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
+     "date": "2026-12-17",
+     "time": "11:50 AM",
+     "headline": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+     "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-       "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+       "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+       "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "8:11 PM",
-     "headline": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-     "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email , free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to…",
+     "date": "2026-12-17",
+     "time": "11:49 AM",
+     "headline": "Nigeria hit by nationwide blackout after power grid collapse",
+     "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Nigeria hit by nationwide blackout after power grid collapse",
+       "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:47 AM",
+     "headline": "Paul Ince charged with assaulting a police officer and motoring offences",
+     "summary": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "8:07 PM",
-     "headline": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
-     "summary": "Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge.",
+     "date": "2026-12-17",
+     "time": "11:43 AM",
+     "headline": "Landslide in Peru’s Andean region kills at least 13",
+     "summary": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Landslide in Peru’s Andean region kills at least 13",
+       "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:42 AM",
+     "headline": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+     "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:38 AM",
+     "headline": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+     "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+       "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:38 AM",
+     "headline": "Five countries to receive first ever payouts from UN climate fund",
+     "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Five countries to receive first ever payouts from UN climate fund",
+       "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:36 AM",
+     "headline": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+     "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:27 AM",
+     "headline": "Democrats vow to override Trump’s veto of Epstein files bill",
+     "summary": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:19 AM",
+     "headline": "Bank of England leaves interest rates on hold at 4%",
+     "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Bank of England leaves interest rates on hold at 4%",
+       "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:18 AM",
+     "headline": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+     "summary": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
-       "url": "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
+       "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+       "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
        "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:02 PM",
-     "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-     "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-       "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:00 PM",
-     "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "7:59 PM",
-     "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-     "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-       "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
       }
      ]
     }
@@ -236,235 +242,229 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-16",
-     "time": "6:50 PM",
-     "headline": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
-     "summary": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E. Jean Carroll, four states are suing some of the world's biggest tech companies over what they call their 'high-risk'…",
+     "date": "2026-12-17",
+     "time": "11:13 AM",
+     "headline": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+     "summary": "The House voted to override President Donald Trump’s veto of the Epstein Files Transparency Act II. The vote of 415-5 easily cleared the two-thirds majority required, sending the measure to the Senate. NBC News’ Gabe Gutierrez details what's next.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
-       "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR",
-       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:27 PM",
-     "headline": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-     "summary": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-       "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+       "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+       "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
        "bias": 0
       },
       {
        "outlet": "NBC News",
-       "title": "Supreme Court to take up E. Jean Carroll case",
-       "url": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+       "title": "House votes to override Trump’s veto on Epstein files bill",
+       "url": "https://www.nbcnews.com/video/house-votes-to-override-trump-s-veto-on-epstein-files-bill-275448389649",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "4:37 PM",
-     "headline": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
-     "summary": "Two air traffic controllers have been fired for leaving the tower at New York's LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
-       "url": "https://www.pbs.org/newshour/nation/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows",
-       "bias": 0
       },
-      {
-       "outlet": "ABC News",
-       "title": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-       "url": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "3:48 PM",
-     "headline": "AP report: New York attorney general is investigating Nvidia",
-     "summary": "New York’s attorney general has opened an investigation into Nvidia, the chipmaking giant under growing scrutiny over Jensen Huang’s extramarital relationships.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "AP report: New York attorney general is investigating Nvidia",
-       "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
-       "bias": 0
-      },
-      {
-       "outlet": "NBC News",
-       "title": "New York Attorney General Letitia James investigating Nvidia, source says",
-       "url": "https://www.nbcnews.com/business/business-news/new-york-attorney-general-letitia-james-investigating-nvidia-source-sa-rcna614967",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "9:04 PM",
-     "headline": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice",
-     "summary": "OpenAI has launched \"Skydive,\" a feature that allows premium ChatGPT users to operate their computers with just their voice, without a mouse or keyboard. Axios Chief Technology Correspondent Ina Fried joins CBS News to demonstrate how it works.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice",
-       "url": "https://www.cbsnews.com/video/new-openai-skydive-feature-lets-users-control-their-computers-with-just-their-voice/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "9:01 PM",
-     "headline": "9-year-old girl dies after being found inside school HVAC system",
-     "summary": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third-grader accessed the HVAC system.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "9-year-old girl dies after being found inside school HVAC system",
-       "url": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "8:48 PM",
-     "headline": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
-     "summary": "Amazon warns a bill backed by New York City Mayor Zohran Mamdani could cost 5,000 jobs and add a per-order fee as the City Council votes before Christmas.",
-     "sources": [
       {
        "outlet": "Fox News",
-       "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
-       "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas",
+       "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+       "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
        "bias": 1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "8:35 PM",
-     "headline": "Push to ban lawmakers and president from buying stocks stalls in Senate",
-     "summary": "WASHINGTON — The House overwhelmingly passed a bill last week banning members of Congress, the president, vice president and Supreme Court justices from buying individual stocks.",
+     "date": "2026-12-17",
+     "time": "12:05 PM",
+     "headline": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+     "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
      "sources": [
       {
-       "outlet": "NBC News",
-       "title": "Push to ban lawmakers and president from buying stocks stalls in Senate",
-       "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+       "outlet": "CBS News",
+       "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+       "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "8:13 PM",
-     "headline": "New Justin Timberlake documentary series sparks some backlash",
-     "summary": "Justin Timberlake is facing some backlash for comments made in his new documentary series on Apple TV. So far, the show has covered topics including his relationship with Britney Spears and the infamous 2004 Super Bowl wardrobe malfunction with Janet Jackson.",
+     "date": "2026-12-17",
+     "time": "12:07 PM",
+     "headline": "Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs",
+     "summary": "Adam Schiff blocked Jim Banks' push to fast-track \"Dalilah Law,\" a bill banning commercial driver's licenses for people in the country illegally.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs",
+       "url": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "12:06 PM",
+     "headline": "Slain woman identified over 50 years after her remains found",
+     "summary": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "New Justin Timberlake documentary series sparks some backlash",
-       "url": "https://www.cbsnews.com/video/new-justin-timberlake-documentary-series-sparks-some-backlash/",
+       "title": "Slain woman identified over 50 years after her remains found",
+       "url": "https://www.cbsnews.com/news/slain-woman-identified-half-century-remains-found-oil-worker-dna/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:59 PM",
-     "headline": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
-     "summary": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
+     "date": "2026-12-17",
+     "time": "11:48 AM",
+     "headline": "Warner tells Lutnick, \"I do not believe you at all\" in heated exchange at Senate hearing",
+     "summary": "Sen. Mark Warner, a Democrat from Virginia, pressed Commerce Secretary Howard Lutnick on his oversight of Nvidia and Megaspeed and the use of BIS agents in his personal security detail. Lutnick testified at a Senate Banking Committee hearing.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
-       "url": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/",
+       "title": "Warner tells Lutnick, \"I do not believe you at all\" in heated exchange at Senate hearing",
+       "url": "https://www.cbsnews.com/video/warner-tells-lutnick-do-not-believe-you-at-all-heated-exchange-senate-hearing/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:51 PM",
-     "headline": "A look back at the biggest health news of 2026",
-     "summary": "2026 brought major health-related news, from the U.S. losing its measles elimination status to the infamous Cyclospora outbreak tied to contaminated lettuce. CBS News medical correspondent Dr. Cèline Gounder takes a look back at the past year.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "A look back at the biggest health news of 2026",
-       "url": "https://www.cbsnews.com/video/a-look-back-at-the-biggest-health-news-of-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "7:43 PM",
-     "headline": "U.S. soldier accused of betting on Maduro capture testifies he didn't think his actions were illegal",
-     "summary": "The U.S. soldier accused of using classified information to bet on the capture of former Venezuelan President Nicolás Maduro has testified that he didn't know his actions were illegal. CBS News' Katrina Kaufman has more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "U.S. soldier accused of betting on Maduro capture testifies he didn't think his actions were illegal",
-       "url": "https://www.cbsnews.com/video/soldier-accused-in-maduro-capture-bet-case-testifies-he-didnt-know-it-was-illegal/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "7:37 PM",
-     "headline": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
-     "summary": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
+     "date": "2026-12-17",
+     "time": "11:40 AM",
+     "headline": "Khloé Kardashian’s brand ordered to pay $9M to employee with cancer who alleged wrongful termination",
+     "summary": "Good American, the clothing brand co-founded by Khloé Kardashian, was ordered to pay a former employee $9 million after she said she was wrongfully fired following a cancer diagnosis.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
-       "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+       "title": "Khloé Kardashian’s brand ordered to pay $9M to employee with cancer who alleged wrongful termination",
+       "url": "https://www.nbcnews.com/pop-culture/celebrity/khloe-kardashians-brand-pay-9-million-wrongful-termination-cancer-rcna615149",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:37 PM",
-     "headline": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-     "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+     "date": "2026-12-17",
+     "time": "11:34 AM",
+     "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+     "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:33 AM",
+     "headline": "Watch: Tillis presses Lutnick about export licenses for advance AI chips to China",
+     "summary": "GOP Sen. Thom Tillis pressed Commerce Secretary Howard Lutnick about export licenses for advanced AI chips to China. Lutnick testified before the Senate Banking Committee on Thursday.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-       "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+       "title": "Watch: Tillis presses Lutnick about export licenses for advance AI chips to China",
+       "url": "https://www.cbsnews.com/video/watch-tillis-presses-lutnick-about-export-licenses-for-advance-ai-chips-to-china/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:34 PM",
-     "headline": "North Carolina road rage incident caught on camera",
-     "summary": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle on the highway. Skyler Henry reports.",
+     "date": "2026-12-17",
+     "time": "11:21 AM",
+     "headline": "These at-home COVID-19 and flu tests are 40% off — stock up before you get sick",
+     "summary": "These COVID-19 and flu tests are 40% off. They detect COVID-19 within 15 minutes and come in a pack of four, so you can stock up before you need them.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "These at-home COVID-19 and flu tests are 40% off — stock up before you get sick",
+       "url": "https://www.nbcnews.com/select/shopping/ihealth-covid-flu-test-deal-of-the-day-2026-rcna615167",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:17 AM",
+     "headline": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
+     "summary": "Asheville, North Carolina, Mayor Kim Roney stood, but did not place her hand over her heart or recite the Pledge of Allegiance during a city council meeting.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
+       "url": "https://www.foxnews.com/politics/new-asheville-mayor-skips-pledge-allegiance-continuing-her-longstanding-practice",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:09 AM",
+     "headline": "Pilot of missing NH plane believed to have left country",
+     "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "North Carolina road rage incident caught on camera",
-       "url": "https://www.cbsnews.com/video/north-carolina-road-rage-incident-caught-on-camera/",
+       "title": "Pilot of missing NH plane believed to have left country",
+       "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:00 AM",
+     "headline": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+     "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+       "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:59 AM",
+     "headline": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+     "summary": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+       "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:54 AM",
+     "headline": "Watch: Lutnick and Reed accuse each other of being \"not nice\"",
+     "summary": "Howard Lutnick and Democratic Sen. Jack Reed get into a testy exchange during the commerce secretary's appearance before the Senate Banking Committee. Both accused each other of being \"not nice.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Watch: Lutnick and Reed accuse each other of being \"not nice\"",
+       "url": "https://www.cbsnews.com/video/watch-lutnick-and-reed-accuse-each-other-of-being-not-nice/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:53 AM",
+     "headline": "House overrides Trump's veto of bill to release more Epstein files",
+     "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "House overrides Trump's veto of bill to release more Epstein files",
+       "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
        "bias": 0
       }
      ]
@@ -476,212 +476,212 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-16",
-     "time": "9:17 PM",
-     "headline": "SBI investigates death of 39-year-old man released early from custody",
-     "summary": "The North Carolina State Bureau of Investigation is looking into the death of an inmate who was released from the Alexander County Detention Center hours before his sentence was scheduled to end.",
+     "date": "2026-12-17",
+     "time": "12:06 PM",
+     "headline": "Recall alert: 1.132M DeWalt circular saw blades recalled for puncture, laceration risk",
+     "summary": "Over 1.2 million DeWalt circular saw blades recalled due to injury risks. Contact Black & Decker for a full refund.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "SBI investigates death of 39-year-old man released early from custody",
-       "url": "https://www.wsoctv.com/news/local/sbi-investigates-death-39-year-old-man-released-early-custody/D5AWGGXQPVDLTANMETR4ZSJZAU/",
+       "title": "Recall alert: 1.132M DeWalt circular saw blades recalled for puncture, laceration risk",
+       "url": "https://www.wsoctv.com/news/trending/recall-alert-1132m-dewalt-circular-saw-blades-recalled-puncture-laceration-risk/SLLGW3US5BERDNWFCRC3NEJPAU/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:36 PM",
-     "headline": "School board commissions study to address Lancaster enrollment decline",
-     "summary": "The Lancaster County School District has lost 945 students since the previous school year, prompting education officials to evaluate potential school consolidation and boundary revisions.",
+     "date": "2026-12-17",
+     "time": "12:02 PM",
+     "headline": "Parents demand independent audit after mold found at Mooresville school",
+     "summary": "Parents at Coddle Creek Elementary School called for an independent audit and more transparency during a news conference Thursday morning, demanding more information about mold testing results and plans to recheck the school in the future.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "School board commissions study to address Lancaster enrollment decline",
-       "url": "https://www.wsoctv.com/news/local/school-board-commissions-study-address-lancaster-enrollment-decline/ZG7GQVBJBJADXCRBXTAZE4QHR4/",
+       "title": "Parents demand independent audit after mold found at Mooresville school",
+       "url": "https://www.wsoctv.com/news/local/parents-demand-independent-audit-after-mold-found-mooresville-school/2ZXMKVCBBBBYNMBTNF7HHZJ5D4/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:15 PM",
-     "headline": "York County ministry Tender Hearts helps people experiencing homelessness find stability",
-     "summary": "An unexpected expense may be all it takes to lose the stability you work so hard to build.",
+     "date": "2026-12-17",
+     "time": "11:54 AM",
+     "headline": "Duke Energy customers to see higher electric bills",
+     "summary": "Duke Energy customers will start paying more for electricity in January as new rate increases take effect.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Duke Energy customers to see higher electric bills",
+       "url": "https://www.wsoctv.com/news/local/duke-energy-customers-see-higher-electric-bills/DLFGUPYDFBBTVFSLNF5723E5PM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:42 AM",
+     "headline": "Teen couple says they were denied entry to high school dance because of attire",
+     "summary": "An Ohio student says he was denied entry to Portsmouth West High School’s Mistletoe Dance because his jeans and flannel shirt were not formal enough.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "York County ministry Tender Hearts helps people experiencing homelessness find stability",
-       "url": "https://www.wbtv.com/2026/12/17/york-county-ministry-tender-hearts-helps-people-experiencing-homelessness-find-stability/",
+       "title": "Teen couple says they were denied entry to high school dance because of attire",
+       "url": "https://www.wbtv.com/2026/12/17/teen-couple-says-they-were-denied-entry-high-school-dance-because-attire/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:47 PM",
-     "headline": "‘Our backs are up against the wall:’ Charlotte City Council still concerned about lack of plans for Military World Games",
-     "summary": "Charlotte won the bid for the games to become the first ever U.S. host city for the event.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Our backs are up against the wall:’ Charlotte City Council still concerned about lack of plans for Military World Games",
-       "url": "https://www.wbtv.com/2026/12/16/our-backs-are-up-against-wall-charlotte-city-council-still-concerned-about-lack-concrete-plans-military-world-games/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:43 PM",
-     "headline": "Channel 9 celebrates 30 years of Dave Faherty covering the Carolinas",
-     "summary": "From mountain snow to wildfires, the Hornets to Hickory, and all of the stories in between, Channel 9’s Dave Faherty has been with you for every step, and Wednesday marks 30 years since he joined WSOC.",
+     "date": "2026-12-17",
+     "time": "11:38 AM",
+     "headline": "Lake Superior shipwreck from 1880 found intact",
+     "summary": "“It’s pretty exciting to see this little schooner that sank in 1880, totally intact, still with paint on it,\" the Great Lakes Shipwreck Historical Society's director of marine operations said.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Channel 9 celebrates 30 years of Dave Faherty covering the Carolinas",
-       "url": "https://www.wsoctv.com/news/local/channel-9-celebrates-30-years-dave-faherty-covering-carolinas/JSMGRYIVVNBYLGSJVQA7BEJZMQ/",
+       "title": "Lake Superior shipwreck from 1880 found intact",
+       "url": "https://www.wsoctv.com/news/trending/lake-superior-shipwreck-1880-found-intact/52MXN7S6CFE4HAXZORKKOLOETQ/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:42 PM",
-     "headline": "Man charged in Correspondents’ Dinner case pleads not guilty",
-     "summary": "Cole Thomas Allen pleaded not guilty Wednesday in federal court to all charges against him, including attempting to assassinate the president. Allen could face life in prison if convicted.",
+     "date": "2026-12-17",
+     "time": "11:22 AM",
+     "headline": "What the social media trend ‘deinfluencing’ means",
+     "summary": "NerdWallet found more than 8 in 10 Americans say influencers have talked them into buying something at least once a year. Kim Palmer explains deinfluencing.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Man charged in Correspondents’ Dinner case pleads not guilty",
-       "url": "https://www.wbtv.com/2026/12/16/man-charged-correspondents-dinner-case-pleads-not-guilty/",
+       "title": "What the social media trend ‘deinfluencing’ means",
+       "url": "https://www.wbtv.com/2026/12/17/what-social-media-trend-deinfluencing-means/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:27 PM",
-     "headline": "Salvation Army brings Christmas joy to nearly 4,000 Charlotte-area children",
-     "summary": "Thousands of children across the Charlotte area will have presents under the Christmas tree this year, thanks to the generosity of the community and the Salvation Army of Greater Charlotte.",
+     "date": "2026-12-17",
+     "time": "11:03 AM",
+     "headline": "Rowan County man charged in massive drug bust involving thousands of grams of fentanyl",
+     "summary": "A Rowan County man was arrested in a major drug trafficking bust after detectives discovered thousands of grams of illegal narcotics and stolen firearms.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Salvation Army brings Christmas joy to nearly 4,000 Charlotte-area children",
-       "url": "https://www.wsoctv.com/news/local/salvation-army-brings-christmas-joy-nearly-4000-charlotte-area-children/XTBCGMPUMBEI3NHXZDKZCUIOVA/",
+       "title": "Rowan County man charged in massive drug bust involving thousands of grams of fentanyl",
+       "url": "https://www.wsoctv.com/news/local/rowan-county-man-charged-massive-drug-bust-involving-thousands-grams-fentanyl/CG6NA26HEFGXHHYDMWDGM2RACY/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:26 PM",
-     "headline": "Woman, 71, severely burned by older son who is believed to have died in ‘chaotic’ scene",
-     "summary": "Louisiana authorities say a woman has been hospitalized after being seriously burned by her older son in a domestic situation.",
+     "date": "2026-12-17",
+     "time": "10:50 AM",
+     "headline": "House votes overwhelmingly to override Trump’s veto of Epstein bill (live updates)",
+     "summary": "Donald Trump vetoed the Epstein Transparency Act II minutes before it became law, despite bipartisan support.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "House votes overwhelmingly to override Trump’s veto of Epstein bill (live updates)",
+       "url": "https://www.wsoctv.com/news/trending/trump-vetoes-epstein-bill-minutes-before-deadline/KKJCDHNWDJCABB4MPGU65BM2RU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:49 AM",
+     "headline": "What a shot: Rory McIlroy nearly aces hole with putter at Golf Channel Games",
+     "summary": "The six-time majors champion nearly aced a 150-yard shot with a putter during the closest-to-the-pin competition.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "What a shot: Rory McIlroy nearly aces hole with putter at Golf Channel Games",
+       "url": "https://www.wsoctv.com/news/trending/what-shot-rory-mcilroy-nearly-aces-hole-with-putter-golf-channel-games/U4KM6R35BVE5ND4KUIEBPEJTBM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "10:39 AM",
+     "headline": "Noah Kahan, Olivia Rodrigo among musicians in support of act looking to limit ticket resale prices",
+     "summary": "More than 250 music artists have shown their support for an act proposed by Massachusetts Gov. Maura Healey that would keep tickets from being resold at prices that fans can’t afford.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Woman, 71, severely burned by older son who is believed to have died in ‘chaotic’ scene",
-       "url": "https://www.wbtv.com/2026/12/16/woman-71-severely-burned-by-older-son-who-is-believed-have-died-chaotic-scene/",
+       "title": "Noah Kahan, Olivia Rodrigo among musicians in support of act looking to limit ticket resale prices",
+       "url": "https://www.wbtv.com/2026/12/17/c/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:13 PM",
-     "headline": "Suspects, victims identified in West Ashley shopping center shooting",
-     "summary": "Two men who were shot and killed at a West Ashley shopping center on Tuesday have been identified.",
+     "date": "2026-12-17",
+     "time": "10:24 AM",
+     "headline": "Teen who suffered third-degree burns by microwaved NeeDoh toy warns others about social media trend",
+     "summary": "Alabama teen warns after being burned when microwaving a NeeDoh squishy toy. Learn why heating squishy toys is dangerous and what parents should do.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Suspects, victims identified in West Ashley shopping center shooting",
-       "url": "https://www.wbtv.com/2026/12/15/shooting-reported-west-ashley-shopping-center/",
+       "title": "Teen who suffered third-degree burns by microwaved NeeDoh toy warns others about social media trend",
+       "url": "https://www.wbtv.com/2026/07/08/teen-who-suffered-third-degree-burns-by-microwaved-needoh-toy-warns-others-about-social-media-trend/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:11 PM",
-     "headline": "Main Street Carolina: Kindness keeps Christmas spirit alive year-round in Rock Hill",
-     "summary": "In downtown Rock Hill, Christmas isn’t just another day on the calendar. Some local business owners told Channel 9’s Tina Terry the spirit of Christmas is a year-round experience.",
+     "date": "2026-12-17",
+     "time": "10:14 AM",
+     "headline": "Head-on crash shuts down Highway 16 near Conover",
+     "summary": "Highway 16 North of Conover in Catawba County is shut down in both directions on Thursday morning following a head-on crash involving life-threatening injuries.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Main Street Carolina: Kindness keeps Christmas spirit alive year-round in Rock Hill",
-       "url": "https://www.wsoctv.com/news/local/main-street-carolina-kindness-keeps-christmas-spirit-alive-year-round-rock-hill/XGXTTUALPFHGBDLOOVTQZ52XJI/",
+       "title": "Head-on crash shuts down Highway 16 near Conover",
+       "url": "https://www.wsoctv.com/news/local/head-on-crash-shuts-down-highway-16-near-conover/RS3ZGMUQ65APDBM33AQHS5WKJE/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:04 PM",
-     "headline": "Wife seeks specialized cancer treatment for Concord firefighter battling stage 4 cancer",
-     "summary": "The wife of a Concord firefighter battling an aggressive form of stage 4 cancer is doing everything she can to get him specialized treatment at MD Anderson Cancer Center in Houston.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Wife seeks specialized cancer treatment for Concord firefighter battling stage 4 cancer",
-       "url": "https://www.wsoctv.com/news/local/wife-seeks-specialized-cancer-treatment-concord-firefighter-battling-stage-4-cancer/G23Y5TF4UZAVNG73ZDDPPW3VKQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:59 PM",
-     "headline": "Developing storm system could disrupt holiday travel",
-     "summary": "A developing storm system during Christmas week could create travel issues across the country.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Developing storm system could disrupt holiday travel",
-       "url": "https://www.wsoctv.com/news/local/developing-storm-system-could-disrupt-holiday-travel/S53OOGAYKBDBTMOWCWXZYK5GDU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:43 PM",
-     "headline": "Mom accused of killing 7-month-old daughter found dead in car seat, police say",
-     "summary": "A Mississippi mother is accused of killing her 7-month-old daughter, authorities said.",
+     "date": "2026-12-17",
+     "time": "10:13 AM",
+     "headline": "Morning 3: Hunter found dead a day after going missing in South Carolina -- and other news",
+     "summary": "Here are the top stories for the morning of Dec. 17, 2026",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Mom accused of killing 7-month-old daughter found dead in car seat, police say",
-       "url": "https://www.wbtv.com/2026/12/16/mom-accused-killing-7-month-old-daughter-found-dead-car-seat-police-say/",
+       "title": "Morning 3: Hunter found dead a day after going missing in South Carolina -- and other news",
+       "url": "https://www.wbtv.com/2026/12/17/morning-3-hunter-found-dead-day-after-going-missing-south-carolina-other-news/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "5:40 PM",
-     "headline": "30 firefighters bring north Charlotte structure fire under control",
-     "summary": "Thirty firefighters brought a structure fire under control in 27 minutes in Charlotte.",
+     "date": "2026-12-17",
+     "time": "10:07 AM",
+     "headline": "Hip-hop record executive Wack 100 arrested on terroristic threats charge",
+     "summary": "Online court records in DeKalb County indicate that Wack 100, whose legal name is Cash McElroy Jones, was arrested on Dec. 6.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "30 firefighters bring north Charlotte structure fire under control",
-       "url": "https://www.wsoctv.com/news/local/30-firefighters-battle-charlotte-house-fire/V5Z4FIZ5SNENPO4JG7YATOFKQM/",
+       "title": "Hip-hop record executive Wack 100 arrested on terroristic threats charge",
+       "url": "https://www.wsoctv.com/news/trending/hip-hop-record-executive-wack-100-arrested-terroristic-threats-charge/DGDGXJV52RB4VIQZUMTWMVFLXY/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "5:36 PM",
-     "headline": "Canned fruit sold at Walmart recalled over potential lead contamination",
-     "summary": "Select canned fruit sold at Walmart and Food Lion is being recalled over potential contamination with heavy metals, including lead.",
+     "date": "2026-12-17",
+     "time": "9:42 AM",
+     "headline": "Davidson weighs becoming final stop on Charlotte's planned Red Line commuter rail",
+     "summary": "Davidson town leaders say they have not decided whether the town should become the final stop on Charlotte's planned Red Line commuter rail.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Canned fruit sold at Walmart recalled over potential lead contamination",
-       "url": "https://www.wbtv.com/2026/12/16/canned-fruit-sold-walmart-recalled-over-potential-lead-contamination/",
-       "bias": 0
+       "outlet": "WFAE",
+       "title": "Davidson weighs becoming final stop on Charlotte's planned Red Line commuter rail",
+       "url": "https://www.wfae.org/politics/2026-12-17/davidson-weighs-becoming-final-stop-on-charlottes-planned-red-line-commuter-rail",
+       "bias": -1
       }
      ]
     }
@@ -692,211 +692,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-16",
-     "time": "8:30 PM",
-     "headline": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
-     "summary": "The Minnesota Timberwolves host the Los Angeles Lakers on Wednesday, and we're going over the top prices on the prediction markets at Polymarket",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
-       "url": "https://www.cbssports.com/prediction/news/lakers-vs-timberwolves-prediction-odds-nba-picks-use-the-polymarket-promo-code-cbssports-get-a-25-bonus/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "7:37 PM",
-     "headline": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-     "summary": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "7:20 PM",
-     "headline": "Why Arsenal & Man City enter play-offs without fear",
-     "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+     "date": "2026-12-17",
+     "time": "11:58 AM",
+     "headline": "Bunting wins scrappy affair to reach round two",
+     "summary": "Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Why Arsenal & Man City enter play-offs without fear",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+       "title": "Bunting wins scrappy affair to reach round two",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "7:04 PM",
-     "headline": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
+     "date": "2026-12-17",
+     "time": "11:47 AM",
+     "headline": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+     "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-week-15-nfl-thursday-night-football-picks-tnf-bets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:43 AM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-49ers-vs-chargers-thursday-night-football-picks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:43 AM",
+     "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
+     "summary": "SportsLine's model reveals its Week 15 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineup-picks-advice-week-15-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:33 AM",
+     "headline": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
+     "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:29 AM",
+     "headline": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17",
+     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17",
+       "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-17/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:29 AM",
+     "headline": "World Darts Championship schedule and results",
+     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "World Darts Championship schedule and results",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:29 AM",
+     "headline": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+     "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:22 AM",
+     "headline": "High stakes for 'different animal' Cacace in Ball title bout",
+     "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, yet neither Anthony Cacace or Nick Ball are focussing on anything but their title bout in Belfast.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "High stakes for 'different animal' Cacace in Ball title bout",
+       "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:22 AM",
+     "headline": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+     "summary": "After a string of impressive performances, Sanders is changing perceptions around the league and potentially altering Cleveland's plans at quarterback",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+       "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:20 AM",
+     "headline": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
+     "summary": "SportsLine's team of Vegas experts and its proven model and experts to get you ready for Week 15 NFL betting",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
+       "url": "https://www.cbssports.com/betting/news/nfl-betting-guide-props-spreads-parlay-dfs-fantasy-picks-week-15-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:10 AM",
+     "headline": "Dribble Handoff: LSU, Indiana, TCU, among college basketball's top surprise teams for 2026-27",
+     "summary": "Six weeks into the season, our writers break down the overachieving programs turning heads with undefeated starts and statement wins",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Dribble Handoff: LSU, Indiana, TCU, among college basketball's top surprise teams for 2026-27",
+       "url": "https://www.cbssports.com/college-basketball/news/surprise-teams-lsu-indiana-tcu-utah-state-oregon-state/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "time": "11:03 AM",
+     "headline": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
      "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
+       "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
        "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:56 PM",
-     "headline": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-     "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-       "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:32 PM",
-     "headline": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
-     "summary": "Here's how the Women's Champions League teams rank after Matchday 6 as we look ahead to the knockout phase",
+     "date": "2026-12-17",
+     "time": "11:00 AM",
+     "headline": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
+     "summary": "Emma Hayes has named a roster of 26 NWSL players for the unofficial international window",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
-       "url": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4/",
+       "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
+       "url": "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-16",
-     "time": "6:30 PM",
-     "headline": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
-     "summary": "SportsLine's model reveals its college basketball picks for Memphis vs. No. 2 Texas matchup on Wednesday",
+     "date": "2026-12-17",
+     "time": "10:59 AM",
+     "headline": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
+     "summary": "Here's what's going on around the league on Thursday, Dec. 17",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
-       "url": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:24 PM",
-     "headline": "Man Utd target Schlotterbeck move - Thursday's gossip",
-     "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:22 PM",
-     "headline": "Solid start for Humphries as flu-hit Barney beats Hayter",
-     "summary": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a suffers shock exit.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:12 PM",
-     "headline": "All you need to know about World Darts Championship",
-     "summary": "All the tournament details for the 2027 World Darts Championship at London's Alexandra Palace.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "All you need to know about World Darts Championship",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:09 PM",
-     "headline": "Fresno State vs. South Alabama odds, prediction, time: 2026 San Juan Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in its best bets for TransPerfect San Juan Bowl 2026 featuring South Alabama vs. Fresno State on CBS Sports Network",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fresno State vs. South Alabama odds, prediction, time: 2026 San Juan Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/fresno-state-south-alabama-odds-prediction-game-time-2026-san-juan-bowl-picks-best-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:04 PM",
-     "headline": "Fantasy football Start 'Em, Sit 'Em WR in Week 15: Ladd McConkey keeps good times rolling after OC change",
-     "summary": "Malik Nabers is back as a solid WR2 option against a vulnerable Browns secondary after proving he can produce through a finger injury against Seattle",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fantasy football Start 'Em, Sit 'Em WR in Week 15: Ladd McConkey keeps good times rolling after OC change",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-start-em-sit-em-wr-in-week-15-ladd-mcconkey-keeps-good-times-rolling-after-oc-change/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "6:03 PM",
-     "headline": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-     "summary": "After a meeting today, the College Football Playoff is siding with the NCAA on Castellanos' eligibility case",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-       "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:52 PM",
-     "headline": "Hearn considering offers for Matchroom Sport",
-     "summary": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Hearn considering offers for Matchroom Sport",
-       "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:50 PM",
-     "headline": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
-     "summary": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
-       "url": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
+       "title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
+       "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/",
        "bias": 0
       }
      ]
