@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:21:10Z",
+ "generated_at": "2026-12-17T02:24:30Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -477,6 +477,20 @@
    "items": [
     {
      "date": "2026-12-16",
+     "time": "9:17 PM",
+     "headline": "SBI investigates death of 39-year-old man released early from custody",
+     "summary": "The North Carolina State Bureau of Investigation is looking into the death of an inmate who was released from the Alexander County Detention Center hours before his sentence was scheduled to end.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "SBI investigates death of 39-year-old man released early from custody",
+       "url": "https://www.wsoctv.com/news/local/sbi-investigates-death-39-year-old-man-released-early-custody/D5AWGGXQPVDLTANMETR4ZSJZAU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "time": "7:36 PM",
      "headline": "School board commissions study to address Lancaster enrollment decline",
      "summary": "The Lancaster County School District has lost 945 students since the previous school year, prompting education officials to evaluate potential school consolidation and boundary revisions.",
@@ -667,20 +681,6 @@
        "outlet": "WBTV",
        "title": "Canned fruit sold at Walmart recalled over potential lead contamination",
        "url": "https://www.wbtv.com/2026/12/16/canned-fruit-sold-walmart-recalled-over-potential-lead-contamination/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "time": "5:32 PM",
-     "headline": "Former Kannapolis police officer charged with unauthorized computer access",
-     "summary": "A former Kannapolis police officer was arrested Tuesday following a State Bureau of Investigation case into his use of a criminal justice computer system.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Former Kannapolis police officer charged with unauthorized computer access",
-       "url": "https://www.wsoctv.com/news/local/former-kannapolis-police-officer-charged-with-unauthorized-computer-access/7MFUQMK5FFDU5MIQCJI2OKK3ZM/",
        "bias": 0
       }
      ]
