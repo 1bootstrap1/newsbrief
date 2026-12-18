@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:45:36Z",
+ "generated_at": "2026-12-18T16:46:39Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -30,12 +30,6 @@
        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      },
-      {
-       "outlet": "Al Jazeera",
-       "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-       "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -50,6 +44,34 @@
        "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
        "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "11:35 AM",
+     "headline": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+     "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "11:34 AM",
+     "headline": "UK mosques warned to stay vigilant after bomb threats: What we know",
+     "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+       "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -106,6 +128,20 @@
        "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
        "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "11:17 AM",
+     "headline": "Russian strike sets wooden Ukrainian church ablaze",
+     "summary": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Russian strike sets wooden Ukrainian church ablaze",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -192,48 +228,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:46 AM",
-     "headline": "Roger becomes first chimp to get pacemaker, sanctuary says",
-     "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-       "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:38 AM",
-     "headline": "Argentine lawmaker tears UK flag during Falklands debate",
-     "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Argentine lawmaker tears UK flag during Falklands debate",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:33 AM",
-     "headline": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-     "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-       "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -241,6 +235,26 @@
    "id": "national",
    "name": "Regional & National",
    "items": [
+    {
+     "date": "2026-12-18",
+     "time": "11:34 AM",
+     "headline": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+     "summary": "The Senate on Friday overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of the big Republican tax bill…",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
+       "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+       "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-18",
      "time": "10:59 AM",
@@ -472,20 +486,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:14 AM",
-     "headline": "Jon Batiste calls new music \"a love letter to the piano\"",
-     "summary": "Jon Batiste released three Grammy-nominated albums in 2026. He joins \"CBS Mornings\" to share his love of music.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Jon Batiste calls new music \"a love letter to the piano\"",
-       "url": "https://www.cbsnews.com/video/jon-batiste-calls-new-music-a-love-letter-to-the-piano/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -711,48 +711,6 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "11:43 AM",
-     "headline": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
-     "summary": "Kansas and Bill Self make their CBS Sports Classic debut on Saturday in Madison Square Garden. The Jayhawks are No. 11 in Friday's Top 25 & 1 rankings",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
-       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-cbs-sports-classic-kansas-kentucky-north-carolina/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:41 AM",
-     "headline": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
-     "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:40 AM",
-     "headline": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
-     "summary": "Viewers have a tremendous weekend of college football ahead of them",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
      "time": "11:40 AM",
      "headline": "Football regulator opens investigation into Hull City",
      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
@@ -761,20 +719,6 @@
        "outlet": "BBC Sport",
        "title": "Football regulator opens investigation into Hull City",
        "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:40 AM",
-     "headline": "USMNT to hire Roberto Martinez as head coach to replace Mauricio Pochettino, per reports",
-     "summary": "The former Belgium and Portugal coach will be tasked with overseeing the Stars and Stripes' youth movement",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "USMNT to hire Roberto Martinez as head coach to replace Mauricio Pochettino, per reports",
-       "url": "https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
        "bias": 0
       }
      ]
@@ -915,6 +859,62 @@
        "outlet": "CBS Sports",
        "title": "Can a dignified December absolve Mark Pope and Kentucky basketball of nightmare November?",
        "url": "https://www.cbssports.com/college-basketball/news/mark-pope-hot-seat-kentucky-basketball/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "11:05 AM",
+     "headline": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+     "summary": "We're just under two months from the deadline, but the trade market is already heating up",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+       "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "10:57 AM",
+     "headline": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
+     "summary": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch the AFC South",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
+       "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "10:51 AM",
+     "headline": "2027 NBA Mock Draft: Illinois phenom Quentin Coleman jumps to No. 2, Caleb Holt solidly in top 3 range",
+     "summary": "Kansas star Tyran Stokes still holds down the top spot, but NIL uncertainty and revamped lottery odds make this draft class tricky to project",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2027 NBA Mock Draft: Illinois phenom Quentin Coleman jumps to No. 2, Caleb Holt solidly in top 3 range",
+       "url": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "10:50 AM",
+     "headline": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Week 15 Saturday NFL slate",
+     "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Saturday's NFL games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Week 15 Saturday NFL slate",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-week-15-saturday-nfl-slate/",
        "bias": 0
       }
      ]
