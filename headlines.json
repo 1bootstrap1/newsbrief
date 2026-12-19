@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:14:59Z",
+ "generated_at": "2026-12-19T01:17:02Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -70,6 +70,20 @@
        "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
        "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:52 PM",
+     "headline": "Trump threatens to pull US troops in meeting with South Korean leader",
+     "summary": "",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -226,20 +240,6 @@
        "bias": -1
       }
      ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "6:54 PM",
-     "headline": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-     "summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-       "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -329,6 +329,26 @@
     },
     {
      "date": "2026-12-18",
+     "time": "5:43 PM",
+     "headline": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
+     "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
+       "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+       "url": "https://abcnews.com/US/wireStory/arkansas-supreme-court-suspends-chief-justice-amid-fallout-139020980",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "time": "4:17 PM",
      "headline": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
      "summary": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
@@ -364,6 +384,34 @@
        "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
        "url": "https://abcnews.com/US/wireStory/vote-drawdown-50-year-peacekeeping-force-lebanon-139029136",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "8:10 PM",
+     "headline": "Appeals court tosses Richard Allen's convictions in Delphi murders case",
+     "summary": "A court has overturned Richard Allen's convictions for the 2017 murders of teen girls Libby German and Abby Williams in Delphi, Indiana. Jason Allen reports.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Appeals court tosses Richard Allen's convictions in Delphi murders case",
+       "url": "https://www.cbsnews.com/video/appeals-court-tosses-richard-allens-convictions-in-delphi-murders-case/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "8:06 PM",
+     "headline": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+     "summary": "President Trump appeared to take on the role of mediator-in-chief Friday as he tried to settle a public spat over the Nvidia scandal between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick. Weijia Jiang reports.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
+       "url": "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
+       "bias": 0
       }
      ]
     },
@@ -447,48 +495,6 @@
        "outlet": "PBS NewsHour",
        "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
        "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "7:08 PM",
-     "headline": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
-     "summary": "A federal judge has ruled that President Trump's plan to hold people who were detained on immigration charges at Guantanamo Bay is illegal. The administration has been converting the infamous naval base in Cuba into a holding site for people picked up by ICE.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
-       "url": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "7:07 PM",
-     "headline": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-     "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children's development during conversations.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-       "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "6:55 PM",
-     "headline": "What happened in federal court as Luigi Mangione was sentenced",
-     "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "What happened in federal court as Luigi Mangione was sentenced",
-       "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
        "bias": 0
       }
      ]
