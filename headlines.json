@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:53:00Z",
+ "generated_at": "2026-12-19T15:54:34Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -50,20 +50,6 @@
        "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
        "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:45 AM",
-     "headline": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-     "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-       "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -231,6 +217,20 @@
        "outlet": "Al Jazeera",
        "title": "Mahjong revival: Why young Americans are trading phones for tiles",
        "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "9:07 AM",
+     "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+     "summary": "",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -687,7 +687,7 @@
    "items": [
     {
      "date": "2026-12-19",
-     "time": "10:44 AM",
+     "time": "10:53 AM",
      "headline": "Emotional Root leads England before Ackerman ton",
      "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
      "sources": [
