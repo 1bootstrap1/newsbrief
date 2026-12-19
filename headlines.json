@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:46:39Z",
+ "generated_at": "2026-12-19T01:14:59Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,173 +15,87 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "10:16 AM",
-     "headline": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-     "summary": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
+     "time": "7:43 PM",
+     "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+     "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-       "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+       "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+       "bias": -1
       },
+      {
+       "outlet": "BBC News",
+       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+       "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:22 PM",
+     "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "4:45 PM",
+     "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "summary": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
+     "sources": [
       {
        "outlet": "BBC News",
        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 AM",
-     "headline": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-     "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-     "sources": [
+      },
       {
        "outlet": "CBS News",
-       "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-       "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+       "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+       "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:35 AM",
-     "headline": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-     "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:34 AM",
-     "headline": "UK mosques warned to stay vigilant after bomb threats: What we know",
-     "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-       "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:32 AM",
-     "headline": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-     "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to…",
+     "time": "7:42 PM",
+     "headline": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+     "summary": "US defense secretary also took shots at trans rights and called university education ‘a scam’ Pete Hegseth has made a fresh addition to his already expansive repertoire of bizarre statements with an eccentric speech in which he boiled his worldview down to…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-       "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+       "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+       "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:28 AM",
-     "headline": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
-     "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords.",
+     "time": "7:38 PM",
+     "headline": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+     "summary": "President claims he is ‘taking the heat for something that they would have liked to have done’ one day after 255 Republican lawmakers voted to override his veto Sign up for the Breaking News US email Further to my last post, the House ethics committee said it…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
-       "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:25 AM",
-     "headline": "We have never seen this many cyber-attacks. This is why they're happening",
-     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "We have never seen this many cyber-attacks. This is why they're happening",
-       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:24 AM",
-     "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-     "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-       "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:17 AM",
-     "headline": "Russian strike sets wooden Ukrainian church ablaze",
-     "summary": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Russian strike sets wooden Ukrainian church ablaze",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:16 AM",
-     "headline": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-     "summary": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder conviction and ordered a new trial for a man in an infamous case in the state who…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-       "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:07 AM",
-     "headline": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-     "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Business live – latest updates Traffic on UK roads expected to peak on Friday as Christmas getaway begins Britons are expected to splash out a…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-       "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:06 AM",
-     "headline": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-     "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+       "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
        "bias": -1
       }
@@ -189,43 +103,141 @@
     },
     {
      "date": "2026-12-18",
-     "time": "11:00 AM",
-     "headline": "Vinted investigates fraudulent ad that directed app users to scam website",
-     "summary": "Users complain of having personal information harvested through link that appeared to be authorised by the platform Vinted has launched an investigation after a fraudulent advert appeared on its app, directing users to a website designed to harvest their…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Vinted investigates fraudulent ad that directed app users to scam website",
-       "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:58 AM",
-     "headline": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
-     "summary": "No monarch has stymied Lords reform since Bill of Rights in 1688, but the king still has reason to feel undermined UK politics live – latest updates King Charles’s initial response to Andy Burnham’s plan to replace the House of Lords with a senate chamber was…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
-       "url": "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:51 AM",
-     "headline": "German states back commission to assess possible ban on far-right AfD",
-     "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+     "time": "7:33 PM",
+     "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+     "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "German states back commission to assess possible ban on far-right AfD",
-       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:28 PM",
+     "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+     "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:16 PM",
+     "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:16 PM",
+     "headline": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+     "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:12 PM",
+     "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:05 PM",
+     "headline": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+     "summary": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into a Manhattan federal courtroom Friday morning, the proceeding…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+       "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:01 PM",
+     "headline": "A little boy's thank you letter takes this Indian film to Oscars",
+     "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "A little boy's thank you letter takes this Indian film to Oscars",
+       "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:00 PM",
+     "headline": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "summary": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:55 PM",
+     "headline": "Canada’s commitment to international law stops at Palestine",
+     "summary": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Canada’s commitment to international law stops at Palestine",
+       "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:54 PM",
+     "headline": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+     "summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+       "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+       "bias": -1
       }
      ]
     }
@@ -237,252 +249,246 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "11:34 AM",
-     "headline": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-     "summary": "The Senate on Friday overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of the big Republican tax bill…",
+     "time": "8:05 PM",
+     "headline": "Somali refugees without permanent residence can be deported, Rubio determines",
+     "summary": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
      "sources": [
       {
        "outlet": "ABC News",
-       "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
-       "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505",
+       "title": "Rubio determines Somali refugees without permanent residence can be deported",
+       "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
        "bias": -1
       },
       {
        "outlet": "PBS NewsHour",
-       "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
-       "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+       "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+       "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:59 AM",
-     "headline": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
-     "summary": "Luigi Mangione is set to be sentenced by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York City street in December 2024.",
+     "time": "8:00 PM",
+     "headline": "Luigi Mangione sentenced to 35 years on federal charges in Brian Thompson killing",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
+       "title": "Luigi Mangione sentenced to 35 years on federal charges in Brian Thompson killing",
+       "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-on-federal-charges-in-brian-thompson-killing/",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
+       "url": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:54 PM",
+     "headline": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+     "summary": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure her…",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
        "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
        "bias": 0
       },
       {
+       "outlet": "PBS NewsHour",
+       "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:53 PM",
+     "headline": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+     "summary": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but acquitted on four other charges.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+       "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+       "bias": 0
+      },
+      {
        "outlet": "NBC News",
-       "title": "Luigi Mangione to Be Sentenced for Killing UnitedHealthcare CEO",
-       "url": "https://www.today.com/video/luigi-mangione-to-be-sentenced-for-killing-unitedhealthcare-ceo-275511877604",
+       "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+       "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:33 AM",
-     "headline": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-     "summary": "The House Ethics Committee has referred Republican congressman Cory Mills of Florida to the Justice Department over what it says are potential crimes related to more than $450,000 in cash he has received from an unknown source during his time in Congress",
+     "time": "4:17 PM",
+     "headline": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+     "summary": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-       "url": "https://www.pbs.org/newshour/politics/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450000-in-cash-deposits",
+       "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+       "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
        "bias": 0
       },
       {
        "outlet": "ABC News",
-       "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-       "url": "https://abcnews.com/US/wireStory/house-ethics-committee-refers-cory-mills-criminal-probe-139037745",
+       "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of new Congress",
+       "url": "https://abcnews.com/US/wireStory/house-democratic-leader-jeffries-unveils-agenda-100-hours-139046269",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "7:48 AM",
-     "headline": "Elizabeth Holmes seeks prison release, alleging suppressed data",
-     "summary": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
+     "time": "2:51 PM",
+     "headline": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+     "summary": "The resolution enables the peacekeeping force, known as the U.N. Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin Dec. 31.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Elizabeth Holmes seeks prison release, alleging suppressed data",
-       "url": "https://www.cbsnews.com/news/elizabeth-holmes-seeks-prison-release-alleges-suppressed-data/",
+       "outlet": "PBS NewsHour",
+       "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+       "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
        "bias": 0
       },
       {
-       "outlet": "NBC News",
-       "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
-       "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+       "outlet": "ABC News",
+       "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+       "url": "https://abcnews.com/US/wireStory/vote-drawdown-50-year-peacekeeping-force-lebanon-139029136",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "7:24 AM",
-     "headline": "Senate and House Override Trump’s Veto of Epstein Files Bill",
-     "summary": "The Republican-led House and Senate voted Thursday to override President Donald Trump’s veto of the Epstein Files bill, with the measure now officially a law. The scale of the rebuke stands out as the largest override of a presidential veto in generations.",
+     "time": "8:04 PM",
+     "headline": "2 Michigan deputies shot, critically wounded while making welfare check at home",
+     "summary": "Authorities in Michigan say two sheriff's deputies were shot and critically wounded while making a welfare check at a home",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
+       "url": "https://abcnews.com/US/wireStory/2-michigan-deputies-shot-critically-wounded-making-welfare-139050473",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "8:03 PM",
+     "headline": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
+     "summary": "Local authorities in Florida have arrested three men, and are searching for a fourth, in connection with the shooting death last month of a 19-year-old college student at a campsite. Tom Hanson has the details.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
+       "url": "https://www.cbsnews.com/video/3-men-arrested-in-connection-with-shooting-death-of-19-year-old-on-florida-camping-trip/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:56 PM",
+     "headline": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+     "summary": "Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen Huang.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Senate and House Override Trump’s Veto of Epstein Files Bill",
-       "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514",
+       "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+       "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
        "bias": -1
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:19 PM",
+     "headline": "24-year-old intern on his capture of viral Trump photo",
+     "summary": "A Getty Images intern captured an incredible, zoomed in close-up of President Trump where you can see members of the press corps reflected in his eye. Finn Gomez joins CBS News to discuss his shot.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "24-year-old intern on his capture of viral Trump photo",
+       "url": "https://www.cbsnews.com/video/24-year-old-intern-captures-viral-photo-of-trump/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:15 PM",
+     "headline": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+     "summary": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+     "sources": [
       {
        "outlet": "Fox News",
-       "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
-       "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
+       "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+       "url": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "2:26 AM",
-     "headline": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
-     "summary": "A 15-year-old girl who was arrested after the New York City subway beating that killed Chinese cook Liang Jiecai was released by a judge Thursday and will be allowed to live with her mother in Connecticut while she awaits trial.",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
-       "url": "https://abcnews.com/US/wireStory/judge-releases-15-year-girl-arrested-after-nyc-139020314",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
-       "url": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "2:26 AM",
-     "headline": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
-     "summary": "The chief justice of the Arkansas Supreme Court was suspended Thursday, the latest fallout from a scandal involving the tampering with dozens of exams taken by aspiring lawyers.",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
-       "url": "https://abcnews.com/US/wireStory/arkansas-supreme-court-suspends-chief-justice-amid-fallout-139020980",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
-       "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:43 AM",
-     "headline": "Appeals court overturns Richard Allen's convictions in Delphi murders",
-     "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Appeals court overturns Richard Allen's convictions in Delphi murders",
-       "url": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 AM",
-     "headline": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-     "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-       "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:32 AM",
-     "headline": "What defined the health industry in 2026 — and what to expect in 2027",
-     "summary": "Here's a look back on the health developments that made headlines in 2026, and what might make the news in 2027.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "What defined the health industry in 2026 — and what to expect in 2027",
-       "url": "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:31 AM",
-     "headline": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-     "summary": "Nate Thames knows a lot about fluctuating heating oil prices, and he has the spreadsheets to prove it. Yet even he was shocked this fall after the oil truck rumbled down his long, steep driveway in rural Vermont.",
+     "time": "7:13 PM",
+     "headline": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+     "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-       "url": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity",
+       "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+       "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:30 AM",
-     "headline": "Luigi Mangione awaits federal sentencing inside NYC courtroom",
-     "summary": "Luigi Mangione will be sentenced Friday morning after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+     "time": "7:08 PM",
+     "headline": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
+     "summary": "A federal judge has ruled that President Trump's plan to hold people who were detained on immigration charges at Guantanamo Bay is illegal. The administration has been converting the infamous naval base in Cuba into a holding site for people picked up by ICE.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Luigi Mangione awaits federal sentencing inside NYC courtroom",
+       "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
+       "url": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:07 PM",
+     "headline": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+     "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children's development during conversations.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+       "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:55 PM",
+     "headline": "What happened in federal court as Luigi Mangione was sentenced",
+     "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "What happened in federal court as Luigi Mangione was sentenced",
        "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:25 AM",
-     "headline": "Funeral for Liang ‘Jacky’ Jie Cai, Chinese immigrant chef beaten on NYC subway",
-     "summary": "Watch live coverage as family and friends gather to mourn Liang “Jacky” Jie Cai, a 42-year-old Chinese immigrant chef whose fatal November beating at a New York City subway station has sparked international outrage.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Funeral for Liang ‘Jacky’ Jie Cai, Chinese immigrant chef beaten on NYC subway",
-       "url": "https://www.nbcnews.com/video/watch-live-funeral-for-liang-jacky-jie-cai-chinese-immigrant-chef-beaten-on-nyc-subway-275523141798",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:23 AM",
-     "headline": "House Ethics Committee refers Cory Mills for criminal investigation over receipt of $450K in cash",
-     "summary": "The committee’s investigation of Mills found “significant misconduct” by the outgoing lawmaker “in his campaign, his congressional career, and his personal life.”",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "House Ethics Committee refers Cory Mills for criminal investigation over receipt of $450K in cash",
-       "url": "https://www.nbcnews.com/politics/congress/house-ethics-committee-doj-cory-mills-cash-misconduct-allegations-rcna615341",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:22 AM",
-     "headline": "Samuel L. Jackson talks \"Frisco King,\" career, success in long marriage",
-     "summary": "Samuel L. Jackson stars in \"Frisco King,\" a spinoff of the wildly successful show \"Tulsa King.\"",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Samuel L. Jackson talks \"Frisco King,\" career, success in long marriage",
-       "url": "https://www.cbsnews.com/video/samuel-l-jackson-talks-frisco-king-career-success-in-long-marriage/",
        "bias": 0
       }
      ]
@@ -495,210 +501,210 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "11:28 AM",
-     "headline": "Panthers make notable field change for this weekend’s game in Charlotte",
-     "summary": "Bank of America Stadium will have blue end zones for the first time.",
+     "time": "8:02 PM",
+     "headline": "35-year-old chimp becomes first with pacemaker",
+     "summary": "A 35-year-old chimpanzee at a Florida sanctuary recently became the first to receive a pacemaker.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Panthers make notable field change for this weekend’s game in Charlotte",
-       "url": "https://www.wbtv.com/2026/12/18/panthers-make-notable-field-change-this-weekends-game-charlotte/",
+       "title": "35-year-old chimp becomes first with pacemaker",
+       "url": "https://www.wbtv.com/2026/12/19/35-year-old-chimp-becomes-first-with-pacemaker/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:08 AM",
-     "headline": "Local News Roundup: Residents share concerns at I-77 listening sessions; Jail North gets more funding; cannabis council OKs legal cannabis market and more",
-     "summary": "Area residents shared their ideas and concerns with I-77 developers at listening sessions. Mecklenburg County Commissioners approved a multi-million-dollar expansion of Jail North to help alleviate overcrowding.",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "Local News Roundup: Residents share concerns at I-77 listening sessions; Jail North gets more funding; cannabis council OKs legal cannabis market and more",
-       "url": "https://www.wfae.org/podcast/charlotte-talks-with-mike-collins/2026-12-18/local-news-roundup-residents-share-concerns-at-i-77-listening-sessions-jail-north-gets-more-funding-cannabis-council-oks-legal-cannabis-market-and-more",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:07 AM",
-     "headline": "North Carolina unemployment rate holds steady at 3.4%",
-     "summary": "North Carolina's unemployment rate held steady at 3.4% in November, according to the latest state employment figures.The state's unemployment rate remained below the national rate, which fell slightly to 4%.North Carolina added 4,700 jobs in November, with…",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "North Carolina unemployment rate holds steady at 3.4%",
-       "url": "https://www.wfae.org/business/2026-12-18/north-carolina-unemployment-rate-holds-steady-at-3-4",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:01 AM",
-     "headline": "Automatic registration for military draft begins; what you need to know",
-     "summary": "Men turning 18 face new automatic Selective Service registration requirements following the 2026 NDAA.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Automatic registration for military draft begins; what you need to know",
-       "url": "https://www.wsoctv.com/news/trending/automatic-registration-military-draft-begins-what-you-need-know/GXU4FV2UPBCJNKSBDE6DLSELRU/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:54 AM",
-     "headline": "Duke Energy Foundation adds $1 million to Share the Light Fund",
-     "summary": "The Duke Energy Foundation is providing an additional $1 million to the Share the Light Fund to help families facing rising costs for household necessities.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Duke Energy Foundation adds $1 million to Share the Light Fund",
-       "url": "https://www.wsoctv.com/news/local/duke-energy-foundation-adds-1-million-share-light-fund/Z7MQJIJTNBD2RNUAUPKAPTRMZY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:28 AM",
-     "headline": "Waxhaw police K-9s receive protective vests from nonprofit charity",
-     "summary": "Waxhaw Police Department K-9s Goose and Van Damme received bullet- and stab-protective vests through a charitable donation from the nonprofit organization Vested Interest in K9s, Inc.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Waxhaw police K-9s receive protective vests from nonprofit charity",
-       "url": "https://www.wsoctv.com/news/local/waxhaw-police-k-9s-receive-protective-vests-nonprofit-charity/JF5IGTJ45RAJXA7YDEFN5K4B2Q/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "10:20 AM",
-     "headline": "Morning 3: Panthers, Hornets players give away thousands of toys for Christmas -- and other news",
-     "summary": "Here are the top stories for the morning of Dec. 18, 2026",
+     "time": "7:50 PM",
+     "headline": "‘We’ve been wrong’: Affordable housing programs should be helping more middle-class buyers",
+     "summary": "A housing developer says affordable housing programs have focused too heavily on developers instead of helping the middle class.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Morning 3: Panthers, Hornets players give away thousands of toys for Christmas -- and other news",
-       "url": "https://www.wbtv.com/2026/12/18/morning-3-panthers-hornets-players-give-away-thousands-toys-christmas-other-news/",
+       "title": "‘We’ve been wrong’: Affordable housing programs should be helping more middle-class buyers",
+       "url": "https://www.wbtv.com/2026/12/19/weve-been-wrong-affordable-housing-programs-should-be-helping-more-middle-class-buyers/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:01 AM",
-     "headline": "Fake online stores are getting harder to spot, BBB warns",
-     "summary": "",
+     "time": "7:49 PM",
+     "headline": "Deputies find skeletal remains in wooded area of Iredell County, officials say",
+     "summary": "Not immediately clear whether remains belonged to human or animal",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Fake online stores are getting harder to spot, BBB warns",
-       "url": "https://www.wbtv.com/2026/12/18/fake-online-stores-are-getting-harder-spot-bbb-warns/",
+       "title": "Deputies find skeletal remains in wooded area of Iredell County, officials say",
+       "url": "https://www.wbtv.com/2026/12/19/deputies-find-skeletal-remains-wooded-area-iredell-county-officials-say/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:00 AM",
-     "headline": "School voucher program in GOP mega-bill faces federal suit 2 weeks before start date",
-     "summary": "WASHINGTON — A coalition of public school districts, advocates and families sued the Trump administration Thursday, aiming to effectively block the rollout of a federal school voucher program until the administration can fix regulatory issues.",
+     "time": "7:14 PM",
+     "headline": "Man sentenced to nearly 10 years in prison after pointing laser at ICE helicopter",
+     "summary": "A man was sentenced to more than eight years in prison after pointing a laser at a helicopter working with federal immigration enforcement.",
      "sources": [
       {
-       "outlet": "NC Newsline",
-       "title": "School voucher program in GOP mega-bill faces federal suit 2 weeks before start date",
-       "url": "https://ncnewsline.com/2026/12/18/repub/school-voucher-program-in-gop-mega-bill-faces-federal-suit-2-weeks-before-start-date/",
-       "bias": -1
+       "outlet": "WBTV",
+       "title": "Man sentenced to nearly 10 years in prison after pointing laser at ICE helicopter",
+       "url": "https://www.wbtv.com/2026/12/19/man-sentenced-nearly-10-years-prison-after-pointing-laser-ice-helicopter/",
+       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "9:49 AM",
-     "headline": "‘Beverly Hills 90210′ actor, Michael Durrell dies",
-     "summary": "Actor Michael Durrell, known for playing Donna Martin's father on \"Beverly Hills 90210,\" has died at age 87.",
+     "time": "6:50 PM",
+     "headline": "Main Street Carolina: Downtown Hickory transforms into a winter wonderland",
+     "summary": "For years, the town of Hickory has been known for furniture and fiber optics, but this time of year it shifts gears and gets a bit more sparkly.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "‘Beverly Hills 90210′ actor, Michael Durrell dies",
-       "url": "https://www.wsoctv.com/news/trending/beverly-hills-90210-actor-michael-durrell-dies/6NIZDAB42FF6ZKXVTGYZNIA3Q4/",
+       "title": "Main Street Carolina: Downtown Hickory transforms into a winter wonderland",
+       "url": "https://www.wsoctv.com/news/local/main-street-carolina-downtown-hickory-transforms-into-winter-wonderland/T6S65ZAAQJGODFIZUYSQBUTNXA/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "9:11 AM",
-     "headline": "Panthers’ Taylor Moton, Hornets’ Coby White host holiday giving events in Charlotte",
-     "summary": "“It’s special to me because this community is special to me.\"",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Panthers’ Taylor Moton, Hornets’ Coby White host holiday giving events in Charlotte",
-       "url": "https://www.wbtv.com/2026/12/18/panthers-taylor-moton-hornets-coby-white-host-holiday-giving-events-charlotte/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "8:35 AM",
-     "headline": "1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash",
-     "summary": "Biffle, his wife and 2 children were among 7 killed in the Dec. 18, 2025 crash.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash",
-       "url": "https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "8:30 AM",
-     "headline": "Charlotte, Mooresville and Gastonia lift all drought-related water restrictions",
-     "summary": "Spring was the third-driest ever reported in the state.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte, Mooresville and Gastonia lift all drought-related water restrictions",
-       "url": "https://www.wbtv.com/2026/12/18/charlotte-mooresville-gastonia-lift-all-drought-related-water-restrictions/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "8:10 AM",
-     "headline": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
-     "summary": "Prosecutors seek a life sentence for Luigi Mangione following the fatal shooting of Brian Thompson.",
+     "time": "6:44 PM",
+     "headline": "‘More than a project’: Midland students collect hundreds of coats for kids in need",
+     "summary": "Many of the donations for Channel 9’s annual Coats For Kids Drive actually come from kids themselves, like one group of young students from Midland who are focused on doing good.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
-       "url": "https://www.wsoctv.com/news/trending/luigi-mangione-be-sentenced-unitedhealthcare-ceo-killing/FK2I4PJVYNDFBPOB66IQTI52ZA/",
+       "title": "‘More than a project’: Midland students collect hundreds of coats for kids in need",
+       "url": "https://www.wsoctv.com/news/local/more-than-project-midland-students-collect-hundreds-coats-kids-need/PZRQDRXCERCFPELN7UDF7NH6GM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "8:01 AM",
-     "headline": "Monroe police bust illegal gambling operation following community complaints",
-     "summary": "Complaints from neighbors helped Monroe police crack down on suspected illegal activity at a local business.",
+     "time": "6:34 PM",
+     "headline": "Think outside the box this holiday season with sustainable gifts",
+     "summary": "We all want to give the people we love something they’ll actually enjoy, but unfortunately many of the trinkets and toys people receive during the holidays just end up cluttering the back of a closet — or in the trash.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Monroe police bust illegal gambling operation following community complaints",
-       "url": "https://www.wsoctv.com/news/local/monroe-police-bust-illegal-gambling-operation-following-community-complaints/SH5W7KNIP5DVJCXVZRZ22JCSGA/",
+       "title": "Think outside the box this holiday season with sustainable gifts",
+       "url": "https://www.wsoctv.com/news/local/think-outside-box-this-holiday-season-with-sustainable-gifts/W5NAWZT2X5HB5NUAKWVRGPFQGI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:17 PM",
+     "headline": "Schumer outlines agenda for first 100 days in Congress",
+     "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) laid out the first 100 days of the Democratic agenda for when the party takes control of both chambers of Congress in about two weeks.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Schumer outlines agenda for first 100 days in Congress",
+       "url": "https://www.wbtv.com/2026/12/18/schumer-outlines-agenda-first-100-days-congress/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:09 PM",
+     "headline": "‘Just doing the right thing’: Inmates describe rescuing family from burning home",
+     "summary": "Three Logan County inmates described rescuing two children and an elderly woman from a house fire just weeks before Christmas.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘Just doing the right thing’: Inmates describe rescuing family from burning home",
+       "url": "https://www.wbtv.com/2026/12/18/just-doing-right-thing-inmates-describe-rescuing-family-burning-home/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:02 PM",
+     "headline": "Panthers’ Taylor Moton surprises Charlotte families with Christmas gifts, cash",
+     "summary": "The holidays will be much brighter for 30 Charlotte families thanks to Carolina Panthers player Taylor Moton and his nonprofit organization. Moton hosted an evening of lights, games, and Christmas festivities at Crisis Assistance Ministry, where 30 families…",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Panthers’ Taylor Moton surprises Charlotte families with Christmas gifts, cash",
+       "url": "https://www.wsoctv.com/news/local/panthers-taylor-moton-surprises-charlotte-families-with-christmas-gifts-cash/P2L4RB4S45HIRHBN4HKRLVJVHU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "5:47 PM",
+     "headline": "Parents fight to save Gaston County elementary school",
+     "summary": "Parents are fighting to save Tryon Elementary School in Bessemer City after learning the school was left off two proposed redistricting maps for next year.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Parents fight to save Gaston County elementary school",
+       "url": "https://www.wsoctv.com/news/local/parents-fight-save-gaston-county-elementary-school/O735ERCMGVGTVGCEHZFCFCOHPQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "5:46 PM",
+     "headline": "Attorney weighs in on suspect’s attempt to withdraw guilty plea in teen sextortion case",
+     "summary": "A defense attorney is weighing in on what could happen next after a man who pleaded guilty in a sextortion scheme linked to a South Carolina teenager’s death asked a federal judge to withdraw his plea.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Attorney weighs in on suspect’s attempt to withdraw guilty plea in teen sextortion case",
+       "url": "https://www.wsoctv.com/news/local/attorney-weighs-suspects-attempt-withdraw-guilty-plea-teen-sextortion-case/O2I6PWASNJECBNZLAEYOLWMDQI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "5:36 PM",
+     "headline": "Man sentenced to life in prison for killing sheriff’s deputy responding to domestic abuse call",
+     "summary": "A man who killed a Wyandotte County deputy has been sentenced to life in prison without the possibility of parole.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Man sentenced to life in prison for killing sheriff’s deputy responding to domestic abuse call",
+       "url": "https://www.wbtv.com/2026/12/18/man-sentenced-life-prison-killing-sheriffs-deputy-responding-domestic-abuse-call/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "5:25 PM",
+     "headline": "Homeowner suing HOA over Christmas display says board now suing him, his wife",
+     "summary": "A homeowner's legal battle with his HOA over an elaborate Christmas display is escalating, with the neighborhood association now suing him and his wife.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Homeowner suing HOA over Christmas display says board now suing him, his wife",
+       "url": "https://www.wsoctv.com/news/local/homeowner-suing-hoa-over-christmas-display-says-board-now-suing-him-his-wife/RSWALO2W5RFU3JU5UUMR5QAYB4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "5:19 PM",
+     "headline": "North Carolina ski resorts boost winter economy",
+     "summary": "Cold weather has allowed ski resorts across western North Carolina to open the week before Christmas, bringing a major economic boost to the region.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "North Carolina ski resorts boost winter economy",
+       "url": "https://www.wsoctv.com/news/local/north-carolina-ski-resorts-boost-winter-economy/2OFRS7AF5FAMZNSZJUTZOBTUEA/",
        "bias": 0
       }
      ]
@@ -711,210 +717,210 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "11:40 AM",
-     "headline": "Football regulator opens investigation into Hull City",
-     "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Football regulator opens investigation into Hull City",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:37 AM",
-     "headline": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-     "summary": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
+     "time": "7:46 PM",
+     "headline": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
+     "summary": "There are boosters deeply frustrated over how DeBoer and his camp have handled Michigan's interest the last two years, but he'll need their money to bolster the 2027 offense",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-       "url": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
+       "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
+       "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:35 AM",
-     "headline": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-     "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 AM",
-     "headline": "Alabama vs. Cincinnati odds, prediction, time: 2026 Gasparilla Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in its best bets for Union Home Mortgage Gasparilla Bowl 2026 featuring the Alabama Crimson Tide vs. Cincinnati Bearcats",
+     "time": "7:43 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Alabama vs. Cincinnati odds, prediction, time: 2026 Gasparilla Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/alabama-cincinnati-odds-prediction-time-2026-gasparilla-bowl-picks-best-bets/",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-indiana-byu-college-football-playoff-predictions/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:31 AM",
-     "headline": "Debutant Coates, 20, beats two-time winner Wright",
-     "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Debutant Coates, 20, beats two-time winner Wright",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:30 AM",
-     "headline": "'Irritated & angry' - Frank rants about Palace's schedule",
-     "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived at Friday's news conference armed with sheets of A4 paper to make his point.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'Irritated & angry' - Frank rants about Palace's schedule",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:23 AM",
-     "headline": "Indiana vs. BYU odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-     "summary": "SportsLine's model has locked in its best bets for Indiana Hoosiers vs. BYU Cougars in a CFP first-round matchup on Friday",
+     "time": "7:43 PM",
+     "headline": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
+     "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Indiana vs. BYU odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/indiana-byu-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/",
+       "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
+       "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:22 AM",
-     "headline": "Curt Cignetti was once our favorite curmudgeon, but Indiana coach's constant complaining just won't stop",
-     "summary": "After winning the national title last season, Cignetti's criticism of the CFP has only increased",
+     "time": "7:41 PM",
+     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
+     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Curt Cignetti was once our favorite curmudgeon, but Indiana coach's constant complaining just won't stop",
-       "url": "https://www.cbssports.com/college-football/news/curt-cignetti-indiana-coach-hoosiers-cfp-seeding-byu/",
+       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
+       "url": "https://www.cbssports.com/betting/news/arkansas/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:19 AM",
-     "headline": "SportsLine Newsletter Friday, December 18, 2026",
-     "summary": "Today's best bets + Parlay of the Day + Indiana-BYU playoff + Spectacular Skydance Saturday",
+     "time": "7:39 PM",
+     "headline": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+     "summary": "Against-the-spread picks and analysis for a loaded Saturday slate featuring a CBS tripleheader of Kansas-Ohio State, Kentucky-North Carolina and Michigan State-Gonzaga",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "SportsLine Newsletter Friday, December 18, 2026",
-       "url": "https://www.cbssports.com/",
+       "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+       "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:18 AM",
-     "headline": "World Darts Championship schedule and results",
-     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "World Darts Championship schedule and results",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:12 AM",
-     "headline": "Can a dignified December absolve Mark Pope and Kentucky basketball of nightmare November?",
-     "summary": "Ahead of a massive tilt with North Carolina in the CBS Sports Classic, Kentucky is frantically digging out of a November hole",
+     "time": "7:37 PM",
+     "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+     "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Can a dignified December absolve Mark Pope and Kentucky basketball of nightmare November?",
-       "url": "https://www.cbssports.com/college-basketball/news/mark-pope-hot-seat-kentucky-basketball/",
+       "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+       "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "11:05 AM",
-     "headline": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-     "summary": "We're just under two months from the deadline, but the trade market is already heating up",
+     "time": "7:37 PM",
+     "headline": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
+     "summary": "Potential 2027 NBA Draft top pick Tyran Stokes and an experienced Jayhawks squad take center stage at Madison Square Garden against sharpshooting Buckeyes guard John Mobley Jr",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-       "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
+       "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
+       "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:57 AM",
-     "headline": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
-     "summary": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch the AFC South",
+     "time": "7:34 PM",
+     "headline": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
+     "summary": "Both blue bloods have found their footing after rough starts, and the winner at Madison Square Garden could climb straight into the next AP Top 25",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
-       "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+       "title": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
+       "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:51 AM",
-     "headline": "2027 NBA Mock Draft: Illinois phenom Quentin Coleman jumps to No. 2, Caleb Holt solidly in top 3 range",
-     "summary": "Kansas star Tyran Stokes still holds down the top spot, but NIL uncertainty and revamped lottery odds make this draft class tricky to project",
+     "time": "7:32 PM",
+     "headline": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
+     "summary": "The No. 4-ranked Spartans carry a six-game winning streak into Palm Springs, while an unranked Mark Few squad searches for a signature upset to turn around its season",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "2027 NBA Mock Draft: Illinois phenom Quentin Coleman jumps to No. 2, Caleb Holt solidly in top 3 range",
-       "url": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
+       "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
+       "url": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "time": "10:50 AM",
-     "headline": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Week 15 Saturday NFL slate",
-     "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Saturday's NFL games",
+     "time": "7:31 PM",
+     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Friday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Week 15 Saturday NFL slate",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-week-15-saturday-nfl-slate/",
+       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:25 PM",
+     "headline": "Indiana vs. BYU odds, picks, prediction, time: College Football Playoff betting preview for Friday, Dec. 18",
+     "summary": "No. 9 Indiana faces No. 8 BYU on Friday in a College Football Playoff matchup",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Indiana vs. BYU odds, picks, prediction, time: College Football Playoff betting preview for Friday, Dec. 18",
+       "url": "https://www.cbssports.com/betting/news/indiana-byu-odds-picks-prediction-time-college-football-playoff-betting-preview/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:00 PM",
+     "headline": "Week 15 Fantasy football sleepers: Jalen Coker could provide the spark for a championship run",
+     "summary": "Jalen Coker and Pat Bryant offer intriguing playoff upside, while Dylan Sampson and Raheim Sanders capitalize on injuries",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 15 Fantasy football sleepers: Jalen Coker could provide the spark for a championship run",
+       "url": "https://www.cbssports.com/fantasy/football/news/week-15-fantasy-football-sleepers-jalen-coker-could-provide-a-spark/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:59 PM",
+     "headline": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+     "summary": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+       "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:30 PM",
+     "headline": "BYU vs. Indiana picks, spread, line: 2026 CFP First Round prediction, best bets by expert on 26-14 run",
+     "summary": "SportsLine expert Mike Tierney has revealed his best bets for No. 9 Indiana vs. No. 8 BYU in College Football Playoff matchup on Friday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "BYU vs. Indiana picks, spread, line: 2026 CFP First Round prediction, best bets by expert on 26-14 run",
+       "url": "https://www.cbssports.com/betting/news/byu-indiana-picks-spread-betting-line-time-2026-cfp-first-round-expert-prediction/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "time": "6:19 PM",
+     "headline": "Where to watch Indiana vs. BYU: College Football Playoff first round live stream, TV, kickoff time, prediction",
+     "summary": "The College Football Playoff kicks off on Friday night in Provo when Indiana meets BYU",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Where to watch Indiana vs. BYU: College Football Playoff first round live stream, TV, kickoff time, prediction",
+       "url": "https://www.cbssports.com/college-football/news/indiana-byu-where-to-watch-cfp-2026/",
        "bias": 0
       }
      ]
