@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:54:34Z",
+ "generated_at": "2026-12-19T19:48:50Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,21 +15,41 @@
    "items": [
     {
      "date": "2026-12-19",
-     "time": "3:55 AM",
-     "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
-     "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+     "time": "1:33 PM",
+     "headline": "Ukraine charges suspect for car bomb that killed military commander",
+     "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian…",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-       "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+       "outlet": "The Guardian",
+       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
        "bias": -1
       },
       {
-       "outlet": "Fox News",
-       "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-       "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-       "bias": 1
+       "outlet": "CBS News",
+       "title": "Ukraine charges suspect for car bomb that killed military commander",
+       "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "1:28 PM",
+     "headline": "Rubio says Somalis without permanent residence can be deported",
+     "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent…",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Rubio says Somalis without permanent residence can be deported",
+       "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+       "bias": 0
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+       "bias": -1
       }
      ]
     },
@@ -55,182 +75,168 @@
     },
     {
      "date": "2026-12-19",
-     "time": "10:44 AM",
-     "headline": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-     "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:30 AM",
-     "headline": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-     "summary": "Allesha De’One Young charged with murder after allegedly shooting dead two girls involved in fight with her children An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as she fled the scene…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-       "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:19 AM",
-     "headline": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-     "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:11 AM",
-     "headline": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-     "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+     "time": "2:33 PM",
+     "headline": "Why Nigeria’s battleground state is split ahead of January elections",
+     "summary": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+       "title": "Why Nigeria’s battleground state is split ahead of January elections",
+       "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:11 AM",
-     "headline": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-     "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+     "time": "2:28 PM",
+     "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
+     "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-       "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+       "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:05 AM",
-     "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-     "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:02 AM",
-     "headline": "Ukraine charges suspect for car bomb that killed military commander",
-     "summary": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
+     "time": "2:26 PM",
+     "headline": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+     "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Ukraine charges suspect for car bomb that killed military commander",
-       "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
+       "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+       "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:00 AM",
-     "headline": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-     "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of…",
+     "time": "2:19 PM",
+     "headline": "Police and courts crack down on France’s pre-Christmas protests",
+     "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-       "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+       "title": "Police and courts crack down on France’s pre-Christmas protests",
+       "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:00 AM",
-     "headline": "‘Catastrophe’: why the BBC funding row gripped the UK",
-     "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling…",
+     "time": "2:12 PM",
+     "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "2:07 PM",
+     "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "2:06 PM",
+     "headline": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+     "summary": "Two others also in hospital following ‘horrific’ incident at Irn-Bru Carnival held at Scottish Event Campus An indoor carnival in Glasgow will not reopen this winter following a fairground ride accident that left three people hurt, including a 44-year-old…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-       "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+       "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:48 AM",
-     "headline": "Three die in Derry house fire",
-     "summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry.",
+     "time": "2:00 PM",
+     "headline": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+     "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Three die in Derry house fire",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+       "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+       "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:30 AM",
-     "headline": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-     "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+     "time": "1:41 PM",
+     "headline": "Sweden's immigration U-turn yields results after decades of open-door policies",
+     "summary": "Sweden will pay the EU up to $18.1 million in 2027 instead of taking asylum seekers, mirroring Mette Frederiksen's restrictive turn in Denmark.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+       "outlet": "Fox News",
+       "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
+       "url": "https://www.foxnews.com/world/swedens-immigration-u-turn-yields-results-after-decades-open-door-policies",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "1:33 PM",
+     "headline": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+     "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:28 AM",
-     "headline": "Mahjong revival: Why young Americans are trading phones for tiles",
-     "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+     "time": "1:33 PM",
+     "headline": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+     "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño…",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-       "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+       "outlet": "The Guardian",
+       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+       "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:07 AM",
-     "headline": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-     "summary": "",
+     "time": "1:04 PM",
+     "headline": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+     "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+       "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+       "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -243,14 +249,40 @@
    "items": [
     {
      "date": "2026-12-19",
-     "time": "10:23 AM",
-     "headline": "Luigi Mangione sentenced to 35 years in prison",
-     "summary": "Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate greed and didn't deserve to be gunned down on a Manhattan…",
+     "time": "1:28 PM",
+     "headline": "Rubio says Somalis without permanent residence can be deported",
+     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Luigi Mangione sentenced to 35 years in prison",
-       "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison/",
+       "title": "Rubio says Somalis without permanent residence can be deported",
+       "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Rubio determines Somali refugees without permanent residence can be deported",
+       "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+       "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "10:23 AM",
+     "headline": "Luigi Mangione sentenced to over 35 years in prison",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public's anger over the U.S. health insurance industry.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Luigi Mangione sentenced to over 35 years in prison",
+       "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-over-35-years-in-prison/",
        "bias": 0
       },
       {
@@ -269,189 +301,117 @@
     },
     {
      "date": "2026-12-19",
-     "time": "10:32 AM",
-     "headline": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
-     "summary": "People sound the alarm about the Minnesota state legislature not including the word \"Easter\" in its list of legislative breaks for the 2027 session.",
+     "time": "2:06 PM",
+     "headline": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall.",
      "sources": [
       {
-       "outlet": "Fox News",
-       "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
-       "url": "https://www.foxnews.com/politics/politicians-raise-alarm-minnesota-omits-word-easter-keeps-eid-session-break-list-wake-up",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:31 AM",
-     "headline": "Several charged in connection with fatal campsite shooting",
-     "summary": "After initially saying there would be no charges filed, investigators have arrested three men and are looking for a fourth in connection with the fatal shooting of a 19-year-old college student at a campsite in Florida. Tom Hanson reports.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Several charged in connection with fatal campsite shooting",
-       "url": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/",
+       "outlet": "PBS NewsHour",
+       "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+       "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:27 AM",
-     "headline": "NYC community, family mourns Jacky Liang, man killed in subway attack",
-     "summary": "Funeral attendees gathered to mourn Jacky Liang, the man who died after being fatally beaten in a New York City subway station.",
-     "sources": [
+      },
       {
-       "outlet": "CBS News",
-       "title": "NYC community, family mourns Jacky Liang, man killed in subway attack",
-       "url": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:21 AM",
-     "headline": "Holiday travel troubles",
-     "summary": "Millions will travel to visit loved ones this holiday season. Kris Van Cleave has more on travel conditions, plus John Elliott has the forecast.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Holiday travel troubles",
-       "url": "https://www.cbsnews.com/video/holiday-travel-troubles-3/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:19 AM",
-     "headline": "Eye Opener: Severe weather threatens holiday travel",
-     "summary": "Severe weather could cause travel troubles for some making their way home for the holidays. All that and all that matters in today's Eye Opener.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Eye Opener: Severe weather threatens holiday travel",
-       "url": "https://www.cbsnews.com/video/eye-opener-severe-weather-threatens-holiday-travel/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:05 AM",
-     "headline": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
-     "summary": "U.S. intelligence agencies delivered classified findings on foreign interference in the 2026 midterm elections to Trump, Cabinet members and Congress.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
-       "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:02 AM",
-     "headline": "Ukraine charges suspect for car bomb that killed military commander",
-     "summary": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Ukraine charges suspect for car bomb that killed military commander",
-       "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "10:00 AM",
-     "headline": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28",
-     "summary": "Rep. Alexandria Ocasio-Cortez could become the most coveted endorsement in 2028, along with her two most prominent democratic socialist allies, Zohran Mamdani and Bernie Sanders.",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28",
-       "url": "https://www.politico.com/news/2026/12/19/aoc-mamdani-sanders-endorsement-jockeying-2028-01221504",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "9:06 AM",
-     "headline": "19 migrants, including 9 children, dead in shipwreck off Italian island",
-     "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
-       "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "9:00 AM",
-     "headline": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
-     "summary": "Donald Trump and To Lam announced a Vietnam trade deal at the G20 summit, and the White House says Vietnam will eliminate tariffs on most U.S. exports.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
-       "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "8:18 AM",
-     "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
-     "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-       "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "8:17 AM",
-     "headline": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
-     "summary": "Pope Leo’s top representative in the Holy Land visited flood-stricken Gaza in the run-up to Christmas this week, walking through muddy waters to witness the dire conditions that hundreds of thousands of displaced Palestinians continue to endure after more…",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
-       "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
+       "outlet": "ABC News",
+       "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+       "url": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "8:16 AM",
-     "headline": "Blanche says DOJ will challenge new Epstein files law in court",
-     "summary": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+     "time": "1:30 PM",
+     "headline": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+     "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Blanche says DOJ will challenge new Epstein files law in court",
-       "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+       "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
+       "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+       "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "7:00 PM",
+     "headline": "The Missing Fiancée | Post Mortem",
+     "summary": "\"48 Hours\" correspondents Anne-Marie Green and Natalie Morales discuss the case of Laura Costa, who went missing while on vacation with her fiancé, Luis Akay.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "The Missing Fiancée | Post Mortem",
+       "url": "https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "8:00 AM",
+     "time": "2:31 PM",
+     "headline": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+     "summary": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
+       "url": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "2:26 PM",
+     "headline": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+     "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+       "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "1:37 PM",
+     "headline": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+     "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+       "url": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:47 PM",
+     "headline": "4 arrests made in deadly campsite shooting",
+     "summary": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "4 arrests made in deadly campsite shooting",
+       "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:46 PM",
      "headline": "Woman diagnosed with rare, painful condition after \"weird\" rash",
      "summary": "Krista Sasek began experiencing strange symptoms in August 2025. It took months to learn why — and to make them stop.",
      "sources": [
@@ -462,6 +422,76 @@
        "bias": 0
       }
      ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:28 PM",
+     "headline": "\"48 Hours\" show schedule",
+     "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "\"48 Hours\" show schedule",
+       "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:26 PM",
+     "headline": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+     "summary": "Since Trump signed an emergency order in 2025, National Guard troops have become a highly visible reminder of the Republican president's outsize influence on a Democratic-run city that has limited self-government.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+       "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:04 PM",
+     "headline": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+     "summary": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+       "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "11:52 AM",
+     "headline": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+     "summary": "Sitting in his Oklahoma City apartment with his wife Friday, a day after a judge ruled he will remain free, Glossip could hardly believe that life was behind him.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+       "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "11:48 AM",
+     "headline": "Mentalist Oz Pearlman talks new special, \"Magic of the Mind\"",
+     "summary": "Mentalist and magician Oz Pearlman is known for his ability to appear to read minds. Pearlman talks about his new special, \"Magic of the Mind.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Mentalist Oz Pearlman talks new special, \"Magic of the Mind\"",
+       "url": "https://www.cbsnews.com/video/mentalist-oz-pearlman-talks-new-special-magic-of-the-mind/",
+       "bias": 0
+      }
+     ]
     }
    ]
   },
@@ -469,6 +499,104 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-19",
+     "time": "1:30 PM",
+     "headline": "Wake Forest University hires Fresno State’s Matt Entz as new head coach",
+     "summary": "Wake Forest University has named its next head football coach.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Wake Forest University hires Fresno State’s Matt Entz as new head coach",
+       "url": "https://www.wsoctv.com/news/local/wake-forest-university-hires-fresno-states-matt-entz-new-head-coach/FMHYLCQXKZDA5IY3VLVO3NLZ3A/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "1:29 PM",
+     "headline": "Longtime church at risk of closure after losing majority of its senior members",
+     "summary": "A Kentucky church that has served its community for more than 30 years risks closing after losing many older members.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Longtime church at risk of closure after losing majority of its senior members",
+       "url": "https://www.wbtv.com/2026/12/19/longtime-church-risk-closure-after-losing-majority-its-senior-members/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "1:23 PM",
+     "headline": "Deputy hospitalized after being shot in Lincoln County",
+     "summary": "A Lincoln County Deputy was shot Saturday morning.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Deputy hospitalized after being shot in Lincoln County",
+       "url": "https://www.wsoctv.com/news/local/deputy-shot-lincoln-county/PYAK4KEEZZGCJOG4GVR6ZOW55I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "12:15 PM",
+     "headline": "Arlington National Cemetery hosts Wreaths Across America",
+     "summary": "Visitors arrived at Arlington National Cemetery at sunrise to place wreaths on the graves of veterans as part of National Wreaths Across America Day.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Arlington National Cemetery hosts Wreaths Across America",
+       "url": "https://www.wbtv.com/2026/12/19/arlington-national-cemetery-hosts-wreaths-across-america/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "11:25 AM",
+     "headline": "FAA officials push for AI to take over some air traffic control duties",
+     "summary": "The Federal Aviation Administration is looking into using artificial intelligence more.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FAA officials push for AI to take over some air traffic control duties",
+       "url": "https://www.wsoctv.com/news/local/faa-officials-push-ai-take-over-some-air-traffic-control-duties/KTPBAEREKFBUPCZQ5XOMIVMT34/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "11:22 AM",
+     "headline": "Former high school state wrestling champion dies in car crash",
+     "summary": "A Kentucky high school state wrestling champion died after a car crash.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Former high school state wrestling champion dies in car crash",
+       "url": "https://www.wbtv.com/2026/12/19/former-high-school-state-wrestling-champion-dies-car-crash/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "11:16 AM",
+     "headline": "Deputy shot in leg after person takes gun from holster in Lincoln County, officials say",
+     "summary": "Officials said three deputies struggled to subdue a man who grabbed a gun from a deputy’s holster.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Deputy shot in leg after person takes gun from holster in Lincoln County, officials say",
+       "url": "https://www.wbtv.com/2026/12/19/deputy-shot-leg-after-patient-takes-gun-holster-lincoln-county/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-19",
      "time": "10:47 AM",
@@ -528,12 +656,12 @@
     {
      "date": "2026-12-19",
      "time": "8:10 AM",
-     "headline": "Army AD weighs in on Charlotte’s chances of hosting sought-after Navy",
+     "headline": "Army AD weighs in on Charlotte’s chances of hosting Army-Navy game",
      "summary": "Army-Navy’s combination of pageantry, patriotism and profit—many of those in attendance come from out of town and boost the host city’s tourism spending—is exactly what Charlotte wants to bring to uptown and Bank of America Stadium.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Army AD weighs in on Charlotte’s chances of hosting sought-after Navy",
+       "title": "Army AD weighs in on Charlotte’s chances of hosting Army-Navy game",
        "url": "https://www.wsoctv.com/news/local/army-ad-weighs-charlottes-chances-hosting-sought-after-navy/7LGV6BMVZZGQNIL5EWUS2CSRZQ/",
        "bias": 0
       }
@@ -580,104 +708,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:10 AM",
-     "headline": "Federal report flags Bank of America, Wells Fargo over religious debanking",
-     "summary": "Federal prosecutors say Bank of America Corp.⁠ and Wells Fargo & Co.⁠ cut off religious customers, adding two Charlotte banks to a debanking report that centers on JPMorgan Chase & Co.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Federal report flags Bank of America, Wells Fargo over religious debanking",
-       "url": "https://www.wsoctv.com/news/local/federal-report-flags-bank-america-wells-fargo-over-religious-debanking/TNERFMM4VJFWXHJJLNRV2ZP4YA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:40 PM",
-     "headline": "Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know",
-     "summary": "The school closed for 2 weeks in November due to mold.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Indoor air quality testing scheduled for Coddle Creek Elementary School: What to know",
-       "url": "https://www.wbtv.com/2026/12/18/indoor-air-quality-testing-scheduled-coddle-creek-elementary-school-what-know/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 PM",
-     "headline": "Cancer survivor delivers toys to children at Novant Health Hemby Children’s Hospital",
-     "summary": "The bags were filled with dolls, drones, helicopters, telescopes and action figures.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Cancer survivor delivers toys to children at Novant Health Hemby Children’s Hospital",
-       "url": "https://www.wbtv.com/2026/12/18/cancer-survivor-delivers-toys-children-novant-health-hemby-childrens-hospital/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 PM",
-     "headline": "Roof Above adapts to keep Charlotte’s unhoused neighbors warm after roof collapse",
-     "summary": "The organization has adjusted its hours of operation, particularly on mornings with below-freezing temperatures.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Roof Above adapts to keep Charlotte’s unhoused neighbors warm after roof collapse",
-       "url": "https://www.wbtv.com/2026/12/18/roof-above-adapts-keep-charlottes-unhoused-neighbors-warm-after-roof-collapse/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:35 PM",
-     "headline": "York, Lancaster counties are growing rapidly. Leaders share their plans for traffic, security, infrastructure",
-     "summary": "These South Carolina counties are anticipating exponential growth in the coming years",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "York, Lancaster counties are growing rapidly. Leaders share their plans for traffic, security, infrastructure",
-       "url": "https://www.wbtv.com/2026/12/19/york-lancaster-counties-are-growing-rapidly-leaders-share-their-plans-traffic-security-infrastructure/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:34 PM",
-     "headline": "2 badly hurt in double shooting at Charlotte apartments",
-     "summary": "The shooting happened at the Autumn Park apartments.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "2 badly hurt in double shooting at Charlotte apartments",
-       "url": "https://www.wbtv.com/2026/12/18/2-badly-hurt-double-shooting-charlotte-apartments/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "time": "11:28 PM",
-     "headline": "Charlotte holiday shoppers talk budgeting for gifts as retail sales continue to climb",
-     "summary": "Experts predict Americans will spend over $1 trillion across November, December",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte holiday shoppers talk budgeting for gifts as retail sales continue to climb",
-       "url": "https://www.wbtv.com/2026/12/19/charlotte-holiday-shoppers-talk-budgeting-gifts-retail-sales-continue-climb/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -687,210 +717,210 @@
    "items": [
     {
      "date": "2026-12-19",
-     "time": "10:53 AM",
-     "headline": "Emotional Root leads England before Ackerman ton",
-     "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+     "time": "3:14 PM",
+     "headline": "Watch Sportscene highlights",
+     "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Emotional Root leads England before Ackerman ton",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+       "title": "Watch Sportscene highlights",
+       "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:29 AM",
-     "headline": "NFL Week 15 underrated games: Three games to add to your watchlist this weekend as playoff pushes intensify",
-     "summary": "A divisional matchup, plus two key games with huge playoff implications make the list",
+     "time": "2:38 PM",
+     "headline": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+     "summary": "SportsLine's model reveals its Seattle vs. Philadelphia picks and NFL best bets for Saturday's matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL Week 15 underrated games: Three games to add to your watchlist this weekend as playoff pushes intensify",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-15-underrated-games-watchlist-playoff-push/",
+       "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-spread-2026-week-15-nfl-saturday-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:28 AM",
-     "headline": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
-     "summary": "Best bets and betting preview for Philadelphia Eagles vs. Seattle Seahawks on Saturday",
+     "time": "2:33 PM",
+     "headline": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
+     "summary": "SportsLine's Machine Learning Model AI reveals its top NFL props for Seahawks vs. Eagles and Bears vs. Bills on Saturday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
-       "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/",
+       "title": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
+       "url": "https://www.cbssports.com/betting/news/nfl-week-15-saturday-props-eagles-seahawks-bills-bears-picks-predictions-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:23 AM",
-     "headline": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-     "summary": "Get a $25 bonus with the Polymarket promo code CBSSPORTS for Bills vs. Bears on Saturday night",
+     "time": "2:27 PM",
+     "headline": "Sheehan treble as seven-try Leinster beat Glasgow",
+     "summary": "Dan Sheehan scores a hat-trick of tries as Leinster bounce back from a rare Champions Cup pool stage defeat with a bonus-point United Rugby Championship victory over Glasgow Warriors.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Bears vs. Bills odds, NFL picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-       "url": "https://www.cbssports.com/prediction/news/bears-vs-bills-odds-nfl-picks-prediction-start-time-use-polymarket-promo-code-cbssports-25-bonus/",
+       "outlet": "BBC Sport",
+       "title": "Sheehan treble as seven-try Leinster beat Glasgow",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:15 AM",
-     "headline": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
-     "summary": "Josh Nagel reveals his picks for Iowa Hawkeyes vs. Tennessee Volunteers in their 2026 College Football Playoff matchup on Saturday",
+     "time": "2:24 PM",
+     "headline": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+     "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
-       "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions-best-bets/",
+       "outlet": "BBC Sport",
+       "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+       "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:13 AM",
-     "headline": "NFL Week 15 last-minute picks, predictions, best bets: Shedeur Sanders stays hot, Jets notch road win",
-     "summary": "Need some last-minute advice on how to bet the Week 15 slate? Allow us to be of assistance",
+     "time": "2:24 PM",
+     "headline": "Clement celebrates Norwich win on call with team",
+     "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NFL Week 15 last-minute picks, predictions, best bets: Shedeur Sanders stays hot, Jets notch road win",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-15-last-minute-picks-predictions-best-bets-shedeur-sanders-jets/",
+       "outlet": "BBC Sport",
+       "title": "Clement celebrates Norwich win on call with team",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:12 AM",
-     "headline": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-     "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+     "time": "2:17 PM",
+     "headline": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+     "summary": "SportsLine's model has locked in its best bets for Arch Manning and the Texas Longhorns vs. the Boise State Broncos in a CFP First Round matchup on Saturday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-       "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+       "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:11 AM",
-     "headline": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
-     "summary": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
+     "time": "2:15 PM",
+     "headline": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+     "summary": "A closer look at every game from the College Football Playoff's first round",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
-       "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
+       "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:04 AM",
-     "headline": "Kentucky-North Carolina picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
-     "summary": "Kentucky seeks its fifth consecutive victory when it faces North Carolina in the CBS Sports Classic on Saturday.",
+     "time": "2:14 PM",
+     "headline": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+     "summary": "Viewers have a tremendous weekend of college football ahead of them",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Kentucky-North Carolina picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
-       "url": "https://www.cbssports.com/betting/news/kentucky-north-carolina-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
+       "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:02 AM",
-     "headline": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-     "summary": "SportsLine's model has locked in best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First Round matchup Saturday at Neyland Stadium",
+     "time": "2:13 PM",
+     "headline": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+     "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-best-bets/",
+       "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "10:00 AM",
-     "headline": "Devin Haney vs. Liam Paro fight predictions, odds, undercard, start time and more for title showdown",
-     "summary": "The pair of welterweight champions collide on Saturday night in San Francisco",
+     "time": "2:10 PM",
+     "headline": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+     "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Devin Haney vs. Liam Paro fight predictions, odds, undercard, start time and more for title showdown",
-       "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-undercard-start-time/",
+       "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:59 AM",
-     "headline": "Week 15 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Saturday, Dec. 19",
-     "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+     "time": "2:10 PM",
+     "headline": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+     "summary": "Wilson, 30, is coming off her third consecutive MVP season",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Week 15 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Saturday, Dec. 19",
-       "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-saturday-dec-19/",
+       "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+       "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:52 AM",
-     "headline": "Use DraftKings promo code to get $150 bonus bets for Bears-Bills, Miami-Texas Tech, Eagles-Seahawks, NFL",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NFL betting on Saturday",
+     "time": "2:09 PM",
+     "headline": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+     "summary": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Use DraftKings promo code to get $150 bonus bets for Bears-Bills, Miami-Texas Tech, Eagles-Seahawks, NFL",
-       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bears-bills-miami-texas-tech-eagles-seahawks-nfl/",
+       "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+       "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:48 AM",
-     "headline": "College basketball rankings: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off",
-     "summary": "The Jayhawks are No. 11 in Saturday's Top 25 & 1, while Texas keeps a hold on the No. 1 spot. Third-ranked LSU defeated previously undefeated High Point on Friday night",
+     "time": "2:06 PM",
+     "headline": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+     "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College basketball rankings: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off",
-       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
+       "outlet": "BBC Sport",
+       "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "9:45 AM",
-     "headline": "Week 15 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
-     "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 15 NFL parlay",
+     "time": "2:06 PM",
+     "headline": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+     "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Week 15 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
-       "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-today-week-15-2026/",
+       "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+       "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
        "bias": 0
       }
      ]
