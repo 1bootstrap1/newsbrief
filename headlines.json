@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:06:18Z",
+ "generated_at": "2026-12-20T16:09:09Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -49,6 +49,34 @@
     },
     {
      "date": "2026-12-20",
+     "time": "10:57 AM",
+     "headline": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
+     "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ranulph Fiennes stepson calls for overhaul of power of attorney system",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:52 AM",
+     "headline": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+     "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "time": "10:50 AM",
      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -71,20 +99,6 @@
        "outlet": "Al Jazeera",
        "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "10:39 AM",
-     "headline": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-     "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
        "bias": -1
       }
      ]
@@ -211,20 +225,6 @@
        "outlet": "Al Jazeera",
        "title": "Explosion near Tehran kills two in suspected assassination",
        "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "9:51 AM",
-     "headline": "Nine Months of Lies",
-     "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Nine Months of Lies",
-       "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -480,13 +480,13 @@
     {
      "date": "2026-12-20",
      "time": "10:49 AM",
-     "headline": "Police investigating incident involving opossum at fraternity",
+     "headline": "Police investigating alleged incident involving opossum at fraternity",
      "summary": "The Murray Police Department in Kentucky is investigating an incident involving an opossum.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Police investigating incident involving opossum at fraternity",
-       "url": "https://www.wbtv.com/2026/12/20/police-investigating-incident-involving-opossum-fraternity/",
+       "title": "Police investigating alleged incident involving opossum at fraternity",
+       "url": "https://www.wbtv.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
        "bias": 0
       }
      ]
@@ -681,6 +681,34 @@
    "items": [
     {
      "date": "2026-12-20",
+     "time": "11:06 AM",
+     "headline": "Week 15 NFL odds, lines, totals, spreads for every game, including Browns-Giants, Cowboys-Rams, and more",
+     "summary": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Browns-Giants, Cowboys-Rams and Lions-Vikings.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Browns-Giants, Cowboys-Rams, and more",
+       "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-odds-totals-lines-spreads/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "11:02 AM",
+     "headline": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round",
+     "summary": "The opening lines for the College Football Playoff quarterfinals have been released following an exciting weekend of first-round action",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "College Football Playoff quarterfinals odds: Notre Dame, Georgia open as big favorites in CFP second round",
+       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-odds-2026-quarterfinals-bowl-games/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "time": "10:57 AM",
      "headline": "World Darts Championship schedule and results",
      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
@@ -857,34 +885,6 @@
        "outlet": "CBS Sports",
        "title": "Lions vs. Vikings picks, predictions, player props: Brinson's NFL Week 15 best bets for Sunday Night Football",
        "url": "https://www.cbssports.com/betting/news/lions-vs-vikings-picks-predictions-player-props-brinsons-nfl-week-15-best-bets-for-sunday-night-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "9:59 AM",
-     "headline": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "summary": "Here are the prediction markets available at Kalshi for Lions-Vikings SNF in NFL Week 15",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-       "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "9:55 AM",
-     "headline": "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
-     "summary": "Skip the low-payout chalk and find value on Malik Willis returning against Green Bay, Cam Skattebo and Texans running back Jawhar Jordan",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
-       "url": "https://www.cbssports.com/nfl/news/week-15-nfl-player-props-five-anytime-td-bets/",
        "bias": 0
       }
      ]
