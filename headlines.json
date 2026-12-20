@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-20T00:58:21Z",
+ "generated_at": "2026-12-20T16:06:18Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -12,229 +14,217 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-19",
-     "time": "1:33 PM",
-     "headline": "Ukraine charges suspect for car bomb that killed military commander",
-     "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-       "bias": -1
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Ukraine charges suspect for car bomb that killed military commander",
-       "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "1:28 PM",
-     "headline": "Rubio says Somalis without permanent residence can be deported",
-     "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent…",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Rubio says Somalis without permanent residence can be deported",
-       "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-       "bias": 0
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-       "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "12:13 AM",
-     "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "summary": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
+     "date": "2026-12-20",
+     "time": "10:29 AM",
+     "headline": "Vance calls out hecklers as he's booed at conservative conference",
+     "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+       "title": "Vance calls out hecklers as he's booed at conservative conference",
+       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       },
       {
-       "outlet": "CBS News",
-       "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-       "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-       "bias": 0
+       "outlet": "Al Jazeera",
+       "title": "JD Vance booed and heckled at conservative conference in Arizona",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:49 PM",
-     "headline": "This family share a home with young offenders - and say it's tougher than regular prison",
-     "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+     "date": "2026-12-20",
+     "time": "10:59 AM",
+     "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-       "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:29 PM",
-     "headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-     "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as…",
+     "date": "2026-12-20",
+     "time": "10:50 AM",
+     "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:40 AM",
+     "headline": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+     "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+       "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:39 AM",
+     "headline": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+     "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+       "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+       "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:05 PM",
-     "headline": "Cuban president warns of ‘Hell on Earth’ if US invades",
-     "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+     "date": "2026-12-20",
+     "time": "10:38 AM",
+     "headline": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+     "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+       "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+       "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:04 PM",
-     "headline": "Anti-govt protests erupt in Israel",
-     "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Anti-govt protests erupt in Israel",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:00 PM",
-     "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-     "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:48 PM",
-     "headline": "Why has Nigeria’s national power grid crashed again?",
-     "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Why has Nigeria’s national power grid crashed again?",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:46 PM",
-     "headline": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-     "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-       "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:44 PM",
-     "headline": "Iran claims the US is arming dissidents. Is it true?",
-     "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Iran claims the US is arming dissidents. Is it true?",
-       "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:43 PM",
-     "headline": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-     "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they…",
+     "date": "2026-12-20",
+     "time": "10:33 AM",
+     "headline": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+     "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-       "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+       "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+       "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:39 PM",
-     "headline": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-     "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize , the…",
+     "date": "2026-12-20",
+     "time": "10:33 AM",
+     "headline": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+     "summary": "Stevens infuriated fellow Democrats by endorsing Republican Michigan Senate nominee over Abdul El-Sayed Haley Stevens would consider working for Donald Trump’s administration despite insisting that she is a Democrat and the president’s being a Republican, the…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-       "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+       "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:16 PM",
-     "headline": "King Charles to give Christmas message from Highgrove home for first time",
-     "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "King Charles to give Christmas message from Highgrove home for first time",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:11 PM",
-     "headline": "UN set for caretaker leader: Here’s what we know",
-     "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+     "date": "2026-12-20",
+     "time": "10:29 AM",
+     "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+     "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "UN set for caretaker leader: Here’s what we know",
-       "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+       "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+       "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:28 AM",
+     "headline": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:18 AM",
+     "headline": "Photos of the week",
+     "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Dec. 13-19, 2026.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Photos of the week",
+       "url": "https://www.cbsnews.com/video/photos-of-the-week-122026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:16 AM",
+     "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+     "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:03 AM",
+     "headline": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+     "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:58 AM",
+     "headline": "Explosion near Tehran kills two in suspected assassination",
+     "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Explosion near Tehran kills two in suspected assassination",
+       "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:51 AM",
+     "headline": "Nine Months of Lies",
+     "summary": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Nine Months of Lies",
+       "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -246,235 +236,223 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-19",
-     "time": "1:28 PM",
-     "headline": "Rubio says Somalis without permanent residence can be deported",
-     "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+     "date": "2026-12-20",
+     "time": "10:54 AM",
+     "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+     "summary": "Known as the Protect College Sports Act, the legislation is the culmination of a yearslong bipartisan effort that gained urgency after a landmark 2025 legal settlement allowed colleges to directly pay their athletes.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Rubio says Somalis without permanent residence can be deported",
-       "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+       "outlet": "PBS NewsHour",
+       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+       "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
        "bias": 0
       },
       {
        "outlet": "ABC News",
-       "title": "Rubio determines Somali refugees without permanent residence can be deported",
-       "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+       "url": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
        "bias": -1
       },
       {
-       "outlet": "PBS NewsHour",
-       "title": "Somali refugees without permanent residence can be deported, Rubio determines",
-       "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "2:38 PM",
-     "headline": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall.",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-       "url": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
-       "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-       "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "1:30 PM",
-     "headline": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
-     "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
-       "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
-       "bias": 0
-      },
-      {
        "outlet": "NPR",
-       "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-       "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-     "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
-     "sources": [
-      {
-       "outlet": "NPR",
-       "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-       "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "6:56 PM",
-     "headline": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-     "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+     "date": "2026-12-20",
+     "time": "11:00 AM",
+     "headline": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+     "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-       "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+       "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+       "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:37 PM",
-     "headline": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-     "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+     "date": "2026-12-20",
+     "time": "10:44 AM",
+     "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-       "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+       "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:09 PM",
-     "headline": "Thousands of anti-government protesters rally in Tel Aviv",
-     "summary": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+     "date": "2026-12-20",
+     "time": "10:33 AM",
+     "headline": "This week on \"Sunday Morning\" (Dec. 20)",
+     "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Thousands of anti-government protesters rally in Tel Aviv",
-       "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+       "title": "This week on \"Sunday Morning\" (Dec. 20)",
+       "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:00 PM",
-     "headline": "JD Vance booed and heckled at Turning Point conference",
-     "summary": "The hostility from the crowd puts a harsh spotlight on the right’s divisions as the VP weighs a 2028 bid.",
+     "date": "2026-12-20",
+     "time": "10:30 AM",
+     "headline": "Nature: Snow geese and trumpeter swans",
+     "summary": "We leave you this Sunday morning with snow geese and trumpeter swans at the Loess Bluffs National Wildlife Refuge in Missouri. Videographer: Keven Kjergaard.",
      "sources": [
       {
-       "outlet": "Politico",
-       "title": "JD Vance booed and heckled at Turning Point conference",
-       "url": "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
+       "outlet": "CBS News",
+       "title": "Nature: Snow geese and trumpeter swans",
+       "url": "https://www.cbsnews.com/video/nature-snow-geese-and-trumpeter-swans/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:46 PM",
-     "headline": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-     "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions.",
+     "date": "2026-12-20",
+     "time": "10:26 AM",
+     "headline": "Senator-elect Adam Hamilton on \"knocking holes in the darkness\"",
+     "summary": "The minister of the largest Methodist congregation in the country, now heading to the U.S. Senate representing Kansas, speaks to the ability of all of us to overcome darkness through a focus on kindness and compassion for others.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-       "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+       "outlet": "CBS News",
+       "title": "Senator-elect Adam Hamilton on \"knocking holes in the darkness\"",
+       "url": "https://www.cbsnews.com/news/senator-elect-adam-hamilton-on-knocking-holes-in-the-darkness/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:32 PM",
-     "headline": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
-     "summary": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
-       "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "5:31 PM",
-     "headline": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-     "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+     "date": "2026-12-20",
+     "time": "10:23 AM",
+     "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
+     "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
      "sources": [
       {
        "outlet": "NPR",
-       "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-       "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+       "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+       "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:20 PM",
-     "headline": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-     "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+     "date": "2026-12-20",
+     "time": "10:21 AM",
+     "headline": "Holiday book recommendations from The Reader and \"Sunday Morning\" (2026)",
+     "summary": "Looking for last-minute gift ideas? Washington Monthly's online resource for book lovers suggests new releases recommended by some of the world's top writers.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-       "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+       "title": "Holiday book recommendations from The Reader and \"Sunday Morning\" (2026)",
+       "url": "https://www.cbsnews.com/news/holiday-book-recommendations-from-the-reader-and-sunday-morning-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:19 PM",
-     "headline": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-     "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+     "date": "2026-12-20",
+     "time": "10:18 AM",
+     "headline": "Photos of the week",
+     "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Dec. 13-19, 2026.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-       "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+       "title": "Photos of the week",
+       "url": "https://www.cbsnews.com/video/photos-of-the-week-122026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:18 PM",
-     "headline": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-     "summary": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training.",
+     "date": "2026-12-20",
+     "time": "10:15 AM",
+     "headline": "Kirk Franklin performs \"A Better Christmas\"",
+     "summary": "Backed by the Young People's Chorus of New York City, gospel artist Kirk Franklin performs his holiday song \"A Better Christmas.\"",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-       "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
+       "title": "Kirk Franklin performs \"A Better Christmas\"",
+       "url": "https://www.cbsnews.com/video/kirk-franklin-performs-a-better-christmas/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:12 PM",
-     "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-     "summary": "At least nine people died on Friday in San Vicente, on the coast in the western province of Manabi, after hours of continuous rainfall, overflowing streams and a flash flood. Three people died in the nearby major port city of Manta, also in Manabi.",
+     "date": "2026-12-20",
+     "time": "10:13 AM",
+     "headline": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+     "summary": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s regulation of U.S.-made computing chips.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
-       "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
+       "outlet": "NBC News",
+       "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+       "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:13 AM",
+     "headline": "Kirk Franklin performs \"Joy to the World\"",
+     "summary": "Gospel artist Kirk Franklin and the Young People's Chorus of New York City perform \"Joy to the World.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Kirk Franklin performs \"Joy to the World\"",
+       "url": "https://www.cbsnews.com/video/kirk-franklin-performs-joy-to-the-world/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:12 AM",
+     "headline": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+     "summary": "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies to President Donald Trump’s desk.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+       "url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:11 AM",
+     "headline": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+     "summary": "Growing up in Quebec, Denis Villeneuve was a self-described \"nerd\" who dreamed of making science fiction films set on other worlds. He has now completed his third film in the blockbuster \"Dune\" trilogy based on Frank Herbert's classic books.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+       "url": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:10 AM",
+     "headline": "Extended interview: Denis Villeneuve on the \"Dune\" trilogy",
+     "summary": "In this web exclusive, Denis Villeneuve, the writer-director of \"Dune: Part Three,\" talks with correspondent Tracy Smith about his long-held fascination with Frank Herbert's classic science fiction stories.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Extended interview: Denis Villeneuve on the \"Dune\" trilogy",
+       "url": "https://www.cbsnews.com/video/extended-interview-denis-villeneuve-on-the-dune-trilogy/",
        "bias": 0
       }
      ]
@@ -486,211 +464,211 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-19",
-     "time": "6:27 PM",
-     "headline": "MEDIC: One seriously hurt after being struck by vehicle in east Charlotte",
-     "summary": "A person was hurt after being struck by a vehicle in east Charlotte Saturday afternoon.",
+     "date": "2026-12-20",
+     "time": "11:00 AM",
+     "headline": "3 Duke University student organizations suspended after hazing investigations",
+     "summary": "Three Duke University student organizations have been suspended following hazing investigations.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "MEDIC: One seriously hurt after being struck by vehicle in east Charlotte",
-       "url": "https://www.wsoctv.com/news/local/medic-one-seriously-hurt-after-being-struck-by-vehicle-east-charlotte/SA27Q5LI4JD27AVIYCAWDW5WVE/",
+       "title": "3 Duke University student organizations suspended after hazing investigations",
+       "url": "https://www.wsoctv.com/news/local/3-duke-university-student-organizations-suspended-after-hazing-investigations/IYTFFEWFRZDDJKW2CUVQTRUCEA/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "6:14 PM",
-     "headline": "Fatal crash investigation underway in south Charlotte",
-     "summary": "The Charlotte-Mecklenburg Police Department is investigating a fatal crash in south Charlotte.",
+     "date": "2026-12-20",
+     "time": "10:49 AM",
+     "headline": "Police investigating incident involving opossum at fraternity",
+     "summary": "The Murray Police Department in Kentucky is investigating an incident involving an opossum.",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "Fatal crash investigation underway in south Charlotte",
-       "url": "https://www.wsoctv.com/news/local/fatal-crash-investigation-underway-south-charlotte/P6W2J2B7MRH73HKFVMYVKSKS2U/",
+       "outlet": "WBTV",
+       "title": "Police investigating incident involving opossum at fraternity",
+       "url": "https://www.wbtv.com/2026/12/20/police-investigating-incident-involving-opossum-fraternity/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "5:55 PM",
-     "headline": "FORECAST: Another night in the 20s",
+     "date": "2026-12-20",
+     "time": "10:48 AM",
+     "headline": "Iredell-Statesville Schools names new principal at Statesville High School",
+     "summary": "Iredell-Statesville Schools has announced that Eric J. Puryear Sr. will take over as the new principal of Statesville High School.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Iredell-Statesville Schools names new principal at Statesville High School",
+       "url": "https://www.wsoctv.com/news/local/iredell-statesville-schools-names-new-principal-statesville-high-school/RXSJTFUUSBFFZNJ4F2WT6YFR4I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:30 AM",
+     "headline": "Gov. Josh Stein prepares for a new era in N.C. General Assembly",
+     "summary": "Governor Josh Stein is preparing for a different look with the North Carolina General Assembly.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Gov. Josh Stein prepares for a new era in N.C. General Assembly",
+       "url": "https://www.wsoctv.com/news/local/gov-josh-stein-prepares-new-era-nc-general-assembly/ACV2AHO5CBCMJDULDXDV5AMCXQ/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "10:06 AM",
+     "headline": "Charlotte City Council to discuss Military World Games and rezoning Monday",
+     "summary": "Charlotte City Council has two big topics on its agenda on Monday.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Charlotte City Council to discuss Military World Games and rezoning Monday",
+       "url": "https://www.wsoctv.com/news/local/charlotte-city-council-discuss-military-world-games-rezoning/7QGKECBBB5HRZEROLV4FBGEYXE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:54 AM",
+     "headline": "Former SC Gov. David Beasley seeks to bring civility back into politics",
+     "summary": "Former South Carolina Governor David Beasley has had a storied political career on both local and international stages. In August, he launched Breaking Bread Together, a national movement designed to bridge cultural, religious, and political divides in…",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "Former SC Gov. David Beasley seeks to bring civility back into politics",
+       "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-20/former-sc-gov-david-beasley-seeks-to-bring-civility-back-into-politics2",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:18 AM",
+     "headline": "Heavy rain could impact Christmas Eve travel in the Carolinas: What we’re tracking",
+     "summary": "Strong storms, widespread rain could arrive before Christmas",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Heavy rain could impact Christmas Eve travel in the Carolinas: What we’re tracking",
+       "url": "https://www.wbtv.com/2026/12/20/first-alert-heavy-rain-could-impact-christmas-eve-travel-carolinas/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:15 AM",
+     "headline": "A quiet & dry end to weekend before heavy rain on Christmas Eve in Charlotte region",
+     "summary": "Heavy rain, thunderstorms possible in Carolinas this week",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "A quiet & dry end to weekend before heavy rain on Christmas Eve in Charlotte region",
+       "url": "https://www.wbtv.com/2026/12/20/quiet-dry-end-weekend-before-heavy-rain-christmas-eve-charlotte-region/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:13 AM",
+     "headline": "CMS pays $16.8M for former AT&T regional headquarters",
+     "summary": "Charlotte-Mecklenburg Schools⁠ has acquired a recently renovated office building that it will use to consolidate employee services and workforce development programs.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMS pays $16.8M for former AT&T regional headquarters",
+       "url": "https://www.wsoctv.com/news/local/cms-pays-168m-former-att-regional-headquarters/F2QW3KAFOJAPJE2R76GNE3XC5E/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:10 AM",
+     "headline": "Man accused of shooting Lincoln County deputy with her own gun charged, officials say",
+     "summary": "Officials said three deputies struggled to subdue a man who grabbed a gun from a deputy’s holster.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Man accused of shooting Lincoln County deputy with her own gun charged, officials say",
+       "url": "https://www.wbtv.com/2026/12/20/man-accused-shooting-lincoln-county-deputy-with-her-own-gun-charged-officials-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "8:57 AM",
+     "headline": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
+     "summary": "Rahni Alasri was found guilty and sentenced after a 2025 wrong-way crash on Interstate 64 killed 29-year-old Alexander Whalen in St. Louis.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
+       "url": "https://www.wbtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "8:38 AM",
+     "headline": "New fast-casual restaurant brings Asian fusion to UNC Charlotte campus",
+     "summary": "A new fast-casual spot blending Indian, Japanese, and Vietnamese flavors has arrived in Charlotte’s University City.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "New fast-casual restaurant brings Asian fusion to UNC Charlotte campus",
+       "url": "https://www.wsoctv.com/news/local/new-fast-casual-restaurant-brings-asian-fusion-unc-charlotte-campus/WCMU5VPKHFD5BAN7MZEREBM4VM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "8:00 AM",
+     "headline": "Nearly 200 grams of suspected fentanyl seized; 2 arrested",
+     "summary": "Two people are facing drug trafficking charges after investigators seized nearly 200 grams of suspected fentanyl during a search of a Lancaster County home, according to the sheriff’s office.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Nearly 200 grams of suspected fentanyl seized; 2 arrested",
+       "url": "https://www.wsoctv.com/news/local/nearly-200-grams-suspected-fentanyl-seized-2-arrested/YMDDRD2V7BDVTOCOTY7ICFBB4I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "7:19 AM",
+     "headline": "Foxcroft Wine & Food files for Chapter 11 bankruptcy, plans to keep restaurants open",
+     "summary": "Four companies tied to Charlotte-based Foxcroft Wine & Food filed for Chapter 11 bankruptcy protection within minutes of each other on Dec. 15.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Foxcroft Wine & Food files for Chapter 11 bankruptcy, plans to keep restaurants open",
+       "url": "https://www.wsoctv.com/news/local/foxcroft-wine-food-files-chapter-11-bankruptcy-plans-keep-restaurants-open/UBJWIVLVZ5ADXG7OSIFYBVVNIA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "7:18 AM",
+     "headline": "FORECAST: Cold start, chilly but sunny day",
      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "FORECAST: Another night in the 20s",
-       "url": "https://www.wsoctv.com/weather/forecasts/forecast-another-night-20s/S227EF7APREIHHK6BCE2FVT2DY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:58 PM",
-     "headline": "One Accord hosts Operation Care Package event in Uptown for third year",
-     "summary": "One Accord is bringing a little extra warmth to those experiencing homelessness this holiday season.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "One Accord hosts Operation Care Package event in Uptown for third year",
-       "url": "https://www.wsoctv.com/news/local/one-accord-hosts-operation-care-package-event-uptown-third-year/BQLJQ4ZVYVGHPKOBODWPLIGGJY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:40 PM",
-     "headline": "Family honors teen killed in Kentucky crash with fund to help children go hunting",
-     "summary": "The family of a teen who died in a car crash is working to establish a legacy fund to help children share in an experience he loved: hunting.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Family honors teen killed in Kentucky crash with fund to help children go hunting",
-       "url": "https://www.wbtv.com/2026/12/19/family-honors-teen-killed-kentucky-crash-with-fund-help-children-go-hunting/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:35 PM",
-     "headline": "‘Hearts are heavy:’ Contractor dies after vehicle enters pond at South Carolina gold mine",
-     "summary": "A contract employee died at Haile Gold Mine on Thursday, Dec. 17.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Hearts are heavy:’ Contractor dies after vehicle enters pond at South Carolina gold mine",
-       "url": "https://www.wbtv.com/2026/12/19/hearts-are-heavy-contractor-dies-after-vehicle-enters-pond-south-carolina-gold-mine/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:35 PM",
-     "headline": "North Carolina’s lawsuit against TikTok moves forward",
-     "summary": "On Friday, the state Supreme Court ruled that the lawsuit can be argued in the state.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "North Carolina’s lawsuit against TikTok moves forward",
-       "url": "https://www.wsoctv.com/news/local/north-carolinas-lawsuit-against-tiktok-is-moving-forward/U76WMQ5N5FFVLPZCQELLFN2TCY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:27 PM",
-     "headline": "‘Screaming for help’: Man, 62, attacked, carjacked while getting gas",
-     "summary": "An Ohio man is recovering after he was attacked and his SUV was stolen at a Slavic Village gas station.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Screaming for help’: Man, 62, attacked, carjacked while getting gas",
-       "url": "https://www.wbtv.com/2026/12/19/screaming-help-man-62-attacked-carjacked-while-getting-gas/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "4:03 PM",
-     "headline": "Woman accused of animal cruelty after 63 cats were removed from her home",
-     "summary": "A Connecticut woman is accused of animal cruelty after authorities removed 63 cats from her home, police said.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Woman accused of animal cruelty after 63 cats were removed from her home",
-       "url": "https://www.wbtv.com/2026/12/19/woman-accused-animal-cruelty-after-63-cats-were-removed-her-home/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "3:29 PM",
-     "headline": "Charlotte woman convicted in squatting case charged in alleged $21 million tax refund scheme",
-     "summary": "El-Bey previously told WBTV she was part of the Moorish Nation and argued the court lacked jurisdiction over her.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Charlotte woman convicted in squatting case charged in alleged $21 million tax refund scheme",
-       "url": "https://www.wbtv.com/2026/12/19/charlotte-woman-convicted-squatting-case-charged-alleged-21-million-tax-refund-scheme/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "3:18 PM",
-     "headline": "Manhunt underway for Georgia murder suspect who escaped hospital, police say",
-     "summary": "Police are searching for a murder suspect who escaped from an Atlanta hospital.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Manhunt underway for Georgia murder suspect who escaped hospital, police say",
-       "url": "https://www.wbtv.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "3:05 PM",
-     "headline": "PETA urging NORAD to stop showing reindeer on its annual Santa tracker",
-     "summary": "PETA wants NORAD to leave Santa’s reindeer out of its Christmas Eve tracking display.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "PETA urging NORAD to stop showing reindeer on its annual Santa tracker",
-       "url": "https://www.wbtv.com/2026/12/19/peta-urging-norad-stop-showing-reindeer-its-annual-santa-tracker/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "2:57 PM",
-     "headline": "Water line breaks impact customers in Anson County",
-     "summary": "Two water line breaks are impacting customers in Anson County.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Water line breaks impact customers in Anson County",
-       "url": "https://www.wsoctv.com/news/local/water-line-breaks-impact-customers-anson-county/WYS6L3CIX5BOZKFXRL4H7VYEPA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "2:46 PM",
-     "headline": "Couple found dead in home were killed by a single bullet, sheriff says",
-     "summary": "One bullet was used to kill two people who were found dead inside an Ohio home, according to the sheriff.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Couple found dead in home were killed by a single bullet, sheriff says",
-       "url": "https://www.wbtv.com/2026/12/19/couple-found-dead-home-were-killed-by-single-bullet-sheriff-says/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "1:30 PM",
-     "headline": "Wake Forest University hires Fresno State’s Matt Entz as new head coach",
-     "summary": "Wake Forest University has named its next head football coach.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Wake Forest University hires Fresno State’s Matt Entz as new head coach",
-       "url": "https://www.wsoctv.com/news/local/wake-forest-university-hires-fresno-states-matt-entz-new-head-coach/FMHYLCQXKZDA5IY3VLVO3NLZ3A/",
+       "title": "FORECAST: Cold start, chilly but sunny day",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-cold-start-chilly-sunny-day/7SO4DJIOBJA5JD57QOIWZMFHK4/",
        "bias": 0
       }
      ]
@@ -702,217 +680,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-19",
-     "time": "7:40 PM",
-     "headline": "Follow live: Miami hosts Texas Tech in Round 1 of College Football Playoff",
-     "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
+     "date": "2026-12-20",
+     "time": "10:57 AM",
+     "headline": "World Darts Championship schedule and results",
+     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Follow live: Miami hosts Texas Tech in Round 1 of College Football Playoff",
-       "url": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
-       "bias": 0
-      },
-      {
-       "outlet": "CBS Sports",
-       "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+       "outlet": "BBC Sport",
+       "title": "World Darts Championship schedule and results",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:50 PM",
-     "headline": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
-     "summary": "Barkley has dealt with stingers throughout the 2026 season.",
+     "date": "2026-12-20",
+     "time": "10:52 AM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Broncos-Raiders, Lions-Vikings, NFL predictions",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Sunday's NFL games",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
-       "url": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Broncos-Raiders, Lions-Vikings, NFL predictions",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-broncos-raiders-lions-vikings-nfl-predictions/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:48 PM",
-     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-     "summary": "The full schedule for the 2026-27 college football bowl season",
+     "date": "2026-12-20",
+     "time": "10:50 AM",
+     "headline": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+     "summary": "SportsLine's model reveals its Dallas Cowboys vs. Los Angeles Rams picks and NFL best bets",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+       "title": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-spread-2026-week-15-nfl-picks/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:45 PM",
-     "headline": "College Football Playoff 2026: Quarterfinal first look",
-     "summary": "Previewing every quarterfinal matchup, including players to watch and how every team can win.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "College Football Playoff 2026: Quarterfinal first look",
-       "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:44 PM",
-     "headline": "Bill Self built Kansas after favorable court decisions, but there's no guarantee the roster will remain intact",
-     "summary": "Self responded to recent comments by Dan Hurley after No. 12 Kansas' rout of Ohio State at the CBS Sports Classic,",
+     "date": "2026-12-20",
+     "time": "10:35 AM",
+     "headline": "Cowboys vs. Rams odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "summary": "Here's a closer look at the top markets available at Kalshi for Cowboys vs. Rams as part of NFL Week 15 on Sunday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Bill Self built Kansas after favorable court decisions, but there's no guarantee the roster will remain intact",
-       "url": "https://www.cbssports.com/college-basketball/news/bill-self-kansas-jayhawks-roster-ohio-state-cbs-sports-classic/",
+       "title": "Cowboys vs. Rams odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+       "url": "https://www.cbssports.com/prediction/news/cowboys-rams-odds-week-15-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:44 PM",
-     "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NFL betting on Saturday",
+     "date": "2026-12-20",
+     "time": "10:34 AM",
+     "headline": "SportsLine Newsletter December 20, 2026",
+     "summary": "Sunday Betting Guide: NFL Week 15 picks including Bengals vs. Panthers, Cowboys vs. Rams and Lions vs. Vikings on 'SNF'",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bears-Bills, Miami-Texas Tech, NFL betting",
-       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-bills-bears-miami-texas-tech-nfl-betting/",
+       "title": "SportsLine Newsletter December 20, 2026",
+       "url": "https://www.cbssports.com/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:42 PM",
-     "headline": "Use DraftKings promo code to get $150 bonus bets for Bills vs. Bears, NFL on Saturday",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
+     "date": "2026-12-20",
+     "time": "10:32 AM",
+     "headline": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+     "summary": "Here's everything bettors need to know for Jets vs. Cardinals in NFL Week 15",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Use DraftKings promo code to get $150 bonus bets for Bills vs. Bears, NFL on Saturday",
-       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-nfl-saturday/",
+       "title": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+       "url": "https://www.cbssports.com/betting/news/jets-cardinals-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-sunday/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:39 PM",
-     "headline": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
+     "date": "2026-12-20",
+     "time": "10:24 AM",
+     "headline": "Ravens vs. Steelers odds, Week 15 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+     "summary": "Use the latest Polymarket promo code to make predictions for Ravens vs. Steelers in NFL Week 15",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
-       "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
+       "title": "Ravens vs. Steelers odds, Week 15 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+       "url": "https://www.cbssports.com/prediction/news/ravens-steelers-odds-week-15-nfl-predictions-polymarket-promo-code-cbssports-25-bonus/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:39 PM",
-     "headline": "Texas vs. Wake Forest: Rose Bowl preview, odds as Longhorns advance to College Football Playoff quarterfinals",
-     "summary": "Interim coach Justin Kramer will lead Wake Forest in the Granddaddy of Them All after Jake Dickert's exit to Michigan",
+     "date": "2026-12-20",
+     "time": "10:19 AM",
+     "headline": "Lions vs. Vikings odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+     "summary": "Best bets and betting preview for Vikings vs. Lions on Sunday Night Football",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Texas vs. Wake Forest: Rose Bowl preview, odds as Longhorns advance to College Football Playoff quarterfinals",
-       "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/",
+       "title": "Lions vs. Vikings odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+       "url": "https://www.cbssports.com/betting/news/lions-vs-vikings-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
-     "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
+     "date": "2026-12-20",
+     "time": "10:19 AM",
+     "headline": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
+     "summary": "SportsLine's team of Vegas experts and its proven model and experts to get you ready for Week 15 NFL betting",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
-       "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
+       "outlet": "CBS Sports",
+       "title": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
+       "url": "https://www.cbssports.com/betting/news/nfl-betting-guide-props-spreads-parlay-dfs-lineups-fantasy-football-picks-week-15-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "Iowa moves on in CFP with thrilling win, moving Ferentz to tears",
-     "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+     "date": "2026-12-20",
+     "time": "10:09 AM",
+     "headline": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15, Browns-Giants, Lions-Vikings, Packers-Dolphins",
+     "summary": "Sign up with the latest FanDuel promo code and wager on Sunday NFL Week 15 games to get your bonus bets",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Iowa moves on in CFP with thrilling win, moving Ferentz to tears",
-       "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+       "outlet": "CBS Sports",
+       "title": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15, Browns-Giants, Lions-Vikings, Packers-Dolphins",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-browns-giants-lions-vikings-packers-dolphins/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
-     "summary": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal.",
+     "date": "2026-12-20",
+     "time": "10:04 AM",
+     "headline": "Has Tribe created selection decision? SA-England player ratings",
+     "summary": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
-       "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
+       "outlet": "BBC Sport",
+       "title": "Has Tribe created selection decision? SA-England player ratings",
+       "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-     "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
+     "date": "2026-12-20",
+     "time": "10:03 AM",
+     "headline": "Iowa upset of Tennessee was vintage Kirk Ferentz football, as legendary coach collects greatest triumph yet",
+     "summary": "Classic blend of takeaways, special teams mastery and pure grit sent Ferentz and Hawkeyes to Cotton Bowl for CFP quarterfinal showdown with Notre Dame",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-       "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+       "outlet": "CBS Sports",
+       "title": "Iowa upset of Tennessee was vintage Kirk Ferentz football, as legendary coach collects greatest triumph yet",
+       "url": "https://www.cbssports.com/college-football/news/iowa-upset-tennessee-kirk-ferentz-greatest-triumph-college-football-playoff/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
-     "summary": "Vols players and coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee.",
+     "date": "2026-12-20",
+     "time": "10:00 AM",
+     "headline": "Lions vs. Vikings picks, predictions, player props: Brinson's NFL Week 15 best bets for Sunday Night Football",
+     "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday Night Football",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
-       "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
+       "outlet": "CBS Sports",
+       "title": "Lions vs. Vikings picks, predictions, player props: Brinson's NFL Week 15 best bets for Sunday Night Football",
+       "url": "https://www.cbssports.com/betting/news/lions-vs-vikings-picks-predictions-player-props-brinsons-nfl-week-15-best-bets-for-sunday-night-football/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "time": "7:38 PM",
-     "headline": "Kentucky keeps 'building,' tops North Carolina at MSG for 5th straight win",
-     "summary": "Malachi Moreno left the floor to a standing ovation at Madison Square Garden on Saturday night after he helped Kentucky author an impressive 105-74 victory over North Carolina at Madison Square Garden in New York, the Wildcats' fifth straight win.",
+     "date": "2026-12-20",
+     "time": "9:59 AM",
+     "headline": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "summary": "Here are the prediction markets available at Kalshi for Lions-Vikings SNF in NFL Week 15",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Kentucky keeps 'building,' tops North Carolina at MSG for 5th straight win",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50832333/malachi-moreno-leads-kentucky-rout-north-carolina-msg",
+       "outlet": "CBS Sports",
+       "title": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+       "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:55 AM",
+     "headline": "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
+     "summary": "Skip the low-payout chalk and find value on Malik Willis returning against Green Bay, Cam Skattebo and Texans running back Jawhar Jordan",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
+       "url": "https://www.cbssports.com/nfl/news/week-15-nfl-player-props-five-anytime-td-bets/",
        "bias": 0
       }
      ]
