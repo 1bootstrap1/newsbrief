@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-20T00:54:19Z",
+ "generated_at": "2026-12-20T00:58:21Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -705,6 +703,26 @@
    "items": [
     {
      "date": "2026-12-19",
+     "time": "7:40 PM",
+     "headline": "Follow live: Miami hosts Texas Tech in Round 1 of College Football Playoff",
+     "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Follow live: Miami hosts Texas Tech in Round 1 of College Football Playoff",
+       "url": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+       "bias": 0
+      },
+      {
+       "outlet": "CBS Sports",
+       "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "time": "7:50 PM",
      "headline": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
      "summary": "Barkley has dealt with stingers throughout the 2026 season.",
@@ -727,6 +745,20 @@
        "outlet": "CBS Sports",
        "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
        "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "time": "7:45 PM",
+     "headline": "College Football Playoff 2026: Quarterfinal first look",
+     "summary": "Previewing every quarterfinal matchup, including players to watch and how every team can win.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "College Football Playoff 2026: Quarterfinal first look",
+       "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
        "bias": 0
       }
      ]
@@ -803,112 +835,84 @@
     },
     {
      "date": "2026-12-19",
-     "time": "7:33 PM",
-     "headline": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
-     "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+     "time": "7:38 PM",
+     "headline": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
+     "summary": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
+       "outlet": "ESPN",
+       "title": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
+       "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "7:32 PM",
-     "headline": "Braylon Staley's brutal drop ends Tennessee's CFP dreams, but teammates refuse to let him shoulder blame",
-     "summary": "The junior wideout scored earlier in the fourth quarter and posted season highs across the board, but a crushing late miscue overshadowed a night filled with costly Tennessee blunders",
+     "time": "7:38 PM",
+     "headline": "Iowa moves on in CFP with thrilling win, moving Ferentz to tears",
+     "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Braylon Staley's brutal drop ends Tennessee's CFP dreams, but teammates refuse to let him shoulder blame",
-       "url": "https://www.cbssports.com/college-football/news/braylon-staley-tennessee-dropped-touchdown-college-football-playoff-loss-iowa/",
+       "outlet": "ESPN",
+       "title": "Iowa moves on in CFP with thrilling win, moving Ferentz to tears",
+       "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "7:22 PM",
-     "headline": "India's Kumar extends Asia record as Aspinall shines",
-     "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+     "time": "7:38 PM",
+     "headline": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
+     "summary": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "India's Kumar extends Asia record as Aspinall shines",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Montana QB Ah Yat taking 9,509 passing yards, 96 TDs to transfer portal",
+       "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "7:19 PM",
-     "headline": "Use FanDuel promo code to get $150 bonus bets for Texas Tech-Miami, College Football Playoff, Bills-Bears",
-     "summary": "Sign up to wager on a huge Saturday sports slate with the latest FanDuel promo code to get your bonus bets",
+     "time": "7:38 PM",
+     "headline": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+     "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Use FanDuel promo code to get $150 bonus bets for Texas Tech-Miami, College Football Playoff, Bills-Bears",
-       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texas-tech-miami-college-football-playoff-bills-bears/",
+       "outlet": "ESPN",
+       "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+       "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "7:16 PM",
-     "headline": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-     "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
+     "time": "7:38 PM",
+     "headline": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
+     "summary": "Vols players and coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+       "outlet": "ESPN",
+       "title": "'Got his back': Vols come to Staley's defense after crucial drop in CFP loss",
+       "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "time": "7:16 PM",
-     "headline": "Devin Haney vs. Liam Paro fight predictions, odds, start time undercard and more for title showdown",
-     "summary": "The pair of welterweight champions collide on Saturday night in San Francisco",
+     "time": "7:38 PM",
+     "headline": "Kentucky keeps 'building,' tops North Carolina at MSG for 5th straight win",
+     "summary": "Malachi Moreno left the floor to a standing ovation at Madison Square Garden on Saturday night after he helped Kentucky author an impressive 105-74 victory over North Carolina at Madison Square Garden in New York, the Wildcats' fifth straight win.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Devin Haney vs. Liam Paro fight predictions, odds, start time undercard and more for title showdown",
-       "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-start-time-undercard/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:16 PM",
-     "headline": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-     "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-       "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:15 PM",
-     "headline": "Calvert-Lewin hitting his peak and getting better - Dublin",
-     "summary": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Kentucky keeps 'building,' tops North Carolina at MSG for 5th straight win",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50832333/malachi-moreno-leads-kentucky-rout-north-carolina-msg",
        "bias": 0
       }
      ]
