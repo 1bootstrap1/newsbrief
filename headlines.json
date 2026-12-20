@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:00:19Z",
+ "generated_at": "2026-12-20T20:04:35Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -403,6 +403,20 @@
     },
     {
      "date": "2026-12-20",
+     "time": "2:57 PM",
+     "headline": "Iran orders one-day government shutdown to save energy",
+     "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Iran orders one-day government shutdown to save energy",
+       "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "time": "2:44 PM",
      "headline": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
      "summary": "NATO and Western officials accuse Russia of waging a campaign of sabotage and disruption across Europe to undermine support for Ukraine and destabilize governments. That campaign grew more disturbing after Russian missiles struck Polish territory last month.",
@@ -484,20 +498,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "1:50 PM",
-     "headline": "Manchester United in last place in the Premier League after losing to league leader Arsenal",
-     "summary": "",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Manchester United in last place in the Premier League after losing to league leader Arsenal",
-       "url": "https://abcnews.com/US/wireStory/manchester-united-place-premier-league-after-losing-league-139076095",
-       "bias": -1
-      }
-     ]
     }
    ]
   },
@@ -505,6 +505,34 @@
    "id": "local",
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
+    {
+     "date": "2026-12-20",
+     "time": "2:58 PM",
+     "headline": "CMPD officer seriously injured after driver crashes into patrol car",
+     "summary": "A Charlotte-Mecklenburg police officer was seriously injured after an impaired driver crashed into a patrol car during a traffic stop Saturday night, police said.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMPD officer seriously injured after driver crashes into patrol car",
+       "url": "https://www.wsoctv.com/news/local/cmpd-officer-seriously-injured-after-driver-crashes-into-patrol-car/7LSI75ZQCZFX3NYXZHAU2BNEAY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "2:57 PM",
+     "headline": "Murder suspect captured back at hospital after escape, authorities say",
+     "summary": "A murder suspect who escaped from an Atlanta hospital on Friday morning was apprehended back at the hospital Saturday.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Murder suspect captured back at hospital after escape, authorities say",
+       "url": "https://www.wbtv.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-20",
      "time": "1:45 PM",
@@ -686,34 +714,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "9:10 AM",
-     "headline": "Man accused of shooting Lincoln County deputy with her own gun charged, officials say",
-     "summary": "Officials said three deputies struggled to subdue a man who grabbed a gun from a deputy’s holster.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man accused of shooting Lincoln County deputy with her own gun charged, officials say",
-       "url": "https://www.wbtv.com/2026/12/20/man-accused-shooting-lincoln-county-deputy-with-her-own-gun-charged-officials-say/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "8:57 AM",
-     "headline": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
-     "summary": "Rahni Alasri was found guilty and sentenced after a 2025 wrong-way crash on Interstate 64 killed 29-year-old Alexander Whalen in St. Louis.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
-       "url": "https://www.wbtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -731,6 +731,20 @@
        "outlet": "BBC Sport",
        "title": "Watch Sportscene highlights of Sunday's Premiership action",
        "url": "https://www.bbc.co.uk/iplayer/episode/m00361vh?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "time": "3:01 PM",
+     "headline": "World Darts Championship schedule and results",
+     "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "World Darts Championship schedule and results",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
@@ -913,20 +927,6 @@
        "outlet": "CBS Sports",
        "title": "NFL DFS, Vikings vs. Lions: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
        "url": "https://www.cbssports.com/betting/news/nfl-dfs-vikings-lions-daily-fantasy-picks-lineup-advice-sunday-night-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "time": "1:08 PM",
-     "headline": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-     "summary": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
