@@ -1,32 +1,16 @@
 {
- "generated_at": "2026-12-21T20:13:07Z",
+ "generated_at": "2026-12-21T20:14:56Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
    "id": "world",
    "name": "World",
    "items": [
-    {
-     "date": "2026-12-21",
-     "time": "3:00 PM",
-     "headline": "US issues travel restrictions on four members of UK-based Palestine Action",
-     "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-       "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
     {
      "date": "2026-12-21",
      "time": "2:43 PM",
@@ -222,6 +206,20 @@
        "bias": 0
       }
      ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "12:56 PM",
+     "headline": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
+     "summary": "The company is worth more than is on offer, and it could set an example for other UK-listed takeover targets by holding out Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals There is an obvious reason why the potential takeover…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
+       "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+       "bias": -1
+      }
+     ]
     }
    ]
   },
@@ -326,6 +324,20 @@
        "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
        "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "3:10 PM",
+     "headline": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+     "summary": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business interests.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+       "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
+       "bias": 0
       }
      ]
     },
@@ -451,20 +463,6 @@
        "outlet": "CBS News",
        "title": "From the archives: Frankie Valli and \"Jersey Boys\"",
        "url": "https://www.cbsnews.com/video/from-the-archives-frankie-valli-and-jersey-boys/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:30 PM",
-     "headline": "Loophole lets Chinese firms access AI chips on U.S. soil",
-     "summary": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Loophole lets Chinese firms access AI chips on U.S. soil",
-       "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
        "bias": 0
       }
      ]
@@ -693,210 +691,210 @@
    "items": [
     {
      "date": "2026-12-21",
-     "time": "2:51 PM",
-     "headline": "Dave Richard's Week 15 Fantasy football winners and losers put Khalil Shakir in play as Jayden Daniels fades",
-     "summary": "Khalil Shakir solidifies his must-start status, while Jayden Daniels and Jacory Croskey-Merritt lose their playoff appeal",
+     "time": "3:07 PM",
+     "headline": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
+     "summary": "Boston College has suspended its men's hockey program until Jan. 9 over a hazing incident.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Dave Richard's Week 15 Fantasy football winners and losers put Khalil Shakir in play as Jayden Daniels fades",
-       "url": "https://www.cbssports.com/fantasy/football/news/dave-richards-2026-week-15-fantasy-football-winners-and-losers/",
+       "outlet": "ESPN",
+       "title": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
+       "url": "https://www.espn.com/college-sports/story/_/id/50850586/bc-suspends-hockey-team-jan-9-hazing",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:43 PM",
-     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
+     "time": "3:07 PM",
+     "headline": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
+     "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-       "url": "https://www.cbssports.com/betting/news/arkansas/",
+       "outlet": "ESPN",
+       "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
+       "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:40 PM",
-     "headline": "Fantasy basketball Week 10 start/sit: Bennett Stirtz offers holiday upside, Fred VanVleet sits",
-     "summary": "Bennett Stirtz and Aaron Nesmith stand to benefit from injuries, while Fred VanVleet and Jabari Smith face two-game slates",
+     "time": "3:07 PM",
+     "headline": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
+     "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Fantasy basketball Week 10 start/sit: Bennett Stirtz offers holiday upside, Fred VanVleet sits",
-       "url": "https://www.cbssports.com/fantasy/basketball/news/fantasy-basketball-week-10-startsit-bennett-stirtz-offers-holiday-upside/",
+       "outlet": "ESPN",
+       "title": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
+       "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:40 PM",
-     "headline": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-     "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
+     "time": "3:07 PM",
+     "headline": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+     "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-       "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-quarterfinals-2026-27/",
+       "outlet": "ESPN",
+       "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+       "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:38 PM",
-     "headline": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
-     "summary": "Gennaro Gattuso's league-leading Lazio will face Inter at the San Siro with the first trophy of the Italian season on the line",
+     "time": "3:07 PM",
+     "headline": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
+     "summary": "Kentucky hit No. 5 in the AP Top 25 women's basketball poll for the first time in 13 years, while the top four teams stayed the same with South Carolina at No. 1.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
-       "url": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy/",
+       "outlet": "ESPN",
+       "title": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
+       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:18 PM",
-     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-     "summary": "The full schedule for the 2026-27 college football bowl season",
+     "time": "3:07 PM",
+     "headline": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
+     "summary": "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\"",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+       "outlet": "ESPN",
+       "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
+       "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:16 PM",
-     "headline": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
-     "summary": "Irving reportedly has \"positive communication\" with the team amid a personal situation that has played out in public",
+     "time": "3:07 PM",
+     "headline": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
+     "summary": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
-       "url": "https://www.cbssports.com/nfl/news/bucky-irving-doing-better-hinting-retirement-buccaneers-support-star-rb-personal-matter/",
+       "outlet": "ESPN",
+       "title": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:03 PM",
-     "headline": "Burnley under transfer embargo for late accounts",
-     "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+     "time": "3:07 PM",
+     "headline": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events",
+     "summary": "Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Burnley under transfer embargo for late accounts",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events",
+       "url": "https://www.espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:00 PM",
-     "headline": "Why Shohei Ohtani isn't chasing a Cy Young anymore: 'Not the top priority'",
-     "summary": "Ohtani is prioritizing his overall 'balance' and health, rather than hunting for awards, after an injury-riddled 2026 season",
+     "time": "3:07 PM",
+     "headline": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
+     "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Why Shohei Ohtani isn't chasing a Cy Young anymore: 'Not the top priority'",
-       "url": "https://www.cbssports.com/mlb/news/shohei-ohtani-cy-young-priority-dodgers/",
+       "outlet": "ESPN",
+       "title": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
+       "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:56 PM",
-     "headline": "College basketball rankings: Virginia jumps after win over UConn, Kentucky back in AP Top 25 poll",
-     "summary": "Kentucky is the first men's college basketball program with 1,000 appearances in the AP Top 25 poll",
+     "time": "3:06 PM",
+     "headline": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
+     "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out, from 'Dog in Him' and YAC Kings, to Upset of the Year and more.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College basketball rankings: Virginia jumps after win over UConn, Kentucky back in AP Top 25 poll",
-       "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-virginia-uconn-kentucky/",
+       "outlet": "ESPN",
+       "title": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
+       "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:55 PM",
-     "headline": "No time to waste: College Football Playoff first-round losers face major roster questions in 2027",
-     "summary": "From quarterback battles to retaining top playmakers, Boise State, Indiana, Tennessee and Texas Tech face critical decisions this offseason",
+     "time": "2:58 PM",
+     "headline": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
+     "summary": "Izzy Starck has played two NCAA volleyball seasons and won national championships with two different teams. How? There's no easy answer.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "No time to waste: College Football Playoff first-round losers face major roster questions in 2027",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-first-round-losers-offseason-questions-2027/",
+       "outlet": "ESPN",
+       "title": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
+       "url": "https://www.espn.com/college-sports/story/_/id/50842809/izzy-starck-pitt-volleyball-national-championship",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:53 PM",
-     "headline": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
-     "summary": "Virginia surges up, and UConn falls in the Top 25 & 1 rankings following the Cavaliers' big win in Madison Square Garden. Nebraska checks in at No. 21",
+     "time": "2:58 PM",
+     "headline": "Way-Too-Early Top 10 for 2027: Can Pitt repeat?",
+     "summary": "Pitt will be the defending champion in 2027. Wisconsin's young stars will be a year older. Who lands on top in the Way-Too-Early Top 10?",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College basketball rankings: Nebraska's Braden Frager drops 44 points for the now 12-1 Cornhuskers",
-       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-nebraskas-braden-frager-drops-44-points-top-25-and-1/",
+       "outlet": "ESPN",
+       "title": "Way-Too-Early Top 10 for 2027: Can Pitt repeat?",
+       "url": "https://www.espn.com/college-sports/story/_/id/50823010/ncaa-women-volleyball-way-too-early-top-10-2027",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:40 PM",
-     "headline": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
-     "summary": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
+     "time": "2:56 PM",
+     "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+     "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
-       "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency/",
+       "outlet": "ESPN",
+       "title": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+       "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:38 PM",
-     "headline": "PGA Tour schedule: Fall slate reduced to six tournaments in 2027 ahead of new model debuting in 2028",
-     "summary": "Players face a condensed race to finish inside the top 95 and secure lucrative spots in the upper-tier Championship Series before the new format arrives",
+     "time": "2:56 PM",
+     "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
+     "summary": "Our reporters react to each game on Saturday and Sunday.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "PGA Tour schedule: Fall slate reduced to six tournaments in 2027 ahead of new model debuting in 2028",
-       "url": "https://www.cbssports.com/golf/news/pga-tour-schedule-fall-six-tournaments-in-2027/",
+       "outlet": "ESPN",
+       "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
+       "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:33 PM",
-     "headline": "Kalshi cricket 2026: How to trade on cricket prediction markets",
-     "summary": "You can use Kalshi prediction markets to trade event contracts during cricket matches",
+     "time": "2:55 PM",
+     "headline": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
+     "summary": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Kalshi cricket 2026: How to trade on cricket prediction markets",
-       "url": "https://www.cbssports.com/prediction/news/kalshi-cricket/",
+       "outlet": "ESPN",
+       "title": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
+       "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
        "bias": 0
       }
      ]
