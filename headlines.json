@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:19:13Z",
+ "generated_at": "2026-12-22T03:19:55Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,20 +13,6 @@
    "id": "world",
    "name": "World",
    "items": [
-    {
-     "date": "2026-12-21",
-     "time": "10:03 PM",
-     "headline": "UN Security Council recommends Catherine Pollard as interim chief",
-     "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "UN Security Council recommends Catherine Pollard as interim chief",
-       "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
     {
      "date": "2026-12-21",
      "time": "9:35 PM",
@@ -220,6 +206,20 @@
        "title": "Sirens sound as Kuwait comes under Iranian attack",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:18 PM",
+     "headline": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+     "summary": "Kuwait's military says its air defenses shot down enemy missiles and drones as Iran's Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+       "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+       "bias": 1
       }
      ]
     }
