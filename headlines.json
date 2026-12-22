@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:57:34Z",
+ "generated_at": "2026-12-22T17:58:44Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -15,7 +15,7 @@
    "items": [
     {
      "date": "2026-12-22",
-     "time": "11:48 AM",
+     "time": "12:58 PM",
      "headline": "Six members of Maradona's medical team guilty of contributing to his death",
      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to…",
      "sources": [
@@ -112,6 +112,20 @@
        "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
        "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "time": "12:30 PM",
+     "headline": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+     "summary": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+       "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -224,20 +238,6 @@
        "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "11:41 AM",
-     "headline": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-     "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-       "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
       }
      ]
     }
@@ -489,6 +489,20 @@
    "items": [
     {
      "date": "2026-12-22",
+     "time": "12:51 PM",
+     "headline": "Man faces multiple charges following alleged sexual assault involving a child",
+     "summary": "On Dec. 14, the Catawba County Sheriff’s Office received a report of an alleged sexual assault involving a child.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Man faces multiple charges following alleged sexual assault involving a child",
+       "url": "https://www.wsoctv.com/news/local/man-faces-multiple-charges-following-alleged-sexual-assault-involving-child/DYSSBGLF2NETNI3MDSLMYFDXKA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "time": "12:45 PM",
      "headline": "‘Tripledemic’ concerns grow after outbreaks of COVID-19, flu and RSV",
      "summary": "Low vaccination rates and holiday gatherings may drive the simultaneous rise of COVID-19, flu, and RSV cases this season.",
@@ -682,20 +696,6 @@
        "bias": 0
       }
      ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "11:25 AM",
-     "headline": "Upscale steakhouse to end decades-long run in Uptown",
-     "summary": "Morton’s The Steakhouse will permanently close its Uptown location after a 32-year run at The Carillon building.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Upscale steakhouse to end decades-long run in Uptown",
-       "url": "https://www.wsoctv.com/your704/upscale-steakhouse-end-decades-long-run-uptown/SN4S4X5ABBAJRD5V5TPYBKAWSQ/",
-       "bias": 0
-      }
-     ]
     }
    ]
   },
@@ -703,6 +703,20 @@
    "id": "sports",
    "name": "Sports",
    "items": [
+    {
+     "date": "2026-12-22",
+     "time": "12:58 PM",
+     "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Six members of Maradona's medical team guilty of contributing to his death",
+       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
     {
      "date": "2026-12-22",
      "time": "12:56 PM",
@@ -895,20 +909,6 @@
        "outlet": "CBS Sports",
        "title": "Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
        "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-week-16-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "time": "12:02 PM",
-     "headline": "Memphis football player Xavier Miles dies after medical emergency at practice facility",
-     "summary": "Miles, who previously played at Syracuse and Charlotte, suffered an emergency at the team facility on Monday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Memphis football player Xavier Miles dies after medical emergency at practice facility",
-       "url": "https://www.cbssports.com/college-football/news/xavier-miles-dies-memphis-football-medical-emergency-practice/",
        "bias": 0
       }
      ]
