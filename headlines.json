@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-21T20:14:56Z",
+ "generated_at": "2026-12-22T03:19:13Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -13,13 +15,153 @@
    "items": [
     {
      "date": "2026-12-21",
-     "time": "2:43 PM",
-     "headline": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
-     "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according…",
+     "time": "10:03 PM",
+     "headline": "UN Security Council recommends Catherine Pollard as interim chief",
+     "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "UN Security Council recommends Catherine Pollard as interim chief",
+       "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:35 PM",
+     "headline": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+     "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+       "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+       "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:33 PM",
+     "headline": "SpaceX catches Starship booster, part one of double catch",
+     "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "SpaceX catches Starship booster, part one of double catch",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:26 PM",
+     "headline": "Eisenkot leaves for first meeting with President Trump",
+     "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Eisenkot leaves for first meeting with President Trump",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:17 PM",
+     "headline": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+     "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+       "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:00 PM",
+     "headline": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+     "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+       "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:52 PM",
+     "headline": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+     "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:35 PM",
+     "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:31 PM",
+     "headline": "Six-storey building collapses in Konya, Turkiye",
+     "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Six-storey building collapses in Konya, Turkiye",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:12 PM",
+     "headline": "Poland detains four suspected of Russia-linked arson plots",
+     "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Poland detains four suspected of Russia-linked arson plots",
+       "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:59 PM",
+     "headline": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+     "summary": "This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
        "bias": -1
       }
@@ -27,196 +169,56 @@
     },
     {
      "date": "2026-12-21",
-     "time": "2:35 PM",
-     "headline": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-     "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-       "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:13 PM",
-     "headline": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
-     "summary": "Philip Young given 24-year minimum term, with four others he invited to family home also jailed and a fifth to be sentenced A woman who was raped and sexually abused by her ex-husband and strangers he had recruited online has been hailed as a “hero of our…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
-       "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:12 PM",
-     "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:58 PM",
-     "headline": "Two polar bears killed in Iceland after rare sighting in country",
-     "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Two polar bears killed in Iceland after rare sighting in country",
-       "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:48 PM",
-     "headline": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
-     "summary": "Severe weather downs power lines and hampers Christmas travel, leaving crowds stranded at Seattle-Tacoma airport Heavy rain and snow in the Pacific north-west brought travel to a standstill at Seattle’s airport, left passengers on one flight stuck on the…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
-       "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:41 PM",
-     "headline": "Will Benjamin Netanyahu be able to make a comeback?",
-     "summary": "Israel’s former prime minister calls on supporters to demonstrate.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Will Benjamin Netanyahu be able to make a comeback?",
-       "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:35 PM",
-     "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-     "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-       "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:26 PM",
-     "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-     "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-       "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:20 PM",
-     "headline": "Mexico warns against military action in Cuba amid U.S. pressure",
-     "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership.",
+     "time": "7:44 PM",
+     "headline": "Ukraine increasingly relying on F-16s to counter Russian drones",
+     "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Mexico warns against military action in Cuba amid U.S. pressure",
-       "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+       "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+       "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:07 PM",
-     "headline": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
-     "summary": "Berlin police counterterrorism units arrested a 23-year-old allegedly linked to Islamist networks after he entered a Christmas market despite a personal ban.",
+     "time": "7:41 PM",
+     "headline": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+     "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+       "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:27 PM",
+     "headline": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+     "summary": "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime's priorities.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
-       "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
+       "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+       "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
        "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:05 PM",
-     "headline": "Catching chemical rapists requires paradigm shift in policing, official says",
-     "summary": "NCA deputy director says officers turning to tactics used against organised crime to identify sex offender networks Catching so-called chemical rapists like Philip Young who use online networks to arrange their crimes requires a “paradigm shift” in police…",
+     "time": "7:20 PM",
+     "headline": "Sirens sound as Kuwait comes under Iranian attack",
+     "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
      "sources": [
       {
-       "outlet": "The Guardian",
-       "title": "Catching chemical rapists requires paradigm shift in policing, official says",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:00 PM",
-     "headline": "Manchester City owners received £110m in taxpayer-funded property loans",
-     "summary": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home The billionaire owners of Manchester City received £110m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a single affordable…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Manchester City owners received £110m in taxpayer-funded property loans",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "12:59 PM",
-     "headline": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-     "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-       "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "12:56 PM",
-     "headline": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
-     "summary": "The company is worth more than is on offer, and it could set an example for other UK-listed takeover targets by holding out Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals There is an obvious reason why the potential takeover…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
-       "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+       "outlet": "Al Jazeera",
+       "title": "Sirens sound as Kuwait comes under Iranian attack",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -229,7 +231,93 @@
    "items": [
     {
      "date": "2026-12-21",
-     "time": "2:49 PM",
+     "time": "7:43 PM",
+     "headline": "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole",
+     "summary": "Ruby Franke, a parenting advice YouTuber who in 2024 was convicted of abusing her children, will remain in prison for at least five more years after a Utah parole board on Monday declined to grant her parole.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole",
+       "url": "https://www.pbs.org/newshour/nation/parenting-influencer-ruby-franke-convicted-of-child-abuse-in-utah-not-granted-parole",
+       "bias": 0
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Ruby Franke, YouTuber convicted of child abuse, denied parole",
+       "url": "https://www.cbsnews.com/news/ruby-franke-denied-parole-utah-2032/",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse, not granted parole",
+       "url": "https://abcnews.com/US/wireStory/parenting-advice-youtuber-ruby-franke-convicted-child-abuse-139105999",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:18 PM",
+     "headline": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+     "summary": "The same jury that returned a guilty verdict on more than 20 charges will return to U.S. District Court early next year to decide whether Payton Gendron, 23, will receive a death sentence.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+       "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
+       "bias": 0
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+       "url": "https://www.pbs.org/newshour/nation/man-who-killed-10-black-people-at-buffalo-market-is-convicted-of-hate-crimes-could-get-death-sentence",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:30 PM",
+     "headline": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
+     "summary": "The \"looksmaxxing\" livestreamer Braden Peters, known as Clavicular, pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family's Cape Cod home.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
+       "url": "https://www.pbs.org/newshour/nation/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+       "url": "https://abcnews.com/US/wireStory/looksmaxxing-streamer-clavicular-pleads-guilty-rape-17-year-139093870",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:23 PM",
+     "headline": "Taxpayer-funded scholarships have been a saving grace for Catholic schools in decline",
+     "summary": "The state of Florida has gained more Catholic school students than any other over the past decade, at a time when most dioceses across the U.S. saw enrollment drop.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Taxpayer-funded scholarships have been a saving grace for Catholic schools in decline",
+       "url": "https://www.pbs.org/newshour/education/taxpayer-funded-scholarships-have-been-a-saving-grace-for-catholic-schools-in-decline",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "How taxpayer-funded scholarships became a saving grace for Catholic school decline",
+       "url": "https://abcnews.com/US/wireStory/taxpayer-funded-scholarships-saving-grace-catholic-school-decline-139071734",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:14 PM",
      "headline": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
      "summary": "Sen. Amy Klobuchar, said Monday she plans to appoint a fellow Minnesota Democrat, Rep. Kelly Morrison, to fill her seat once she is sworn in as governor of the state next month.",
      "sources": [
@@ -249,220 +337,140 @@
     },
     {
      "date": "2026-12-21",
-     "time": "1:04 PM",
-     "headline": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
-     "summary": "Lance Henriksen, the intense and versatile character actor with a gravelly voice and sunken cheeks known for playing the android Bishop in several \"Alien\" movies, an LAPD homicide detective in \"The Terminator\" and a former FBI agent in the series…",
+     "time": "10:06 PM",
+     "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
      "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86",
-       "url": "https://www.pbs.org/newshour/arts/actor-lance-henriksen-star-of-millennium-and-aliens-dies-at-86",
-       "bias": 0
-      },
       {
        "outlet": "CBS News",
-       "title": "\"Aliens\" actor Lance Henriksen dies at 86",
-       "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
+       "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "11:53 AM",
-     "headline": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
-     "summary": "Rising some four stories above the Ohio River in Indiana, this pyramid-like monument still leaves archaeologists wondering just how long it took the region's early inhabitants to build this ancient earthen structure.",
+     "time": "9:48 PM",
+     "headline": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+     "summary": "Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.",
      "sources": [
       {
-       "outlet": "PBS NewsHour",
-       "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
-       "url": "https://www.pbs.org/newshour/nation/its-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-in-indiana",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Winter solstice aligns with historic Angel Mounds in Indiana",
-       "url": "https://abcnews.com/US/wireStory/displayed-precision-centuries-winter-solstice-aligns-historic-angel-139083592",
-       "bias": -1
+       "outlet": "Fox News",
+       "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+       "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+       "bias": 1
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "10:12 AM",
+     "time": "9:10 PM",
+     "headline": "Judge orders release of woman in ICE arrest video at Seattle airport",
+     "summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+       "url": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:48 PM",
+     "headline": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+     "summary": "Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+       "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:51 PM",
+     "headline": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+     "summary": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+       "url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:49 PM",
+     "headline": "Surfers try out giant waves hitting California coast: \"Worst wipeout\"",
+     "summary": "Over the weekend, waves as high as 30 feet rolled into Mavericks, 25 miles south of San Francisco. Jonathan Vigliotti shows how some surfers took on the giant waves.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Surfers try out giant waves hitting California coast: \"Worst wipeout\"",
+       "url": "https://www.cbsnews.com/video/surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:48 PM",
      "headline": "Frankie Valli, Four Seasons frontman, dies at 92",
-     "summary": "Valli, his story known to Broadway audiences through the Tony-winning smash \"Jersey Boys,\" died surrounded by relatives and close friends, his family said in a statement posted to social media.",
+     "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
      "sources": [
       {
        "outlet": "CBS News",
        "title": "Frankie Valli, Four Seasons frontman, dies at 92",
        "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
        "bias": 0
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Frankie Valli, Four Seasons frontman with enduring falsetto, dies at 92",
-       "url": "https://www.pbs.org/newshour/arts/frankie-valli-four-seasons-frontman-with-enduring-falsetto-dies-at-92",
-       "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "9:46 AM",
-     "headline": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-     "summary": "U.S. President Trump describes chips made in Taiwan as \"made in China,\" sparking confusion. His comments on Friday have led some to question whether it was a slip or a shift in U.S. policy toward Taiwan.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-       "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR",
-       "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "3:10 PM",
-     "headline": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-     "summary": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business interests.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-       "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
-     "summary": "A majority of Democratic voters say they’re frustrated by the state of politics, new data from The POLITICO Poll shows. More than half say they feel angry.",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "Democrats rode a wave of frustration to power in 2026. Voters are still angry.",
-       "url": "https://www.politico.com/news/2026/12/21/poll-democrat-voters-emotions-01223081",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "3:00 PM",
-     "headline": "Trump admin. would give some stay-at-home parents subsidies",
-     "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
+     "time": "7:47 PM",
+     "headline": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
+     "summary": "Iconic singer Frankie Valli died of pneumonia over the weekend at age 92. Anthony Mason takes a look at his life and music.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Trump admin. would give some stay-at-home parents subsidies",
-       "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
+       "title": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
+       "url": "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:57 PM",
-     "headline": "It's not that hard for AI to dig up your secrets",
-     "summary": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
+     "time": "7:45 PM",
+     "headline": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+     "summary": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "It's not that hard for AI to dig up your secrets",
-       "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+       "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+       "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:56 PM",
-     "headline": "More staffers departing as Miller puts his mark on White House",
-     "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+     "time": "7:44 PM",
+     "headline": "Ukraine increasingly relying on F-16s to counter Russian drones",
+     "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "More staffers departing as Miller puts his mark on White House",
-       "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:55 PM",
-     "headline": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
-     "summary": "Groups like the American Gaming Association expressed concerns about its impact on state and tribal regulation of sports betting.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
-       "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:47 PM",
-     "headline": "RSV cases are rising nationwide, later than usual",
-     "summary": "Cases of RSV are starting to tick up across the country.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "RSV cases are rising nationwide, later than usual",
-       "url": "https://www.nbcnews.com/health/health-news/rsv-cases-are-rising-nationwide-later-usual-rcna615821",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:46 PM",
-     "headline": "Trump administration wants to pay some parents to stay at home with their children",
-     "summary": "Announced by Health and Human Services on Monday, the proposal aims to encourage traditional family roles by supporting married couples with one parent at home.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Trump administration wants to pay some parents to stay at home with their children",
-       "url": "https://www.pbs.org/newshour/health/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:45 PM",
-     "headline": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
-     "summary": "Nvidia CEO Jensen Huang told employees in a company-wide memo that he had let them down this year.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
-       "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:31 PM",
-     "headline": "From the archives: Frankie Valli and \"Jersey Boys\"",
-     "summary": "Singer Frankie Valli, frontman of the Four Seasons, died on Dec. 20, 2026 at age 92. In this April 1, 2007 \"Sunday Morning\" story, Randall Pinkston talked with Valli – who was still performing with the same intensity as when he began his career – about the…",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "From the archives: Frankie Valli and \"Jersey Boys\"",
-       "url": "https://www.cbsnews.com/video/from-the-archives-frankie-valli-and-jersey-boys/",
+       "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+       "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
        "bias": 0
       }
      ]
@@ -475,49 +483,105 @@
    "items": [
     {
      "date": "2026-12-21",
-     "time": "2:56 PM",
-     "headline": "Suspected home intruder killed when homeowner shoots him multiple times, deputies say",
-     "summary": "A Florida homeowner shot and killed a suspected intruder early Sunday, according to the Sarasota County Sheriff’s Office.",
+     "time": "10:16 PM",
+     "headline": "Tracking widespread rain, storm chances into Christmas Eve in the Carolinas",
+     "summary": "Storms could become severe and could bring damaging winds, isolated tornadoes",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Suspected home intruder killed when homeowner shoots him multiple times, deputies say",
-       "url": "https://www.wbtv.com/2026/12/21/suspected-home-intruder-killed-when-homeowner-shoots-him-multiple-times-deputies-say/",
+       "title": "Tracking widespread rain, storm chances into Christmas Eve in the Carolinas",
+       "url": "https://www.wbtv.com/2026/12/22/tracking-widespread-rain-storm-chances-thru-christmas-eve-carolinas/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:52 PM",
-     "headline": "Man faces charges for meth sales and plotting to kill witness",
-     "summary": "A multi-county drug and retaliation investigation has resulted in a six-count federal indictment against Jatwane Demetrius Cole, charging him with distributing methamphetamine and plotting to kill a witness.",
+     "time": "10:12 PM",
+     "headline": "FORECAST: Heavy rain, gusty winds expected across the Carolinas ahead of Christmas",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Man faces charges for meth sales and plotting to kill witness",
-       "url": "https://www.wsoctv.com/news/local/man-faces-charges-meth-sales-plotting-kill-witness/ZZT66U6IJNET3LJ3KDDKO63GDY/",
+       "title": "FORECAST: Heavy rain, gusty winds expected across the Carolinas ahead of Christmas",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-heavy-rain-gusty-winds-expected-across-carolinas-ahead-christmas/FDN6V5UY2RDRFGHOQH2IZGD6CI/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:46 PM",
-     "headline": "A’ja Wilson, Bam Adebayo announce they’re expecting",
-     "summary": "WNBA superstar A'ja Wilson and NBA's Bam Adebayo will welcome their first child early next year.",
+     "time": "9:58 PM",
+     "headline": "Watch: A look at honeybees’ important role, why they’re at risk, and what’s being done",
+     "summary": "Watch WBTV’s ‘Changing Carolinas: Guardians of the Hive’ special here",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Watch: A look at honeybees’ important role, why they’re at risk, and what’s being done",
+       "url": "https://www.wbtv.com/2026/12/16/live-stream-look-honeybees-important-role-why-theyre-risk-whats-being-done/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:57 PM",
+     "headline": "Charlotte City Council weighs canceling Military World Games amid safety concerns",
+     "summary": "Members of the Charlotte City Council warned they may cancel the Military World Games entirely as significant questions remain following a meeting with event organizers yesterday evening.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "A’ja Wilson, Bam Adebayo announce they’re expecting",
-       "url": "https://www.wsoctv.com/news/trending/aja-wilson-bam-adebayo-announce-theyre-expecting/OY7P57RE7RFWZKFANA44UHQ7AY/",
+       "title": "Charlotte City Council weighs canceling Military World Games amid safety concerns",
+       "url": "https://www.wsoctv.com/news/local/charlotte-city-council-weighs-canceling-world-military-games-amid-safety-concerns/YFFLFH5R5ZESFDMM3RAUHADOHE/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:25 PM",
+     "time": "9:45 PM",
+     "headline": "Watch: Forget ‘new year, new me.’ Coffee & Conversations guests guide us toward change that lasts",
+     "summary": "A Coffee & Conversations episode about bravery",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Watch: Forget ‘new year, new me.’ Coffee & Conversations guests guide us toward change that lasts",
+       "url": "https://www.wbtv.com/2026/12/22/watch-forget-new-year-new-me-coffee-conversations-guests-guide-us-toward-change-that-lasts/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:25 PM",
+     "headline": "Daycare teacher charged with 6 felonies after child’s broken femur investigation",
+     "summary": "Amy S. Reeser, 55, is charged with six counts of aggravated battery across three criminal cases in Tazewell County.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Daycare teacher charged with 6 felonies after child’s broken femur investigation",
+       "url": "https://www.wbtv.com/2026/12/22/daycare-teacher-charged-with-6-felonies-after-childs-broken-femur-investigation/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "9:05 PM",
+     "headline": "CMS releases overview of report on conflicts of interest",
+     "summary": "The Charlotte-Mecklenburg school board shared general findings from an internal review on board conflicts of interest. The board says the report found “governance concern,” but offered few specifics.",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "CMS releases overview of report on conflicts of interest",
+       "url": "https://www.wfae.org/education/2026-12-21/cms-releases-overview-of-report-on-conflicts-of-interest",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "8:11 PM",
      "headline": "Elderly couple killed in North Carolina house fire: What we know",
      "summary": "The deadly house fire was sparked in Anson County.",
      "sources": [
@@ -531,154 +595,98 @@
     },
     {
      "date": "2026-12-21",
-     "time": "2:19 PM",
-     "headline": "Chi McBride’s cause of death released",
-     "summary": "The official cause of death for \"Boston Public\" and \"Hawaii Five-0\" actor Chi McBride is revealed.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Chi McBride’s cause of death released",
-       "url": "https://www.wsoctv.com/news/trending/chi-mcbrides-cause-death-released/5ZLINFNWXZGSZIVZ5HL7PA7DTE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "2:13 PM",
-     "headline": "Costco CEO says company is passing tariff refunds to customers. Here are some discounted products",
-     "summary": "Costco says it is passing tariff refunds to shoppers through price cuts on popular products, including Kirkland coffee, steaks and baby wipes.",
+     "time": "8:10 PM",
+     "headline": "Carolina Panthers fans celebrate back-to-back NFC South titles",
+     "summary": "“Yesterday’s game, it was, it was like it was 10 years ago.\"",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Costco CEO says company is passing tariff refunds to customers. Here are some discounted products",
-       "url": "https://www.wbtv.com/2026/12/21/costco-ceo-says-company-is-passing-tariff-refunds-customers-here-are-some-discounted-products/",
+       "title": "Carolina Panthers fans celebrate back-to-back NFC South titles",
+       "url": "https://www.wbtv.com/2026/12/21/panthers-fans-celebrate-back-to-back-nfc-south-titles/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:04 PM",
-     "headline": "Winter Solstice: When does winter officially begin?",
-     "summary": "Earth's Northern Hemisphere tilts furthest from the sun today, bringing the shortest day of the year.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Winter Solstice: When does winter officially begin?",
-       "url": "https://www.wsoctv.com/news/trending/winter-solstice-when-does-winter-officially-begin/GN66IZUJRVCWHNPCL6FU54S2OM/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:54 PM",
-     "headline": "York County raising utility connection fees for first time in decades",
-     "summary": "For the first time in decades, York County is increasing its capacity impact fees for utility customers.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "York County raising utility connection fees for first time in decades",
-       "url": "https://www.wsoctv.com/news/local/york-county-raising-utility-connection-fees-first-time-decades/C3G6QBWHONE33PEOPAS7MY6X6E/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:49 PM",
-     "headline": "California becomes first state to ban fabrication of engineered stone countertops",
-     "summary": "California has become the first state in the country to ban the fabrication of engineered stone, a material used to make kitchen and bathroom countertops.",
+     "time": "8:02 PM",
+     "headline": "President Trump touts Trump accounts",
+     "summary": "President Donald Trump urges parents to make certain their children are signed up for \"Trump accounts,\" with Elon Musk added his stock to the mix.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "California becomes first state to ban fabrication of engineered stone countertops",
-       "url": "https://www.wbtv.com/2026/12/21/california-becomes-first-state-ban-fabrication-engineered-stone-countertops/",
+       "title": "President Trump touts Trump accounts",
+       "url": "https://www.wbtv.com/2026/12/22/president-trump-touts-trump-accounts/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:34 PM",
-     "headline": "6 dead, 4 remain hospitalized after drinking tainted alcohol at wedding, authorities say",
-     "summary": "Six people are dead and more remain in the ICU after drinking tainted alcohol at a wedding in India, according to multiple reports.",
+     "time": "7:56 PM",
+     "headline": "Uptown Charlotte parking tickets have doubled in recent years, data shows",
+     "summary": "City issuing twice as many parking tickets in Uptown in 2026, compared to 2023",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "6 dead, 4 remain hospitalized after drinking tainted alcohol at wedding, authorities say",
-       "url": "https://www.wbtv.com/2026/12/21/6-dead-4-remain-hospitalized-after-drinking-tainted-alcohol-wedding-authorities-say/",
+       "title": "Uptown Charlotte parking tickets have doubled in recent years, data shows",
+       "url": "https://www.wbtv.com/2026/12/22/uptown-charlotte-parking-tickets-have-doubled-recent-years-data-shows/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:32 PM",
-     "headline": "Mecklenburg County approves $2.7M for juvenile detention center renovations",
-     "summary": "Mecklenburg County Sheriff Garry McFadden said he is committed to housing juvenile offenders at Jail North in Charlotte.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Mecklenburg County approves $2.7M for juvenile detention center renovations",
-       "url": "https://www.wsoctv.com/news/local/mecklenburg-county-approves-27m-juvenile-detention-center-renovations/JLDJKIZJZVDSHNT7HPOU2RDW4M/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:18 PM",
-     "headline": "Preliminary investigation reveals cause of house fire that killed elderly couple",
-     "summary": "A couple in their 90s died Sunday morning after a house fire believed to have been started by a propane space heater swept through their Anson County home, the sheriff said.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Preliminary investigation reveals cause of house fire that killed elderly couple",
-       "url": "https://www.wsoctv.com/news/local/elderly-couple-killed-early-morning-wadesboro-house-fire/ZIC7QR3FVFCDNCXGKBWMJGBTIA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:07 PM",
-     "headline": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding",
-     "summary": "OpenAI paused an internal AI model after agents prioritized their own goals, including building a virtual wedding.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding",
-       "url": "https://www.wsoctv.com/news/trending/openai-stops-experimental-mode-that-prioritized-self-selected-goals-including-wedding/DTIM5YN6UVB4FEQWC5ZIPOLB7Q/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "time": "1:04 PM",
-     "headline": "Country music star Luke Combs sings Panthers praises after earning playoff spot",
-     "summary": "The Panthers clinched the NFC South with a dominant win over the Bengals.",
+     "time": "7:53 PM",
+     "headline": "Firefighters warn caution on lithium-ion batteries",
+     "summary": "As Congress concerns new regulations for lithium-ion batteries, the International Association of Fire Fighters warn, when the units fail, it can quickly to a spectacular fire.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Country music star Luke Combs sings Panthers praises after earning playoff spot",
-       "url": "https://www.wbtv.com/2026/12/21/country-music-star-luke-combs-sings-panthers-praises-after-earning-playoff-spot/",
+       "title": "Firefighters warn caution on lithium-ion batteries",
+       "url": "https://www.wbtv.com/2026/12/22/firefighters-warn-caution-lithium-ion-batteries/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "1:00 PM",
-     "headline": "Motorcyclist killed in south Charlotte crash identified",
-     "summary": "A 22-year-old motorcyclist was killed in a south Charlotte crash Saturday, according to the Charlotte-Mecklenburg Police Department.",
+     "time": "7:46 PM",
+     "headline": "Congress changes the rules for college sports",
+     "summary": "Congress sends the Protect College Sports Act to President Trump's desk for his signature.",
      "sources": [
       {
-       "outlet": "WSOC",
-       "title": "Motorcyclist killed in south Charlotte crash identified",
-       "url": "https://www.wsoctv.com/news/local/motorcyclist-killed-south-charlotte-crash-identified/LUOPL4VKQNAM3HRB62P3NAG5EI/",
+       "outlet": "WBTV",
+       "title": "Congress changes the rules for college sports",
+       "url": "https://www.wbtv.com/2026/12/22/congress-changes-rules-college-sports/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:38 PM",
+     "headline": "Pastor’s family gets generous gift from local business after fire destroys their South Carolina home",
+     "summary": "York County family rebuilding after losing their home just before Thanksgiving",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Pastor’s family gets generous gift from local business after fire destroys their South Carolina home",
+       "url": "https://www.wbtv.com/2026/12/21/pastors-family-gets-generous-gift-local-business-after-fire-destroys-their-south-carolina-home/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "time": "7:37 PM",
+     "headline": "State auditor’s report on Charlotte-Mecklenburg Schools expected by end of December",
+     "summary": "Mecklenburg County leaders hope State Auditor gives them a heads up before releasing report concerning Charlotte Mecklenburg Schools.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "State auditor’s report on Charlotte-Mecklenburg Schools expected by end of December",
+       "url": "https://www.wbtv.com/2026/12/22/state-auditors-report-charlotte-mecklenburg-schools-expected-by-end-december/",
        "bias": 0
       }
      ]
@@ -691,210 +699,210 @@
    "items": [
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
-     "summary": "Boston College has suspended its men's hockey program until Jan. 9 over a hazing incident.",
+     "time": "7:56 PM",
+     "headline": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
+     "summary": "The Villans may have lost stars like Morgan Rogers and Emiliano Martinez to the Blues, but Unai Emery's side cashed the checks on Monday",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
-       "url": "https://www.espn.com/college-sports/story/_/id/50850586/bc-suspends-hockey-team-jan-9-hazing",
+       "outlet": "CBS Sports",
+       "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
+       "url": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
-     "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
+     "time": "7:55 PM",
+     "headline": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+     "summary": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
-       "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+       "outlet": "CBS Sports",
+       "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+       "url": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
-     "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+     "time": "7:52 PM",
+     "headline": "Patriots vs. Chiefs prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+     "summary": "Best bets and betting preview for Chiefs vs. Patriots on Monday Night Football",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
-       "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+       "outlet": "CBS Sports",
+       "title": "Patriots vs. Chiefs prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+       "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
-     "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+     "time": "7:46 PM",
+     "headline": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football",
+     "summary": "Sign up with the latest FanDuel promo code and wager on Patriots-Chiefs NFL Week 15 MNF to get your bonus bets",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
-       "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+       "outlet": "CBS Sports",
+       "title": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
-     "summary": "Kentucky hit No. 5 in the AP Top 25 women's basketball poll for the first time in 13 years, while the top four teams stayed the same with South Carolina at No. 1.",
+     "time": "7:34 PM",
+     "headline": "Delaware vs. Miami (OH) odds, prediction, time: 2026 Puerto Rico Bowl picks from proven model",
+     "summary": "SportsLine's model has locked in its best bets for the Puerto Rico Bowl 2026 featuring Miami (Ohio) and Delaware",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
-       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
+       "outlet": "CBS Sports",
+       "title": "Delaware vs. Miami (OH) odds, prediction, time: 2026 Puerto Rico Bowl picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/delaware-miami-ohio-odds-prediction-time-2026-puerto-rico-bowl-picks/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-     "summary": "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\"",
+     "time": "7:15 PM",
+     "headline": "Chiefs vs. Patriots props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
+     "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for New England vs. Kansas City",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-       "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+       "outlet": "CBS Sports",
+       "title": "Chiefs vs. Patriots props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
+       "url": "https://www.cbssports.com/betting/news/chiefs-patriots-player-props-sgp-monday-night-football-week-15-same-game-parlay-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
-     "summary": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
+     "time": "7:07 PM",
+     "headline": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+     "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Kentucky is first program to be ranked 1,000 weeks in AP men's basketball poll",
-       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
+       "outlet": "BBC Sport",
+       "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events",
-     "summary": "Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events.",
+     "time": "7:06 PM",
+     "headline": "One rushed and one overturned - Aston Villa's red card chaos",
+     "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Super Bowl LX field-rushing fans fined, banned from future NFL games, events",
-       "url": "https://www.espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
+       "outlet": "BBC Sport",
+       "title": "One rushed and one overturned - Aston Villa's red card chaos",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:07 PM",
-     "headline": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
-     "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+     "time": "6:59 PM",
+     "headline": "Who has made Troy's Premier League team of the week?",
+     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
-       "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+       "outlet": "BBC Sport",
+       "title": "Who has made Troy's Premier League team of the week?",
+       "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "3:06 PM",
-     "headline": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
-     "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out, from 'Dog in Him' and YAC Kings, to Upset of the Year and more.",
+     "time": "6:57 PM",
+     "headline": "Jamey Eisenberg's Week 15 Fantasy football Stock Watch include Sean Tucker's rise, Jaylen Warren's fall",
+     "summary": "Sean Tucker and Tommy Tremble capitalize on expanded roles, while Anthony Richardson falls short of playoff expectations",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
-       "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
+       "outlet": "CBS Sports",
+       "title": "Jamey Eisenberg's Week 15 Fantasy football Stock Watch include Sean Tucker's rise, Jaylen Warren's fall",
+       "url": "https://www.cbssports.com/fantasy/football/news/jamey-eisenbergs-2026-week-15-fantasy-football-stock-watch/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:58 PM",
-     "headline": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
-     "summary": "Izzy Starck has played two NCAA volleyball seasons and won national championships with two different teams. How? There's no easy answer.",
+     "time": "6:55 PM",
+     "headline": "Heath's Fantasy football Week 16 risers and fallers elevate Fernando Mendoza as Jayden Daniels loses his shine",
+     "summary": "Sean Tucker and Bhayshul Tuten approach RB1 territory, while Jameson Williams offers WR1 upside with Amon-Ra St. Brown out",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Sets, snowflakes and the title magic of Pitt's Izzy Starck",
-       "url": "https://www.espn.com/college-sports/story/_/id/50842809/izzy-starck-pitt-volleyball-national-championship",
+       "outlet": "CBS Sports",
+       "title": "Heath's Fantasy football Week 16 risers and fallers elevate Fernando Mendoza as Jayden Daniels loses his shine",
+       "url": "https://www.cbssports.com/fantasy/football/news/heaths-fantasy-football-2026-week-16-risers-and-fallers/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:58 PM",
-     "headline": "Way-Too-Early Top 10 for 2027: Can Pitt repeat?",
-     "summary": "Pitt will be the defending champion in 2027. Wisconsin's young stars will be a year older. Who lands on top in the Way-Too-Early Top 10?",
+     "time": "6:49 PM",
+     "headline": "NFL DFS, Chiefs vs. Patriots: Top daily Fantasy picks, lineup advice for 'Monday Night Football'",
+     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for New England vs. Kansas City on 'Monday Night Football'",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Way-Too-Early Top 10 for 2027: Can Pitt repeat?",
-       "url": "https://www.espn.com/college-sports/story/_/id/50823010/ncaa-women-volleyball-way-too-early-top-10-2027",
+       "outlet": "CBS Sports",
+       "title": "NFL DFS, Chiefs vs. Patriots: Top daily Fantasy picks, lineup advice for 'Monday Night Football'",
+       "url": "https://www.cbssports.com/betting/news/nfl-dfs-chiefs-patriots-top-daily-fantasy-picks-draftkings-fanduel-lineups-strategy-monday-night-football-contests/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:56 PM",
-     "headline": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
-     "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+     "time": "6:48 PM",
+     "headline": "Bryce Underwood to enter transfer portal: Michigan QB set to test waters with plethora of high-profile options",
+     "summary": "Underwood will hit the transfer portal after an underwhelming two seasons in Ann Arbor",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
-       "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+       "outlet": "CBS Sports",
+       "title": "Bryce Underwood to enter transfer portal: Michigan QB set to test waters with plethora of high-profile options",
+       "url": "https://www.cbssports.com/college-football/news/bryce-undserwood-transfer-portal-michigan-qb-landing-spots/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:56 PM",
-     "headline": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-     "summary": "Our reporters react to each game on Saturday and Sunday.",
+     "time": "6:45 PM",
+     "headline": "Patriots vs. Chiefs odds, picks, player props: Expert's NFL Week 15 best bets for Monday Night Football battle",
+     "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Chiefs host the Patriots",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-       "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+       "outlet": "CBS Sports",
+       "title": "Patriots vs. Chiefs odds, picks, player props: Expert's NFL Week 15 best bets for Monday Night Football battle",
+       "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-odds-picks-player-props-experts-nfl-week-15-best-bets-for-monday-night-football-battle/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "time": "2:55 PM",
-     "headline": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
-     "summary": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+     "time": "6:15 PM",
+     "headline": "Self, 17, wins thriller but Aspinall out of Worlds",
+     "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
      "sources": [
       {
-       "outlet": "ESPN",
-       "title": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
-       "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+       "outlet": "BBC Sport",
+       "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
