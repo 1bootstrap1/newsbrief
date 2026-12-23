@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:53:07Z",
+ "generated_at": "2026-12-23T17:54:13Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -97,6 +97,20 @@
        "outlet": "The Guardian",
        "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
        "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:36 PM",
+     "headline": "Argentina approves tax breaks to attract AI data centre investment",
+     "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Argentina approves tax breaks to attract AI data centre investment",
+       "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -223,20 +237,6 @@
        "outlet": "Al Jazeera",
        "title": "People in Lebanon adapt to protests and road closures",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:34 AM",
-     "headline": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-     "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-       "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -705,6 +705,20 @@
    "items": [
     {
      "date": "2026-12-23",
+     "time": "12:45 PM",
+     "headline": "Who is in Ballon d'Or contention at halfway point?",
+     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Who is in Ballon d'Or contention at halfway point?",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "time": "12:24 PM",
      "headline": "Firefighter & guide-dog raiser Soutar battles through",
      "summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
@@ -895,20 +909,6 @@
        "outlet": "BBC Sport",
        "title": "Palmer's mansion burgled during Chelsea match",
        "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:56 AM",
-     "headline": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-     "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-       "url": "https://www.cbssports.com/betting/news/college-football-bowl-game-odds-betting-lines-spreads-playoff-top-quarterfinal-picks-2026-27/",
        "bias": 0
       }
      ]
