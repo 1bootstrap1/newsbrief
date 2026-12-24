@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-24T17:42:04Z",
+ "generated_at": "2026-12-24T17:44:23Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -64,20 +62,6 @@
        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
        "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "12:21 PM",
-     "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-     "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-       "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -232,6 +216,20 @@
        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:55 AM",
+     "headline": "Why talk of US military action against Cuba is growing",
+     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Why talk of US military action against Cuba is growing",
+       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
       }
      ]
     }
@@ -705,6 +703,34 @@
    "items": [
     {
      "date": "2026-12-24",
+     "time": "12:26 PM",
+     "headline": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
+     "summary": "David Benavidez and Devin Haney strengthen their cases, while O'Shaquie Foster earns a spot. Here are the latest ESPN pound-for-pound rankings.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
+       "url": "https://www.espn.com/boxing/story/_/id/50858789/p4p-boxing-rankings-benavidez-haney-joshua-top-10",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:26 PM",
+     "headline": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
+     "summary": "One year after Anthony Joshua broke his jaw, Jake Paul is ready to fight again. Can he take a punch like he used to?",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
+       "url": "https://www.espn.com/boxing/story/_/id/50849439/jake-paul-broken-jaw-boxing-return-cedric-doumbe",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "time": "12:23 PM",
      "headline": "Liberty GM Jonathan Kolb arrested after allegedly taking Amazon delivery driver's phone, per report",
      "summary": "The Liberty owners said Kolb has their 'full support and confidence'",
@@ -789,126 +815,98 @@
     },
     {
      "date": "2026-12-24",
-     "time": "11:32 AM",
-     "headline": "Week 16 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-     "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 16 NFL schedule",
+     "time": "11:57 AM",
+     "headline": "Cowboys' Lamb vents about NFL fines: 'If you don't want me here just say dat'",
+     "summary": "Cowboys wide receiver CeeDee Lamb voiced his frustration about continually being fined by the NFL this season, saying, \"If you don't want me here just say dat.\"",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Week 16 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-       "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-best-bets-today-week-16-2026/",
+       "outlet": "ESPN",
+       "title": "Cowboys' Lamb vents about NFL fines: 'If you don't want me here just say dat'",
+       "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:29 AM",
-     "headline": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Philadelphia vs. Houston on the Christmas Eve edition of 'Thursday Night Football'",
+     "time": "11:57 AM",
+     "headline": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+     "summary": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-       "url": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineup-advice-thursday-night-football-contests/",
+       "outlet": "ESPN",
+       "title": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+       "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:28 AM",
-     "headline": "Texans vs. Eagles SGP: 'Thursday Night Football' same-game parlay picks, bets, props from SportsLine AI",
-     "summary": "SportsLine's Machine Learning Model AI reveals its Christmas Eve NFL SGP for Houston vs. Philadelphia on 'Thursday Night Football'",
+     "time": "11:57 AM",
+     "headline": "Durant, sporting KD19s, open to reconciliation with Nike",
+     "summary": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Texans vs. Eagles SGP: 'Thursday Night Football' same-game parlay picks, bets, props from SportsLine AI",
-       "url": "https://www.cbssports.com/betting/news/texans-eagles-sgp-thursday-night-football-same-game-parlay-picks-bets-props/",
+       "outlet": "ESPN",
+       "title": "Durant, sporting KD19s, open to reconciliation with Nike",
+       "url": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:25 AM",
-     "headline": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-     "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+     "time": "11:57 AM",
+     "headline": "Jerome Barkum, whose TD ended Jets' 11-year playoff drought, dies at 76",
+     "summary": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Jerome Barkum, whose TD ended Jets' 11-year playoff drought, dies at 76",
+       "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:16 AM",
-     "headline": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-     "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
+     "time": "11:57 AM",
+     "headline": "Liberty GM Kolb charged in incident with delivery driver",
+     "summary": "Jonathan Kolb was arrested Wednesday and charged with grand larceny, petit larceny and criminal possession of stolen property, the NYPD said.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
-       "url": "https://www.cbssports.com/betting/news/college-football-bowl-game-odds-betting-lines-spreads-playoff-predictions-quarterfinal-picks-2026-27/",
+       "outlet": "ESPN",
+       "title": "Liberty GM Kolb charged in incident with delivery driver",
+       "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:14 AM",
-     "headline": "College basketball rankings: UConn battling injuries as Huskies open Big East play with win vs. Georgetown",
-     "summary": "The Huskies are No. 17 in the Top 25 And 1, but are battling health concerns as Big East play begins",
+     "time": "11:57 AM",
+     "headline": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+     "summary": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "College basketball rankings: UConn battling injuries as Huskies open Big East play with win vs. Georgetown",
-       "url": "https://www.cbssports.com/college-basketball/news/ncaa-basketball-rankings-uconn-injuries-big-east-silas-demary/",
+       "outlet": "ESPN",
+       "title": "Lakers sued in preemptive move by Charter, Spectrum SportsNet",
+       "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "time": "11:08 AM",
-     "headline": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with major playoff implications",
-     "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
+     "time": "11:57 AM",
+     "headline": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+     "summary": "LeBron James reaffirmed his commitment to Nike on Wednesday night, announcing he is dissolving his interest in the Futures League.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with major playoff implications",
-       "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "10:58 AM",
-     "headline": "San Diego State vs. UNLV odds, prediction, time: 2026 Hawai'i Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in best bets for the Hawai'i Bowl 2026 on Thursday featuring the San Diego State Aztecs vs. UNLV Rebels",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "San Diego State vs. UNLV odds, prediction, time: 2026 Hawai'i Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/san-diego-state-unlv-odds-prediction-time-2026-hawaii-bowl-picks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "time": "10:50 AM",
-     "headline": "Is Barrett the biggest signing in Prem history?",
-     "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Is Barrett the biggest signing in Prem history?",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+       "url": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
        "bias": 0
       }
      ]
