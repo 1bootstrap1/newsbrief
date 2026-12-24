@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:38:14Z",
+ "generated_at": "2026-12-24T17:42:04Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,36 +14,30 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-23",
-     "time": "9:10 PM",
-     "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "date": "2026-12-24",
+     "time": "10:27 AM",
+     "headline": "Ukraine and Russia accuse each other of violating holiday truce",
+     "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
      "sources": [
       {
-       "outlet": "Al Jazeera",
-       "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-       "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "Ukraine and Russia accuse each other of violating holiday truce",
+       "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
        "bias": 0
       },
       {
-       "outlet": "The Guardian",
-       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-       "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+       "outlet": "NPR World",
+       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:39 PM",
+     "date": "2026-12-24",
+     "time": "9:25 AM",
      "headline": "US and China agree to extend trade truce by six months",
-     "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+     "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
      "sources": [
       {
        "outlet": "BBC News",
@@ -52,233 +46,191 @@
        "bias": 0
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "US and China extend trade truce by 6 months, Trump administration says",
-       "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "US and China agree to extend trade truce for another six months",
-       "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "3:42 PM",
-     "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-       "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:26 AM",
-     "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
        "outlet": "NPR World",
-       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-       "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-       "bias": -1
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-       "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+       "title": "U.S. and China agree to extend their trade truce for 6 months",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "4:54 PM",
-     "headline": "Inside Trump's $25m deal to buy American Red Cross building",
-     "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "BBC News",
-       "title": "Inside Trump's $25m deal to buy American Red Cross building",
-       "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "3:45 PM",
-     "headline": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-     "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-       "bias": -1
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
-       "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "9:00 PM",
-     "headline": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-     "summary": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-       "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:50 PM",
-     "headline": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-       "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:46 PM",
-     "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
-     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+     "date": "2026-12-24",
+     "time": "12:33 PM",
+     "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+     "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+       "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+       "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:21 PM",
-     "headline": "Russian missiles slam Ukraine before Christmas ceasefire",
-     "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
+     "date": "2026-12-24",
+     "time": "12:21 PM",
+     "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+     "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-       "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+       "outlet": "Al Jazeera",
+       "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+       "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:14 PM",
+     "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+     "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:12 PM",
-     "headline": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+     "date": "2026-12-24",
+     "time": "12:00 PM",
+     "headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+     "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+       "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+       "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:07 PM",
-     "headline": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
-     "summary": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
-       "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:07 PM",
-     "headline": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-     "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The newly elected Victorian…",
+     "date": "2026-12-24",
+     "time": "12:00 PM",
+     "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+     "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+       "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+       "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:56 PM",
-     "headline": "Venezuelan man shot by ICE in Texas released from federal custody",
-     "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-       "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "7:40 PM",
-     "headline": "Catherine Pollard becomes first woman to lead UN on interim basis",
-     "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+     "date": "2026-12-24",
+     "time": "12:00 PM",
+     "headline": "Can India challenge China’s manufacturing dominance?",
+     "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+       "title": "Can India challenge China’s manufacturing dominance?",
+       "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:58 AM",
+     "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+     "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Belgium's king uses Christmas message to call for end to political crisis",
+       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:57 AM",
+     "headline": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+     "summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+       "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:56 AM",
+     "headline": "Christmas storm brings snow and rain and threatens US holiday travelers",
+     "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+       "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:40 AM",
+     "headline": "Sale of Meta smart glasses banned in Netherlands",
+     "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Sale of Meta smart glasses banned in Netherlands",
+       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:36 AM",
+     "headline": "26 miners rescued from flooded gold mine in northern Bolivia",
+     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:04 AM",
+     "headline": "Two Indian crew missing after tankers struck off Oman coast",
+     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Two Indian crew missing after tankers struck off Oman coast",
+       "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:00 AM",
+     "headline": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+     "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+       "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
        "bias": -1
       }
      ]
@@ -290,107 +242,81 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-23",
-     "time": "5:24 PM",
+     "date": "2026-12-24",
+     "time": "11:45 AM",
+     "headline": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+     "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+       "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+       "bias": 0
+      },
+      {
+       "outlet": "CBS News",
+       "title": "Ukraine and Russia accuse each other of violating holiday truce",
+       "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR",
+       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "8:55 AM",
+     "headline": "Megaspeed to face criminal charges in Singapore",
+     "summary": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence…",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Megaspeed to face criminal charges in Singapore",
+       "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+       "bias": 0
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Megaspeed is facing criminal charges in Singapore",
+       "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "5:58 AM",
      "headline": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
      "summary": "The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday, about a week after President Donald Trump met with Chinese leader Xi Jinping on the sidelines of the Group of 20 summit in the…",
      "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "US and China agree to extend their trade truce for 6 months",
+       "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+       "bias": -1
+      },
       {
        "outlet": "PBS NewsHour",
        "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
        "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
        "bias": 0
-      },
-      {
-       "outlet": "CBS News",
-       "title": "Trump says U.S., China agreed to 6-month extension of trade truce",
-       "url": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
-       "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-       "bias": -1
-      },
-      {
-       "outlet": "NBC News",
-       "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-       "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "2:52 PM",
-     "headline": "Judge pauses Trump administration's plan to deport Somali refugees",
-     "summary": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
+     "date": "2026-12-24",
+     "time": "12:37 AM",
+     "headline": "ICE fires officer who fatally shot man in Maine",
+     "summary": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-       "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-       "bias": 0
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-       "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "2:18 PM",
-     "headline": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-     "summary": "President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-       "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes is soon to become law",
-       "url": "https://abcnews.com/US/wireStory/5-year-farm-bill-expand-ethanol-gasoline-delay-139146743",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "1:42 PM",
-     "headline": "UAE investors are pulling stake in Trump family-linked crypto firm",
-     "summary": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-       "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-       "url": "https://abcnews.com/US/wireStory/uae-investors-pulling-stake-trump-family-linked-crypto-139150786",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "1:31 PM",
-     "headline": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-     "summary": "David Brouillette shot and killed 25-year-old Johan Sebastián Durán Guerrero in July while Durán Guerrero was in his car near his home in the coastal city of Biddeford.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-       "url": "https://www.pbs.org/newshour/nation/ap-source-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine",
+       "title": "ICE fires officer who fatally shot man in Maine",
+       "url": "https://www.cbsnews.com/news/ice-fires-officer-fatal-shooting-maine/",
        "bias": 0
       },
       {
@@ -402,10 +328,80 @@
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "9:23 PM",
+     "date": "2026-12-24",
+     "time": "12:38 PM",
+     "headline": "Trump will sign sweeping export controls bill despite reservations",
+     "summary": "President Donald Trump on Thursday told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Trump will sign sweeping export controls bill despite reservations",
+       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:14 PM",
+     "headline": "Thousands gather for Christmas in Bethlehem",
+     "summary": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Thousands gather for Christmas in Bethlehem",
+       "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:11 PM",
+     "headline": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+     "summary": "An appellate judge said a lower court \"stole the true meaning of Christmas\" as the 9th Circuit blocked Brooke Rollins' Merry Christmas message to staff.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+       "url": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:46 AM",
+     "headline": "50+ eye patches later, these are the ones we think are the very best",
+     "summary": "The best under-eye patches for dark circles, fine lines, dryness and more — shop editor-approved options from Topicals, Grace & Stella, Medicube and more.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "50+ eye patches later, these are the ones we think are the very best",
+       "url": "https://www.nbcnews.com/select/shopping/best-under-eye-patches-rcna616301",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:44 AM",
+     "headline": "Investors feel holiday cheer, but how long will the good times last?",
+     "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Investors feel holiday cheer, but how long will the good times last?",
+       "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:35 AM",
      "headline": "Cross-country storm threatens holiday travel with snow, heavy rain",
-     "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+     "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
      "sources": [
       {
        "outlet": "CBS News",
@@ -416,127 +412,71 @@
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "9:00 PM",
-     "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-     "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-       "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:50 PM",
-     "headline": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-     "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
-       "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:21 PM",
-     "headline": "Russian missiles slam Ukraine before Christmas ceasefire",
-     "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Russian missiles slam Ukraine before Christmas ceasefire",
-       "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:20 PM",
-     "headline": "Trump signs sweeping farm bill",
-     "summary": "It's the first farm bill to be signed into law since 2018.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump signs sweeping farm bill",
-       "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "7:55 PM",
-     "headline": "New York Liberty general manager arrested on charge of taking Amazon driver's phone",
-     "summary": "Police say New York Liberty General Manager Jonathan Kolb has been arrested on charges that he snatched an Amazon driver’s phone after an argument over the delivery worker blocking his driveway in Brooklyn",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone",
-       "url": "https://abcnews.com/US/wireStory/new-york-liberty-general-manager-arrested-charge-taking-139157915",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "7:54 PM",
-     "headline": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-     "summary": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency",
-     "sources": [
-      {
-       "outlet": "ABC News",
-       "title": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-       "url": "https://abcnews.com/US/wireStory/officer-shocked-70-year-woman-taser-training-fully-139158052",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "7:43 PM",
-     "headline": "Boy organizes toy donations for other children at his former adoption agency",
-     "summary": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation efforts.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Boy organizes toy donations for other children at his former adoption agency",
-       "url": "https://www.cbsnews.com/video/boy-organizes-toy-donations-other-children-former-adoption-agency/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "7:40 PM",
-     "headline": "Trump announces extension of Chinese trade deal",
-     "summary": "President Trump said the trade truce with China would extend another six months. The announcement coming on the heels of Congress passing a bill tightening export controls on chips. NBC News’ Julie Tsirken reports.",
+     "date": "2026-12-24",
+     "time": "11:30 AM",
+     "headline": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+     "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Trump announces extension of Chinese trade deal",
-       "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
+       "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+       "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:30 PM",
-     "headline": "How police are using drones to catch porch pirates this holiday season",
-     "summary": "Peak season for home deliveries also means peak season for porch pirates, who steal billions of dollars' worth of packages each year. But police are using a new tool to try to catch them. Jason Allen has more details.",
+     "date": "2026-12-24",
+     "time": "11:23 AM",
+     "headline": "Urgent Christmas Eve spacewalk begins space station repair",
+     "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "How police are using drones to catch porch pirates this holiday season",
-       "url": "https://www.cbsnews.com/video/how-police-using-drones-catch-porch-pirates-this-holiday-season/",
+       "title": "Urgent Christmas Eve spacewalk begins space station repair",
+       "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:00 AM",
+     "headline": "GOP push to keep Sharia law out of government programs moves to statehouses",
+     "summary": "Minnesota and Indiana Republicans are working with the congressional Sharia Free America Caucus on bills targeting Sharia-compliant taxpayer programs.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
+       "url": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:51 AM",
+     "headline": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+     "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+       "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:48 AM",
+     "headline": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+     "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+       "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
        "bias": 0
       }
      ]
@@ -548,211 +488,211 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-23",
-     "time": "9:08 PM",
-     "headline": "Fake texts, real losses: How to spot holiday scams",
-     "summary": "With the holiday season in full swing, scammers know you’re distracted with last-minute shopping and preparations for family gatherings.",
+     "date": "2026-12-24",
+     "time": "12:39 PM",
+     "headline": "‘Santa’ arrested on suspicion of DUI after crash",
+     "summary": "Washington deputies arrested a man in a Santa suit for suspected DUI after a crash during a snowstorm.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Fake texts, real losses: How to spot holiday scams",
-       "url": "https://www.wbtv.com/2026/12/24/fake-texts-real-losses-how-spot-holiday-scams/",
+       "outlet": "WSOC",
+       "title": "‘Santa’ arrested on suspicion of DUI after crash",
+       "url": "https://www.wsoctv.com/news/trending/santa-arrested-suspicion-dui-after-crash/TCFS3GTD4NEOZHECS3JSEO5N44/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "9:06 PM",
-     "headline": "Hundreds of delays at Charlotte airport amid major storm: Track flights here",
-     "summary": "WBTV First Alert meteorologists forecast waves of heavy rain throughout the Charlotte region on Wednesday.",
+     "date": "2026-12-24",
+     "time": "12:18 PM",
+     "headline": "Police urge people to stay indoors following investigation in Davidson",
+     "summary": "Davidson Police Department is responding to an incident in the 500 block of Concord Road.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Hundreds of delays at Charlotte airport amid major storm: Track flights here",
-       "url": "https://www.wbtv.com/2026/12/23/99-delays-charlotte-airport-amid-major-storm-track-flights-here/",
+       "outlet": "WSOC",
+       "title": "Police urge people to stay indoors following investigation in Davidson",
+       "url": "https://www.wsoctv.com/news/local/shooting-under-investigation-davidson/GT5QVN24NRAG7JZP4IKLLJBXGM/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "9:02 PM",
-     "headline": "Power outage reported at Raleigh-Durham airport amid wet weather, busy holiday travel",
-     "summary": "‘Power interruption’ not impacting flights, airport officials confirm",
+     "date": "2026-12-24",
+     "time": "12:17 PM",
+     "headline": "Some Davidson residents asked to stay indoors amid ‘active situation’",
+     "summary": "Paramedics called for gunshot wound, but situation details not immediately clear",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Power outage reported at Raleigh-Durham airport amid wet weather, busy holiday travel",
-       "url": "https://www.wbtv.com/2026/12/24/power-outage-reported-raleigh-durham-airport-amid-wet-weather-busy-holiday-travel/",
+       "title": "Some Davidson residents asked to stay indoors amid ‘active situation’",
+       "url": "https://www.wbtv.com/2026/12/24/some-davidson-residents-asked-stay-indoors-amid-active-situation/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:46 PM",
-     "headline": "Husband mourns wife killed by vehicle while trying to retrieve dead cat from road",
-     "summary": "Patricia Ann Patterson, 55, died after being hit by a vehicle in Phenix City. Her husband said she was trying to move a dead cat she cared for.",
+     "date": "2026-12-24",
+     "time": "12:06 PM",
+     "headline": "Kwanzaa: 7 things to know",
+     "summary": "Kwanzaa is a relatively modern holiday that began almost 60 years ago.",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "Husband mourns wife killed by vehicle while trying to retrieve dead cat from road",
-       "url": "https://www.wbtv.com/2026/12/24/husband-mourns-wife-killed-by-vehicle-while-trying-retrieve-dead-cat-road/",
+       "outlet": "WSOC",
+       "title": "Kwanzaa: 7 things to know",
+       "url": "https://www.wsoctv.com/news/trending/kwanzaa-7-things-know/65R6Q4H6GBBCDG2UR5YNKYGGSE/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:40 PM",
-     "headline": "Flood advisory in place for 3 Charlotte-region counties amid continuous rain",
-     "summary": "Showers, storms possible Wednesday, Dec. 23 into Christmas Eve in Carolinas",
+     "date": "2026-12-24",
+     "time": "11:57 AM",
+     "headline": "Dispute over PlayStation 5 just before Christmas leads to triple shooting",
+     "summary": "Two men are under arrest after a deadly shooting in Cincinnati and authorities say it all started over a PlayStation 5.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Flood advisory in place for 3 Charlotte-region counties amid continuous rain",
-       "url": "https://www.wbtv.com/2026/12/23/flood-advisory-place-3-charlotte-region-counties-amid-continuous-rain/",
+       "title": "Dispute over PlayStation 5 just before Christmas leads to triple shooting",
+       "url": "https://www.wbtv.com/2026/12/24/dispute-over-playstation-5-just-before-christmas-leads-triple-shooting/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:37 PM",
-     "headline": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "summary": "Thousands of flights delayed across US on Wednesday, Dec. 23",
+     "date": "2026-12-24",
+     "time": "11:43 AM",
+     "headline": "Tracking Christmas Eve rain, gusty winds in Carolinas: What to know",
+     "summary": "Rain continues Thursday after heavy rain, storms impacted holiday travel",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-       "url": "https://www.wbtv.com/2026/12/24/snow-heavy-rains-are-making-mess-christmas-holiday-travel/",
+       "title": "Tracking Christmas Eve rain, gusty winds in Carolinas: What to know",
+       "url": "https://www.wbtv.com/2026/12/24/wet-breezy-turning-cooler-carolinas-christmas-eve/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:19 PM",
-     "headline": "Winthrop Poll finds political differences straining friendships and family relationships",
-     "summary": "A new Winthrop Poll suggests political differences are straining relationships across the country as families gather for the holidays.Nearly four in 10 Americans say they have distanced themselves from friends because of politics.",
+     "date": "2026-12-24",
+     "time": "11:32 AM",
+     "headline": "🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey",
+     "summary": "It’s Christmas Eve, and Santa Claus has begun his annual journey around the world to leave presents for children.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "🔴LIVE: Santa Claus is on his way! Here’s how you can follow his Christmas journey",
+       "url": "https://www.wbtv.com/2026/12/24/live-santa-claus-is-his-way-heres-how-you-can-follow-his-christmas-journey/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "11:29 AM",
+     "headline": "Vehicle break-ins reported near Fort Mill Bypass; police seek suspects",
+     "summary": "The Fort Mill Police Department is searching the area off Fort Mill Bypass (SC Hwy 460), near Hensley, Williams, and Holbrook roads, for individuals believed to be involved in vehicle break-ins.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Vehicle break-ins reported near Fort Mill Bypass; police seek suspects",
+       "url": "https://www.wsoctv.com/news/local/vehicle-break-ins-reported-near-fort-mill-bypass-police-seek-suspects/HZAJCIFOJNENLPEOD6XGYF6FZI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:53 AM",
+     "headline": "Billboard ranks best Christmas music for the 21st century",
+     "summary": "Discover Billboard's top 30 Christmas songs of the 21st century, featuring hits by Taylor Swift and Kelly Clarkson.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Billboard ranks best Christmas music for the 21st century",
+       "url": "https://www.wsoctv.com/news/trending/billboard-ranks-best-christmas-music-21st-century/3QLWCTVFM5DL3BGUA6KY5WJ24A/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:52 AM",
+     "headline": "More than 10,000 toys donated to children in western North Carolina",
+     "summary": "More than two years after Hurricane Helene devastated parts of western North Carolina, families are still working to rebuild their lives.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "More than 10,000 toys donated to children in western North Carolina",
+       "url": "https://www.wsoctv.com/news/local/more-than-10000-toys-donated-children-western-north-carolina/T3OHGIHHARBPDAL2ESSQGWPFGI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:50 AM",
+     "headline": "Lindsay Clancy retrial: Prosecution asks for no livestreaming, video recording",
+     "summary": "Prosecutors seek increased security and juror sequestration ahead of Lindsay Clancy's retrial for her children's murders.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Lindsay Clancy retrial: Prosecution asks for no livestreaming, video recording",
+       "url": "https://www.wsoctv.com/news/trending/lindsay-clancy-retrial-prosecution-asks-no-livestreaming-video-recording/XLNRPOOZ25EZ5KDKJV2U2FV724/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:07 AM",
+     "headline": "Astronauts embark on Christmas Eve spacewalk to fix failed ISS pump module",
+     "summary": "NASA astronauts Anil Menon and Joshua Kutryk performed urgent cooling loop repairs on the ISS during a recent spacewalk.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Astronauts embark on Christmas Eve spacewalk to fix failed ISS pump module",
+       "url": "https://www.wsoctv.com/news/trending/astronauts-embark-christmas-eve-spacewalk-fix-failed-iss-pump-module/3KNZFORZAVA23OEHEOA7SJI4ZE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:05 AM",
+     "headline": "Part One: Looking back at 2026 and conversations that shaped the year",
+     "summary": "We take a look back on some of the more notable moments of Charlotte Talks in 2026. We’ll hear from Rob Harrington, who became Charlotte's mayor this year. We’ll share some key moments in our conversation with former CMS Superintendent Dr.",
      "sources": [
       {
        "outlet": "WFAE",
-       "title": "Winthrop Poll finds political differences straining friendships and family relationships",
-       "url": "https://www.wfae.org/politics/2026-12-23/winthrop-poll-finds-political-differences-straining-friendships-and-family-relationships",
+       "title": "Part One: Looking back at 2026 and conversations that shaped the year",
+       "url": "https://www.wfae.org/podcast/charlotte-talks-with-mike-collins/2026-12-24/part-one-looking-back-at-2026-and-conversations-that-shaped-the-year",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:19 PM",
-     "headline": "3 dead, several injured in collapse of 40,000-square-foot Texas warehouse",
-     "summary": "Three people were found dead and several others were injured after a 40,000-square-foot warehouse in Texas collapsed, authorities said.",
+     "date": "2026-12-24",
+     "time": "10:01 AM",
+     "headline": "Unlocking your creative potential: The science, psychology and lived experience of creativity",
+     "summary": "More than just making art, creativity can help us make sense of the world, connect with others and find purpose in our lives. We discuss how people can discover their creative potential, overcome barriers holding them back from expressing themselves and find…",
      "sources": [
       {
-       "outlet": "WBTV",
-       "title": "3 dead, several injured in collapse of 40,000-square-foot Texas warehouse",
-       "url": "https://www.wbtv.com/2026/12/24/3-dead-several-injured-collapse-40000-square-foot-texas-warehouse/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "6:29 PM",
-     "headline": "9 things to do in Charlotte this Christmas weekend: Dec. 25-27, 2026",
-     "summary": "Where you can go to keep the holiday festivities going this weekend",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "9 things to do in Charlotte this Christmas weekend: Dec. 25-27, 2026",
-       "url": "https://www.wbtv.com/2026/12/23/9-things-do-charlotte-this-christmas-weekend-dec-25-27-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "6:21 PM",
-     "headline": "Law firm severs ties with CMS after contract controversy",
-     "summary": "The law firm tied to the ongoing controversies with the Charlotte-Mecklenburg School Board is severing ties with the district.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Law firm severs ties with CMS after contract controversy",
-       "url": "https://www.wsoctv.com/news/local/law-firm-severs-ties-with-cms-after-contract-controversy/JWQRPOXEWJANFC54GVVJZVCZ6I/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "6:05 PM",
-     "headline": "Trump signs farm bill, along with executive order undercutting food assistance provision",
-     "summary": "WASHINGTON — President Donald Trump signed a farm policy bill Wednesday that allows year-round sales of 15% ethanol fuel and changes or revamps numerous agricultural programs for the first time since 2018, while also signing an executive order that undercuts…",
-     "sources": [
-      {
-       "outlet": "NC Newsline",
-       "title": "Trump signs farm bill, along with executive order undercutting food assistance provision",
-       "url": "https://ncnewsline.com/2026/12/23/repub/trump-signs-farm-bill-along-with-executive-order-undercutting-food-assistance-provision/",
+       "outlet": "WFAE",
+       "title": "Unlocking your creative potential: The science, psychology and lived experience of creativity",
+       "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-24/unlocking-your-creative-potential-the-science-psychology-and-lived-experience-of-creativity2",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:05 PM",
-     "headline": "‘Straight-up Grinch’: Man arrested for stealing dozens of Christmas trees from Boy Scout-run tree lot",
-     "summary": "Police say they have arrested a man accussed of stealing dozens of Christmas trees from a Boy Scout-run tree lot.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "‘Straight-up Grinch’: Man arrested for stealing dozens of Christmas trees from Boy Scout-run tree lot",
-       "url": "https://www.wbtv.com/2026/12/23/straight-up-grinch-man-accused-stealing-dozens-christmas-trees-boy-scout-run-tree-lot/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "6:04 PM",
-     "headline": "Interactive radar: Track storms, showers in Carolinas on Dec. 23, 2026",
-     "summary": "Showers, storms possible Wednesday into Christmas Eve in Carolinas",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Interactive radar: Track storms, showers in Carolinas on Dec. 23, 2026",
-       "url": "https://www.wbtv.com/2026/12/23/interactive-radar-track-storms-showers-carolinas-dec-23-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "5:55 PM",
-     "headline": "CMPD recruits face intense physical testing before earning badge",
-     "summary": "Before they can hit the streets as Charlotte police officer, recruits must prove they have the strength, speed and stamina to handle the job.",
+     "date": "2026-12-24",
+     "time": "9:55 AM",
+     "headline": "Holiday season marks rare alignment of December dates",
+     "summary": "This holiday season brings a rare numerical coincidence that most of us will only experience once in our lifetime.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "CMPD recruits face intense physical testing before earning badge",
-       "url": "https://www.wsoctv.com/news/local/cmpd-recruits-face-intense-physical-testing-before-earning-badge/KW4VQUKD3VEDPOMMASPAAOKDQY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "5:53 PM",
-     "headline": "Towing reform proposed after vehicles towed near DaBaby’s toy drive",
-     "summary": "Towing across the street from DaBaby’s Christmas toy drive has sparked outrage and scrutiny of North Carolina’s towing industry.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Towing reform proposed after vehicles towed near DaBaby’s toy drive",
-       "url": "https://www.wsoctv.com/news/local/towing-reform-proposed-after-vehicles-towed-near-dababys-toy-drive/DK2G3UI66JBHLF5EMIPKMMXEBM/",
+       "title": "Holiday season marks rare alignment of December dates",
+       "url": "https://www.wsoctv.com/news/local/holiday-season-marks-rare-alignment-december-dates/M4YOKGPSLZF5HOETMKQ7EOQIFM/",
        "bias": 0
       }
      ]
@@ -764,78 +704,50 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-23",
-     "time": "9:10 PM",
-     "headline": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-     "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
+     "date": "2026-12-24",
+     "time": "12:23 PM",
+     "headline": "Liberty GM Jonathan Kolb arrested after allegedly taking Amazon delivery driver's phone, per report",
+     "summary": "The Liberty owners said Kolb has their 'full support and confidence'",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-       "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-bowl-games-playoff-quarterfinals-2026-27/",
+       "title": "Liberty GM Jonathan Kolb arrested after allegedly taking Amazon delivery driver's phone, per report",
+       "url": "https://www.cbssports.com/wnba/news/liberty-gm-jonathan-kolb-arrest-amazon-delivery-driver-phone/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "9:06 PM",
-     "headline": "Fantasy football Week 16 Start 'Em & Sit 'Em: Bhayshul Tuten is the ticket to your finals matchup",
-     "summary": "Plus crucial streaming defenses to target and roster adjustments to make as injuries shake up lineups ahead of the playoff semifinals.",
+     "date": "2026-12-24",
+     "time": "12:22 PM",
+     "headline": "Ospreys and Scarlets aim to prove who is best in west",
+     "summary": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Fantasy football Week 16 Start 'Em & Sit 'Em: Bhayshul Tuten is the ticket to your finals matchup",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-16-start-em-sit-em-bhayshul-tuten/",
+       "outlet": "BBC Sport",
+       "title": "Ospreys and Scarlets aim to prove who is best in west",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:46 PM",
-     "headline": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
-     "summary": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
+     "date": "2026-12-24",
+     "time": "12:21 PM",
+     "headline": "College Football Playoff bracket: Futures picks, 2026-27 CFP predictions from proven model",
+     "summary": "SportsLine's model has revealed its college football picks for all seven remaining games in the 2026-27 CFP bracket",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
+       "title": "College Football Playoff bracket: Futures picks, 2026-27 CFP predictions from proven model",
+       "url": "https://www.cbssports.com/betting/news/college-football-playoff-picks-predictions-bracket-projections-2026-27-cfp-futures-bets/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:38 PM",
-     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-     "summary": "The full schedule for the 2026-27 college football bowl season",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:21 PM",
-     "headline": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Philadelphia vs. Houston on the New Year's Eve edition of 'Thursday Night Football'",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-       "url": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineups-thursday-night-football-contests/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "time": "8:17 PM",
+     "date": "2026-12-24",
+     "time": "12:21 PM",
      "headline": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
      "summary": "Rhamondre Stevenson draws a favorable matchup, while Anthony Richardson and Breece Hall are risky semifinal options",
      "sources": [
@@ -848,127 +760,155 @@
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:06 PM",
-     "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-     "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "date": "2026-12-24",
+     "time": "12:16 PM",
+     "headline": "EFL Boxing Day preview: Notable storylines, how to watch the Championship",
+     "summary": "The day after Christmas brings a huge slate of games in England's lower tiers",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-today-week-16-2026/",
+       "title": "EFL Boxing Day preview: Notable storylines, how to watch the Championship",
+       "url": "https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "8:01 PM",
-     "headline": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-     "summary": "SportsLine's model reveals its Houston Texans vs. Philadelphia Eagles picks for 'Thursday Night Football' on Christmas Eve",
+     "date": "2026-12-24",
+     "time": "12:14 PM",
+     "headline": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+     "summary": "SportsLine's model reveals its Denver vs. Buffalo best bets for their Week 16 NFL matchup on Christmas Day",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-best-bets/",
+       "title": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:42 PM",
-     "headline": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
-     "summary": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+     "date": "2026-12-24",
+     "time": "11:32 AM",
+     "headline": "Week 16 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+     "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 16 NFL schedule",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
-       "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+       "title": "Week 16 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+       "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-best-bets-today-week-16-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "7:25 PM",
-     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
+     "date": "2026-12-24",
+     "time": "11:29 AM",
+     "headline": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Philadelphia vs. Houston on the Christmas Eve edition of 'Thursday Night Football'",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-       "url": "https://www.cbssports.com/betting/news/arkansas/",
+       "title": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+       "url": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineup-advice-thursday-night-football-contests/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:45 PM",
-     "headline": "Liberty vs. New Mexico odds, prediction, time: 2026 Frisco Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in best bets for the Frisco Bowl 2026 on Wednesday between the Liberty Flames and New Mexico Lobos",
+     "date": "2026-12-24",
+     "time": "11:28 AM",
+     "headline": "Texans vs. Eagles SGP: 'Thursday Night Football' same-game parlay picks, bets, props from SportsLine AI",
+     "summary": "SportsLine's Machine Learning Model AI reveals its Christmas Eve NFL SGP for Houston vs. Philadelphia on 'Thursday Night Football'",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Liberty vs. New Mexico odds, prediction, time: 2026 Frisco Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/liberty-new-mexico-odds-prediction-time-2026-frisco-bowl-picks-best-bets/",
+       "title": "Texans vs. Eagles SGP: 'Thursday Night Football' same-game parlay picks, bets, props from SportsLine AI",
+       "url": "https://www.cbssports.com/betting/news/texans-eagles-sgp-thursday-night-football-same-game-parlay-picks-bets-props/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:43 PM",
-     "headline": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-     "summary": "Alex Sanderson has challenged his team to adopt the mindset of a predator as they seek a top-four Prem spot.",
+     "date": "2026-12-24",
+     "time": "11:25 AM",
+     "headline": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+     "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
+       "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:35 PM",
-     "headline": "Sophia Wilson will not return to Portland Thorns, enters unrestricted free agency",
-     "summary": "One of NWSL's biggest stars will be on the move this offseason",
+     "date": "2026-12-24",
+     "time": "11:16 AM",
+     "headline": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
+     "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Sophia Wilson will not return to Portland Thorns, enters unrestricted free agency",
-       "url": "https://www.cbssports.com/soccer/news/sophia-wilson-will-not-return-to-portland-thorns-enters-unrestricted-free-agency/",
+       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
+       "url": "https://www.cbssports.com/betting/news/college-football-bowl-game-odds-betting-lines-spreads-playoff-predictions-quarterfinal-picks-2026-27/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:21 PM",
-     "headline": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
-     "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
+     "date": "2026-12-24",
+     "time": "11:14 AM",
+     "headline": "College basketball rankings: UConn battling injuries as Huskies open Big East play with win vs. Georgetown",
+     "summary": "The Huskies are No. 17 in the Top 25 And 1, but are battling health concerns as Big East play begins",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
-       "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
+       "title": "College basketball rankings: UConn battling injuries as Huskies open Big East play with win vs. Georgetown",
+       "url": "https://www.cbssports.com/college-basketball/news/ncaa-basketball-rankings-uconn-injuries-big-east-silas-demary/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "time": "6:06 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's top games",
+     "date": "2026-12-24",
+     "time": "11:08 AM",
+     "headline": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with major playoff implications",
+     "summary": "How to watch and a full preview ahead of the Christmas Day matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
+       "title": "Bears vs. Packers prediction: NFC North rivals battle on Christmas with major playoff implications",
+       "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:58 AM",
+     "headline": "San Diego State vs. UNLV odds, prediction, time: 2026 Hawai'i Bowl picks from proven model",
+     "summary": "SportsLine's model has locked in best bets for the Hawai'i Bowl 2026 on Thursday featuring the San Diego State Aztecs vs. UNLV Rebels",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "San Diego State vs. UNLV odds, prediction, time: 2026 Hawai'i Bowl picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/san-diego-state-unlv-odds-prediction-time-2026-hawaii-bowl-picks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "time": "10:50 AM",
+     "headline": "Is Barrett the biggest signing in Prem history?",
+     "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
+     "sources": [
+      {
+       "outlet": "BBC Sport",
+       "title": "Is Barrett the biggest signing in Prem history?",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
