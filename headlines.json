@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:50:26Z",
+ "generated_at": "2026-12-26T16:51:12Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,32 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-26",
+     "time": "7:10 AM",
+     "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "At least 14 people killed in retirement home fire in southern Brazil",
+       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "At least 14 die in retirement home fire in Brazil",
+       "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-26",
      "time": "10:53 AM",
@@ -75,26 +101,6 @@
     },
     {
      "date": "2026-12-26",
-     "time": "7:10 AM",
-     "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.",
-     "sources": [
-      {
-       "outlet": "BBC News",
-       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "At least 14 die in retirement home fire in Brazil",
-       "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
      "time": "6:32 AM",
      "headline": "Boko Haram attack kills 56 Chadian soldiers, army says",
      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
@@ -124,20 +130,6 @@
        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "time": "11:39 AM",
-     "headline": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-     "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -249,6 +241,20 @@
        "outlet": "Al Jazeera",
        "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
        "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "time": "10:42 AM",
+     "headline": "Hezbollah supporters block Beirut airport road as protests resume",
+     "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Hezbollah supporters block Beirut airport road as protests resume",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
        "bias": -1
       }
      ]
