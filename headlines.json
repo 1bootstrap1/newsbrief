@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:21:58Z",
+ "generated_at": "2026-12-27T17:23:06Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -49,20 +49,6 @@
        "outlet": "Al Jazeera",
        "title": "Hezbollah holds funeral for commander killed in Israeli strike",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "12:00 PM",
-     "headline": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-     "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -234,6 +220,20 @@
        "bias": 0
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "time": "10:28 AM",
+     "headline": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+     "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+       "bias": -1
+      }
+     ]
     }
    ]
   },
@@ -258,6 +258,20 @@
        "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
        "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
        "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "time": "12:19 PM",
+     "headline": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "summary": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+       "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+       "bias": 0
       }
      ]
     },
@@ -439,20 +453,6 @@
        "outlet": "CBS News",
        "title": "Nature: Sunrise on the Texas Gulf Coast",
        "url": "https://www.cbsnews.com/video/nature-sunrise-on-the-texas-gulf-coast/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "10:30 AM",
-     "headline": "CBS News annual correspondents panel",
-     "summary": "As is annual tradition, Margaret Brennan sat down with CBS News Washington Correspondents to look ahead at what we can expect at the White House, on the hill, and in the courts.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "CBS News annual correspondents panel",
-       "url": "https://www.cbsnews.com/video/cbs-news-annual-correspondents-panel-122126/",
        "bias": 0
       }
      ]
