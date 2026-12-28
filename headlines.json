@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:08:59Z",
+ "generated_at": "2026-12-28T21:28:32Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,223 +14,217 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-27",
-     "time": "4:08 PM",
-     "headline": "Serbia's student-led movement declares victory in presidential election",
-     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "date": "2026-12-28",
+     "time": "1:47 AM",
+     "headline": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+     "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
      "sources": [
       {
-       "outlet": "BBC News",
-       "title": "Serbia's student-led movement declares victory in presidential election",
-       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS News",
+       "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+       "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
        "bias": 0
       },
       {
-       "outlet": "Al Jazeera",
-       "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+       "outlet": "NPR World",
+       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "12:51 PM",
-     "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-     "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior…",
+     "date": "2026-12-28",
+     "time": "4:27 PM",
+     "headline": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+     "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+       "url": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:19 PM",
+     "headline": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+     "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:19 PM",
+     "headline": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+     "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba?",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+       "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:52 PM",
+     "headline": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+     "summary": "President Donald Trump's Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+       "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:42 PM",
+     "headline": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+     "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+       "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:28 PM",
+     "headline": "Why has the US struck Cuba and what do we know so far?",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      },
-      {
-       "outlet": "The Guardian",
-       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "9:00 PM",
-     "headline": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-     "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "8:29 PM",
-     "headline": "Third Christmas stampede in Nigeria kills 12",
-     "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Third Christmas stampede in Nigeria kills 12",
-       "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "8:18 PM",
-     "headline": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-     "summary": "New airline’s first plane arrives as it makes pitch of putting ‘fun’ back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the gauntlet, with VietJet Australia’s first plane landing in…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
-       "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:52 PM",
-     "headline": "Key Malaysian political coalition heeds king, agrees to stay in government",
-     "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-       "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:37 PM",
-     "headline": "Serbia’s Saicic set to win presidential vote",
-     "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Serbia’s Saicic set to win presidential vote",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:33 PM",
-     "headline": "After France, who will shape the Sahel?",
-     "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "After France, who will shape the Sahel?",
-       "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:21 PM",
-     "headline": "A secret look at Italy's iconic Trevi Fountain",
-     "summary": "Rome's Trevi Fountain, one of the Italian capital's most iconic symbols, started charging admission this year to help control crowds. Chris Livesay goes inside a place tourists have never seen before.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "A secret look at Italy's iconic Trevi Fountain",
-       "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
+       "title": "Why has the US struck Cuba and what do we know so far?",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:17 PM",
-     "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-     "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+     "date": "2026-12-28",
+     "time": "3:28 PM",
+     "headline": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+     "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-       "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+       "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:13 PM",
-     "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-     "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-       "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:11 PM",
-     "headline": "Eisenkot faces trouble in Israel amid more violent protests",
-     "summary": "Israeli Prime Minister Gadi Eisenkot promised \"firm action\" after another weekend of violent protests against his government. Israel also continued its military action abroad, saying it killed a top Hezbollah commander in Lebanon. Leigh Kiniry reports.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Eisenkot faces trouble in Israel amid more violent protests",
-       "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:10 PM",
-     "headline": "Lawmakers warn Trump against military action in Cuba",
-     "summary": "A U.S. warship has been spotted off Cuba's coast, one of several recent military moves by U.S. forces. Many lawmakers are warning President Trump against military intervention on the island nation. Olivia Rinaldi reports.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Lawmakers warn Trump against military action in Cuba",
-       "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:09 PM",
-     "headline": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-     "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+     "date": "2026-12-28",
+     "time": "3:28 PM",
+     "headline": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+     "summary": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-       "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+       "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+       "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:01 PM",
-     "headline": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-     "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the…",
+     "date": "2026-12-28",
+     "time": "3:23 PM",
+     "headline": "Yemeni army commander leading troops against Houthis killed in Taiz",
+     "summary": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:02 PM",
+     "headline": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+     "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba?",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-       "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+       "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:02 PM",
+     "headline": "Experts say US strike on Cuba violates domestic and international law",
+     "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Experts say US strike on Cuba violates domestic and international law",
+       "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:57 PM",
+     "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+     "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:51 PM",
+     "headline": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+       "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:50 PM",
+     "headline": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+     "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next?",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+       "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
        "bias": -1
       }
      ]
@@ -242,235 +236,241 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-27",
-     "time": "7:11 PM",
-     "headline": "U.S. lawmakers warn Trump against military action in Cuba",
-     "summary": "Lawmakers have urged President Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft repositioned to Florida.",
+     "date": "2026-12-28",
+     "time": "3:34 PM",
+     "headline": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+     "summary": "Democrats are pushing back on President Donald Trump's overnight strikes on Cuba just days before they take control of the House and Senate.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "U.S. lawmakers warn Trump against military action in Cuba",
-       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+       "outlet": "ABC News",
+       "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+       "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+       "bias": -1
+      },
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+       "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "1:50 PM",
+     "headline": "WATCH: Trump signs law boosting compensation for medically retired veterans with combat-related injuries",
+     "summary": "President Donald Trump has signed a law boosting compensation for about 58,000 veterans medically retired due to combat-related injuries",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "WATCH: Trump signs law boosting compensation for medically retired veterans with combat-related injuries",
+       "url": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries",
        "bias": 0
       },
       {
-       "outlet": "NBC News",
-       "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-       "url": "https://www.nbcnews.com/nightly-news/video/lawmakers-warn-trump-against-military-action-in-cuba-as-u-s-flexes-muscle-275929157711",
+       "outlet": "ABC News",
+       "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+       "url": "https://abcnews.com/US/wireStory/trump-signs-law-upping-compensation-medically-retired-veterans-139215462",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "5:11 PM",
-     "headline": "Trump says he won't sign AI chips export control bill but it will become law without him",
-     "summary": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
+     "date": "2026-12-28",
+     "time": "1:36 PM",
+     "headline": "What we know about the U.S. military strike on Cuba",
+     "summary": "President Donald Trump and senior members of his administration are justifying an early Monday morning attack by the U.S. military on a naval shipyard in Cuba, saying the island nation had accumulated a large number of highly sophisticated weapons.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
-       "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+       "title": "What we know about the U.S. military strike on Cuba",
+       "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
        "bias": 0
       },
       {
        "outlet": "NBC News",
-       "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
-       "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+       "title": "U.S. launches military strike on Cuba",
+       "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "3:43 PM",
-     "headline": "At least 21 dead in stampede ahead of French rapper's concert",
-     "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album.",
+     "date": "2026-12-28",
+     "time": "12:04 PM",
+     "headline": "6 people are hospitalized after a shooting at a Northern California Sikh temple",
+     "summary": "The sheriff's office says hundreds of people were present at the time of the shooting and investigators believe it was a targeted incident.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "At least 21 dead in stampede ahead of French rapper's concert",
-       "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+       "outlet": "PBS NewsHour",
+       "title": "6 people are hospitalized after a shooting at a Northern California Sikh temple",
+       "url": "https://www.pbs.org/newshour/nation/6-people-are-hospitalized-after-a-shooting-at-a-northern-california-sikh-temple",
        "bias": 0
       },
       {
-       "outlet": "PBS NewsHour",
-       "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-       "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
-       "bias": 0
+       "outlet": "ABC News",
+       "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+       "url": "https://abcnews.com/US/wireStory/shooting-northern-california-sikh-temple-leaves-6-hospitalized-139203780",
+       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "2:08 PM",
-     "headline": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "summary": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
+     "date": "2026-12-28",
+     "time": "6:48 AM",
+     "headline": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+     "summary": "Prosecutors in Singapore brought criminal charges Monday against Megaspeed International, accusing it of conspiring with another company to illegally transfer chips made by American tech giant Nvidia.",
      "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-       "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-       "bias": 0
-      },
       {
        "outlet": "NPR",
-       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+       "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+       "bias": -1
+      },
+      {
+       "outlet": "NBC News",
+       "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+       "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "8:45 PM",
-     "headline": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
-     "summary": "Democrats eye the Senate filibuster as Hakeem Jeffries and Chuck Schumer prepare to take charge of Congress, with Medicare for all a progressive priority.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
-       "url": "https://www.foxnews.com/politics/after-christmas-wish-list-democrats-weigh-most-consequential-senate-move",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "Why 100 teams carry on Catalonia's human tower tradition",
-     "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies. It also takes respect and affection for tradition.",
+     "date": "2026-12-28",
+     "time": "4:27 PM",
+     "headline": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+     "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Why 100 teams carry on Catalonia's human tower tradition",
-       "url": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
+       "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+       "url": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
-     "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+     "date": "2026-12-28",
+     "time": "4:20 PM",
+     "headline": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+     "summary": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
-       "url": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript/",
+       "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+       "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
-     "summary": "China's BYD is the world's top EV producer. But drivers can't purchase one in the U.S., and that's not likely to change anytime soon as lawmakers work to protect the American auto industry.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "China racing ahead on EV sales as U.S. tries to pump BYD's brakes",
-       "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "60 Minutes Transcript: The rise of BYD's Chinese electric cars",
-     "summary": "One of the most popular EVs in the world is unavailable in the United States because of tariffs and restrictions. 60 Minutes headed to China to find out what American drivers are missing.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "60 Minutes Transcript: The rise of BYD's Chinese electric cars",
-       "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "Hundreds build human towers, with a child at the top, as part of Catalan tradition | 60 Minutes",
-     "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Hundreds build human towers, with a child at the top, as part of Catalan tradition | 60 Minutes",
-       "url": "https://www.cbsnews.com/video/human-towers-catalonia-tradition-60-minutes-video-2026-12-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes",
-     "summary": "One of the most popular EVs in the world is unavailable in the United States because of tariffs and restrictions. 60 Minutes headed to China to find out what American drivers are missing.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes",
-       "url": "https://www.cbsnews.com/video/byd-china-ev-60-minutes-video-2026-12-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
-     "summary": "Donations poured in after 60 Minutes reported on Yale University's war crime investigation to find the Ukrainian children carried off to Russia. It's enough to fund the team's work for months more.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Donations pour in to help Ukraine's stolen children after 60 Minutes report | 60 Minutes",
-       "url": "https://www.cbsnews.com/video/donations-helping-ukraine-children-60-minutes-video-2026-12-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:26 PM",
-     "headline": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
-     "summary": "Restorations at the Basilica of Saint Mary in Minneapolis, Minnesota, revealed buried treasure. Susan-Elizabeth Littlefield has the discovery details.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
-       "url": "https://www.cbsnews.com/video/buried-treasure-basilica-of-saint-mary-minneapolis/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:21 PM",
-     "headline": "A secret look at Italy's iconic Trevi Fountain",
-     "summary": "Rome's Trevi Fountain, one of the Italian capital's most iconic symbols, started charging admission this year to help control crowds. Chris Livesay goes inside a place tourists have never seen before.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "A secret look at Italy's iconic Trevi Fountain",
-       "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:20 PM",
-     "headline": "Wishes for 2027 written on New Year’s confetti will rain down on Times Square",
-     "summary": "As Times Square prepares to ring in the New Year for 2027, the flurry of confetti will carry messages of hope for the year ahead. All month long, people have visited New York City’s “Wishing Wall” to write down their dreams.",
+     "date": "2026-12-28",
+     "time": "4:18 PM",
+     "headline": "Cubans fear U.S. strikes will make life harder as power, water and food shortages worsen",
+     "summary": "Following the strikes, one resident said people were “afraid of war,” while she noted people want change in the country, citing “hours and hours without power.”",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Wishes for 2027 written on New Year’s confetti will rain down on Times Square",
-       "url": "https://www.nbcnews.com/nightly-news/video/wishes-for-2027-written-on-new-year-s-confetti-will-rain-down-on-times-square-275929669545",
+       "title": "Cubans fear U.S. strikes will make life harder as power, water and food shortages worsen",
+       "url": "https://www.nbcnews.com/world/cuba/cubans-fear-us-strikes-will-make-life-harder-power-water-food-shortage-rcna616758",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:17 PM",
+     "headline": "Stock market sinks after U.S. airstrikes against Cuba",
+     "summary": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Stock market sinks after U.S. airstrikes against Cuba",
+       "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:04 PM",
+     "headline": "In Miami, joy over Trump’s Cuba strikes mixed with fear of the unknown",
+     "summary": "MIAMI — Cuban exiles and their sons, daughters and grandchildren filled the streets of Little Havana before sunrise Monday, celebrating what they hope will be the dawn of a new era in their ancestral homeland.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "In Miami, joy over Trump’s Cuba strikes mixed with fear of the unknown",
+       "url": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:59 PM",
+     "headline": "Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says",
+     "summary": "A Brooklyn man was cleared of a rape charge after authorities learned his brother had impersonated him and was the actual suspect. A car crash killed both brothers.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says",
+       "url": "https://www.nbcnews.com/news/us-news/brother-new-york-man-wrongly-accused-rape-impersonated-was-actual-susp-rcna616804",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:59 PM",
+     "headline": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+     "summary": "The solar eclipse will traverse 10 countries, while the asteroid will pass close to — but harmlessly by — Earth.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+       "url": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:37 PM",
+     "headline": "Congress looking for answers after U.S. strikes against Cuba",
+     "summary": "Lawmakers on both sides of the aisle are seeking further information after President Trump launched U.S. airstrikes against Cuba early Monday morning. CBS News' Taurean Small has more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Congress looking for answers after U.S. strikes against Cuba",
+       "url": "https://www.cbsnews.com/video/congress-looking-for-answers-after-us-strikes-against-cuba/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:36 PM",
+     "headline": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+     "summary": "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman…",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+       "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:15 PM",
+     "headline": "The best ellipticals for low-impact home workouts",
+     "summary": "Ellipticals are a great at-home option for aerobic exercise and cardio — shop top-rated picks from Cubii, NordicTrack, Bowflex and more.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "The best ellipticals for low-impact home workouts",
+       "url": "https://www.nbcnews.com/select/shopping/best-ellipticals-rcna616807",
        "bias": -1
       }
      ]
@@ -482,211 +482,211 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-27",
-     "time": "8:09 PM",
-     "headline": "Man killed in e-bike crash; driver charged with murder, police say",
-     "summary": "A 19-year-old e-bike rider died after being struck in Covington, Kentucky. Police say the driver fled and faces a murder charge.",
+     "date": "2026-12-28",
+     "time": "4:14 PM",
+     "headline": "Carowinds gives update on ride closures following deadly fall at Georgia park",
+     "summary": "Fury 325 and Thunder Striker closed Oct. 13, one day after a man fell to his death at Six Flags Over Georgia.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Man killed in e-bike crash; driver charged with murder, police say",
-       "url": "https://www.wbtv.com/2026/12/28/man-killed-e-bike-crash-driver-charged-with-murder-police-say/",
+       "title": "Carowinds gives update on ride closures following deadly fall at Georgia park",
+       "url": "https://www.wbtv.com/2026/12/28/carowinds-gives-update-ride-closures-following-deadly-fall-georgia-park/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:15 PM",
-     "headline": "Man found dead after going missing in Christmas Eve flooding",
-     "summary": "James “Jim” Feuerstein was found dead after his truck became stranded in Coffee County floodwaters on Christmas Eve, his wife said.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man found dead after going missing in Christmas Eve flooding",
-       "url": "https://www.wbtv.com/2026/12/28/man-found-dead-after-going-missing-christmas-eve-flooding/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "4:50 PM",
-     "headline": "Mall closed after fights involving more than 150 minors reported",
-     "summary": "A Florida mall closed the day after Christmas after fights involving up to 150 juveniles were reported throughout the building.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Mall closed after fights involving more than 150 minors reported",
-       "url": "https://www.wbtv.com/2026/12/27/mall-closed-after-fights-involving-more-than-150-minors-reported/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "4:47 PM",
-     "headline": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
-     "summary": "The Carolina Panthers overwhelmed Pittsburgh Steelers quarterback Will Howard in his NFL debut, picking off the former Ohio State star four times in a 16-6 victory on Sunday.",
+     "date": "2026-12-28",
+     "time": "4:05 PM",
+     "headline": "Surveillance video shows workers run for cover during shooting at Monroe Crossing Mall",
+     "summary": "New video shows the moment workers went running for cover when someone opened fire inside the Monroe Crossing Mall on Christmas Eve.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
-       "url": "https://www.wsoctv.com/news/local/panthers-make-life-miserable-new-steelers-qb-will-howard-during-ugly-16-6-victory/5MDEDLF5YJF75FZUO252PTNAFU/",
+       "title": "Surveillance video shows workers run for cover during shooting at Monroe Crossing Mall",
+       "url": "https://www.wsoctv.com/news/local/surveillance-video-shows-workers-run-cover-during-shooting-monroe-crossing-mall/SSJPXQELIZE5JMA4EGLRZAAU44/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "4:34 PM",
-     "headline": "Panthers earn gutsy win over Steelers to clinch 1st winning season in 9 years",
-     "summary": "Carolina beat Pittsburgh on the road, 16-6.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Panthers earn gutsy win over Steelers to clinch 1st winning season in 9 years",
-       "url": "https://www.wbtv.com/2026/12/27/panthers-earn-gutsy-win-over-steelers-clinch-1st-winning-season-9-years/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "3:45 PM",
-     "headline": "United Airlines to launch DC flights at four North Carolina airports",
-     "summary": "United Airlines⁠ is launching new flights at four North Carolina airports in 2027.",
+     "date": "2026-12-28",
+     "time": "3:53 PM",
+     "headline": "Charlotte protest planned over U.S. strikes on Cuba as local politicians react",
+     "summary": "U.S. military strikes on Cuba are drawing mixed reactions in Charlotte, with protesters planning a demonstration Monday night while some Cuban Americans welcome the action.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "United Airlines to launch DC flights at four North Carolina airports",
-       "url": "https://www.wsoctv.com/news/local/united-airlines-launch-dc-flights-four-north-carolina-airports/KVA3FUR525DTFDEWOCNGILTOZA/",
+       "title": "Charlotte protest planned over U.S. strikes on Cuba as local politicians react",
+       "url": "https://www.wsoctv.com/news/local/charlotte-protest-planned-over-us-strikes-cuba-local-politicians-react/B6KJEA7E7BBIHNZHNEOOINY7OE/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "3:37 PM",
-     "headline": "Where in the US is it most dangerous to drive during New Year’s?",
-     "summary": "CarInsurance.com reports that New Year's driving is perilous, with the peak risk time being 1-2 a.m. on Jan. 1.",
+     "date": "2026-12-28",
+     "time": "3:49 PM",
+     "headline": "‘Yellowstone’ actor Boots Southerland dies at 80 on Christmas Day, family says",
+     "summary": "“Yellowstone” actor Boots Southerland died on Christmas Day, according to his family. He was 80.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Where in the US is it most dangerous to drive during New Year’s?",
-       "url": "https://www.wbtv.com/2026/12/27/where-us-is-it-most-dangerous-drive-during-new-years/",
+       "title": "‘Yellowstone’ actor Boots Southerland dies at 80 on Christmas Day, family says",
+       "url": "https://www.wbtv.com/2026/12/28/yellowstone-actor-boots-southerland-dies-80-christmas-day-family-says/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "3:12 PM",
-     "headline": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody",
-     "summary": "Police are searching for the shooter who fired shots in a New Jersey American Dream Mall on Saturday night.",
+     "date": "2026-12-28",
+     "time": "3:35 PM",
+     "headline": "Morris McAdoo strikes down concerns that previous ties to board member may be conflict of interest",
+     "summary": "New Mecklenburg County Commissioner Morris McAdoo is striking down any concerns that his previous ties to a CMS Board Member may be a conflict of interest.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Shooting at NJ American Dream Mall leads to evacuation; police say nobody in custody",
-       "url": "https://www.wsoctv.com/news/local/shooting-nj-american-dream-mall-leads-evacuation-police-say-nobody-custody/ZAFO23K5BFC6ZMHO2V25EX23FA/",
+       "title": "Morris McAdoo strikes down concerns that previous ties to board member may be conflict of interest",
+       "url": "https://www.wsoctv.com/news/local/morris-mcadoo-strikes-down-concerns-that-previous-ties-board-member-may-be-conflict-interest/ZBLG4YHXHBHJNKJYXJTQY7CXPU/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "2:11 PM",
-     "headline": "Puppies rescued from explosive trailer fire",
-     "summary": "Texas fire and EMS crews rescued more than nine puppies from a trailer fire.",
+     "date": "2026-12-28",
+     "time": "3:32 PM",
+     "headline": "FORECAST: Quiet weather ahead for the Carolinas as New Year’s approaches",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Quiet weather ahead for the Carolinas as New Year’s approaches",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-quiet-weather-ahead-carolinas-new-years-approaches/6YP2W4LM7NGRVM4NHBPXM4YXSE/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:22 PM",
+     "headline": "Driver recovering after freak accident on Christmas Eve",
+     "summary": "Luci Borgert's family credits a driver who witnessed the Hopkinton accident with helping save her life.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Puppies rescued from explosive trailer fire",
-       "url": "https://www.wbtv.com/2026/12/27/puppies-rescued-explosive-trailer-fire/",
+       "title": "Driver recovering after freak accident on Christmas Eve",
+       "url": "https://www.wbtv.com/2026/12/28/driver-recovering-after-freak-accident-christmas-eve/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
+     "time": "2:56 PM",
+     "headline": "Towing company refunds organizer after DaBaby toy giveaway controversy",
+     "summary": "A towing company at the center of a controversy during DaBaby’s holiday toy giveaway in north Charlotte is issuing refunds.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Towing company refunds organizer after DaBaby toy giveaway controversy",
+       "url": "https://www.wsoctv.com/news/local/towing-company-refunds-organizer-after-dababy-toy-giveaway-controversy/4WWZH63BGJABPA22ZNZ6LLG46Q/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:50 PM",
+     "headline": "Giving Machine at University City lets shoppers buy items for local charities",
+     "summary": "Each machine holds 30 items, with prices starting at $10.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Giving Machine at University City lets shoppers buy items for local charities",
+       "url": "https://www.wbtv.com/2026/12/28/giving-machine-university-city-lets-shoppers-buy-items-local-charities/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:47 PM",
+     "headline": "Former Weber State, NFL running back Lee White dies at 80",
+     "summary": "The running back was nicknamed \"The Horse\" during his Hall of Fame career at Weber State.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Former Weber State, NFL running back Lee White dies at 80",
+       "url": "https://www.wsoctv.com/news/trending/former-weber-state-nfl-running-back-lee-white-dies-80/R4VHIUQLN5EXZOM2BDRL25EIWU/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:30 PM",
+     "headline": "Operation Nite Shade in Charlotte concludes with 211 arrests, firearm seizures",
+     "summary": "A months-long police initiative along the Sugar Creek Road and Reagan Drive corridor has concluded after resulting in 211 arrests and the seizure of 52 illegal firearms, the North Tryon Division announced.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Operation Nite Shade in Charlotte concludes with 211 arrests, firearm seizures",
+       "url": "https://www.wsoctv.com/news/local/operation-nite-shade-charlotte-concludes-with-211-arrests-firearm-seizures/QUQCRMPQBNCBXKRX4HKHJJHXUY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:26 PM",
+     "headline": "Man accused of stealing nearly $700,000 worth of cattle from farm",
+     "summary": "A man in Texas is accused of stealing nearly $700,000 worth of cattle.",
+     "sources": [
+      {
+       "outlet": "WBTV",
+       "title": "Man accused of stealing nearly $700,000 worth of cattle from farm",
+       "url": "https://www.wbtv.com/2026/12/28/man-accused-stealing-nearly-700000-worth-cattle-farm/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
      "time": "2:10 PM",
-     "headline": "Here are the top food trends of 2026, according to a new report",
-     "summary": "Grubhub’s 2026 food trends report highlights protein coffee, desserts, flavored coffee, churros and nostalgic drinks like Shirley Temples.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Here are the top food trends of 2026, according to a new report",
-       "url": "https://www.wbtv.com/2026/12/27/here-are-top-food-trends-2026-according-new-report/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "1:00 PM",
-     "headline": "Week Ahead in Washington: Week of December 27",
-     "summary": "The 120th Congress gets officially sworn-in and the White House adds a new lead spokesperson. This is your Week Ahead in Washington for the week of December 27.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Week Ahead in Washington: Week of December 27",
-       "url": "https://www.wbtv.com/2026/12/27/week-ahead-washington-week-december-27/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "12:18 PM",
-     "headline": "Interactive radar: Track rain, snow in Carolinas on Dec. 27, 2026",
-     "summary": "Showers, storms possible Wednesday into Christmas Eve in Carolinas",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Interactive radar: Track rain, snow in Carolinas on Dec. 27, 2026",
-       "url": "https://www.wbtv.com/2026/12/27/interactive-radar-track-rain-snow-carolinas-dec-27-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "11:58 AM",
-     "headline": "A Christmas tradition nearly went dark. Then the community showed up",
-     "summary": "About 35 volunteers came together to make luminaries for a Buchanan Christmas Eve tradition that stretches back to the flood of 1985.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "A Christmas tradition nearly went dark. Then the community showed up",
-       "url": "https://www.wbtv.com/2026/12/27/christmas-tradition-nearly-went-dark-then-community-showed-up/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "11:52 AM",
-     "headline": "Former Wachovia CEO Ken Thompson to leave LendingTree board",
-     "summary": "A familiar name from Charlotte’s banking past is leaving a local boardroom seat.",
+     "headline": "Marlins pitching prospect Pedro Montero killed in traffic accident",
+     "summary": "The pitching prospect died while riding on a motorcycle in the Dominican Republic.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Former Wachovia CEO Ken Thompson to leave LendingTree board",
-       "url": "https://www.wsoctv.com/news/local/former-wachovia-ceo-ken-thompson-leave-lendingtree-board/HMKMLTMEGFCHFNOBYFOAXE4BOQ/",
+       "title": "Marlins pitching prospect Pedro Montero killed in traffic accident",
+       "url": "https://www.wsoctv.com/news/trending/marlins-pitching-prospect-pedro-montero-killed-traffic-accident/UTADJ5NRVNFLVCVLVREW72BGXU/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "11:33 AM",
-     "headline": "3 hurt in massive Sunday-morning house fire in Cabarrus County",
-     "summary": "The blaze broke out on Bryson Court Northwest in Concord.",
+     "date": "2026-12-28",
+     "time": "1:54 PM",
+     "headline": "Fire crews bring house fire in west Charlotte under control",
+     "summary": "Charlotte firefighters responded to a house fire in the 2200 block of Dundeen Street after smoke was seen coming from the home.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Fire crews bring house fire in west Charlotte under control",
+       "url": "https://www.wsoctv.com/news/local/fire-crews-bring-house-fire-west-charlotte-under-control/3YTQW6XXGFALVILDPPI2OMGQ4Q/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "1:50 PM",
+     "headline": "2 dead, 9 injured in shooting at Texas after-hours club",
+     "summary": "Two people are in custody in connection with a shooting at an after-hours club in Texas that left two people dead and nine others injured, police said.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "3 hurt in massive Sunday-morning house fire in Cabarrus County",
-       "url": "https://www.wbtv.com/2026/12/27/3-hurt-massive-sunday-morning-house-fire-cabarrus-county/",
+       "title": "2 dead, 9 injured in shooting at Texas after-hours club",
+       "url": "https://www.wbtv.com/2026/12/28/2-dead-9-injured-shooting-texas-after-hours-club/",
        "bias": 0
       }
      ]
@@ -698,211 +698,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-27",
-     "time": "7:55 PM",
-     "headline": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+     "date": "2026-12-28",
+     "time": "4:08 PM",
+     "headline": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
+     "summary": "Trust The Process as the final 12-team CFP rolls in the quarterfinal round Wednesday and Friday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
-       "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
+       "title": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
+       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-quarterfinal-round-betting-guide/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:55 PM",
-     "headline": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
-     "summary": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+     "date": "2026-12-28",
+     "time": "4:05 PM",
+     "headline": "'Monday Night Football' prediction, odds, spread, time: Giants vs. Lions picks from expert on 24-11 run",
+     "summary": "Larry Hartstein reveals his picks for New York Giants vs. Detroit Lions in the 2026 Week 16 'Monday Night Football' matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+       "title": "'Monday Night Football' prediction, odds, spread, time: Giants vs. Lions picks from expert on 24-11 run",
+       "url": "https://www.cbssports.com/betting/news/monday-night-football-prediction-odds-spread-time-lions-giants-expert-picks-bets/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:52 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+     "date": "2026-12-28",
+     "time": "3:58 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, NFL Week 16 Monday Night Football",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, NFL Week 16 Monday Night Football",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-nfl-week-16-monday-night-football/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:43 PM",
-     "headline": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
-     "summary": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+     "date": "2026-12-28",
+     "time": "3:55 PM",
+     "headline": "Duke vs. Arizona odds, prediction, time: 2026 The Onion Holiday Bowl picks from proven model",
+     "summary": "SportsLine's model has locked in best bets for The Onion Holiday Bowl 2026 on Monday between the Duke Blue Devils and No. 16 Arizona Wildcats",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
-       "url": "https://www.cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats/",
+       "title": "Duke vs. Arizona odds, prediction, time: 2026 The Onion Holiday Bowl picks from proven model",
+       "url": "https://www.cbssports.com/betting/news/duke-arizona-odds-prediction-time-2026-the-onion-holiday-bowl-picks-best-bets/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "7:30 PM",
-     "headline": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
-     "summary": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 9",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
-       "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:26 PM",
-     "headline": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust",
-     "summary": "Postseason hopefuls delivered the best and worst of the holiday-week slate",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:20 PM",
-     "headline": "'Sunday Night Football' odds, prediction, time: Cowboys vs. Jaguars picks by expert on 29-19 roll",
-     "summary": "Mike Tierney reveals his picks for Jacksonville Jaguars vs. Dallas Cowboys in the 2026 Week 16 'Sunday Night Football' matchup",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "'Sunday Night Football' odds, prediction, time: Cowboys vs. Jaguars picks by expert on 29-19 roll",
-       "url": "https://www.cbssports.com/betting/news/sunday-night-football-odds-prediction-time-cowboys-jaguars-expert-picks-snf-best-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:14 PM",
-     "headline": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
-     "summary": "The Steelers were booed early and often in a 16-6 loss to the Panthers",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
-       "url": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "7:09 PM",
-     "headline": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineups, advice for 'Sunday Night Football'",
-     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Jaguars vs. Cowboys on 'Sunday Night Football'",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineups, advice for 'Sunday Night Football'",
-       "url": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-snf-lineup-advice-sunday-night-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "6:56 PM",
-     "headline": "Who has made Troy's Premier League team of the week?",
-     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+     "date": "2026-12-28",
+     "time": "3:43 PM",
+     "headline": "Anderson through but Self's dream run ends",
+     "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "Who has made Troy's Premier League team of the week?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+       "title": "Anderson through but Self's dream run ends",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "6:45 PM",
-     "headline": "Greaves makes history with win to reach last 16",
-     "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Greaves makes history with win to reach last 16",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "time": "6:24 PM",
-     "headline": "Week 16 Fantasy football standouts: Early Week 17 waiver wire adds to boost your rest-of-season rosters",
-     "summary": "Caleb Douglas leads the targets as a priority add, while Audric Estime and Savion Williams offer title-winning upside for championship week",
+     "date": "2026-12-28",
+     "time": "3:33 PM",
+     "headline": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+     "summary": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Week 16 Fantasy football standouts: Early Week 17 waiver wire adds to boost your rest-of-season rosters",
-       "url": "https://www.cbssports.com/fantasy/football/news/week-16-fantasy-football-standouts-early-week-17-waiver-wire-adds-to-boost-your-rest-of-season-rosters/",
+       "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+       "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "6:21 PM",
-     "headline": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-     "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+     "date": "2026-12-28",
+     "time": "3:29 PM",
+     "headline": "Miami vs. Utah prediction, pick, odds, spread: Hurricanes, Utes clash in Fiesta Bowl CFP quarterfinal matchup",
+     "summary": "The Hurricanes and Utes will battle it out for the first semifinal spot in the 2026 College Football Playoff",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-       "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Miami vs. Utah prediction, pick, odds, spread: Hurricanes, Utes clash in Fiesta Bowl CFP quarterfinal matchup",
+       "url": "https://www.cbssports.com/college-football/news/miami-utah-prediction-picks-odds-fiesta-bowl-cfp-quarterfinal-2026/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "6:21 PM",
-     "headline": "How Rashford gave Man Utd something different in number nine role",
-     "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+     "date": "2026-12-28",
+     "time": "3:28 PM",
+     "headline": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+     "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
      "sources": [
       {
-       "outlet": "BBC Sport",
-       "title": "How Rashford gave Man Utd something different in number nine role",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+       "outlet": "CBS Sports",
+       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+       "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-27",
-     "time": "6:01 PM",
-     "headline": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-     "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+     "date": "2026-12-28",
+     "time": "3:23 PM",
+     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
+     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
+       "url": "https://www.cbssports.com/betting/news/arkansas/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:10 PM",
+     "headline": "HQ PM Newsletter 12/28/2026",
+     "summary": "What to watch Monday night: Giants vs. Lions MNF + more best bets",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "HQ PM Newsletter 12/28/2026",
+       "url": "https://www.cbssports.com/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:08 PM",
+     "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+     "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+       "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:08 PM",
+     "headline": "Fantasy basketball Week 11 start/sit: Dennis Schroder gets a second wind as Donovan Clingan takes a seat",
+     "summary": "Dennis Schroder and Saddiq Bey offer four-game upside, while Donovan Clingan and Zach Edey face abbreviated schedules",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy basketball Week 11 start/sit: Dennis Schroder gets a second wind as Donovan Clingan takes a seat",
+       "url": "https://www.cbssports.com/fantasy/basketball/news/fantasy-basketball-week-11-startsit-dennis-schroder-gets-a-second-wind/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "3:02 PM",
+     "headline": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+     "summary": "Adams (hamstring) has not played since Week 6",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+       "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:59 PM",
+     "headline": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
+     "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
+       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-giants-vs-lions-on-mnf-cavaliers-vs-celtics-and-more/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "2:52 PM",
+     "headline": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
+     "summary": "After signing multiple contracts with NBA franchises, Luis' attempt to return to college basketball is over, for good",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
+       "url": "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/",
        "bias": 0
       }
      ]
