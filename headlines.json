@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-28T21:28:32Z",
+ "generated_at": "2026-12-28T21:30:05Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -699,6 +697,208 @@
    "items": [
     {
      "date": "2026-12-28",
+     "time": "3:07 PM",
+     "headline": "How the Protect College Sports Act affects the transfer portal",
+     "summary": "Prepare for the wild, wild west in college football's form of no-holds-barred free agency this cycle, with the window now extended by two weeks",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "How the Protect College Sports Act affects the transfer portal",
+       "url": "https://www.espn.com/college-football/story/_/id/50896663/transfer-portal-protect-college-sports-act-affects",
+       "bias": 0
+      },
+      {
+       "outlet": "CBS Sports",
+       "title": "College football transfer portal window extended in 2027 to comply with Protect College Sports Act",
+       "url": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "Sirianni regrets not giving Ertz chance to set Eagles' record in home finale",
+     "summary": "Eagles coach Nick Sirianni expressed regret about not giving tight end Zach Ertz an opportunity to break the franchise mark for receptions in the home finale.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Sirianni regrets not giving Ertz chance to set Eagles' record in home finale",
+       "url": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "Sources: Nuggets releasing veteran DeRozan amid reduced role",
+     "summary": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Sources: Nuggets releasing veteran DeRozan amid reduced role",
+       "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "Pats QB Maye likely out vs. Broncos, not ruled out for regular-season finale",
+     "summary": "Patriots coach Mike Vrabel said QB Drake Maye will not practice this week, indicating he's out Sunday against the Denver Broncos.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Pats QB Maye likely out vs. Broncos, not ruled out for regular-season finale",
+       "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "CFB transfer window extended through Feb. 8 to comply with PCSA",
+     "summary": "The college football transfer window has been extended from an expected 10 days to a five-week period to comply with the PCSA. The window is Jan. 4 to Feb. 8.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "CFB transfer window extended through Feb. 8 to comply with PCSA",
+       "url": "https://www.espn.com/college-football/story/_/id/50902218/cfb-transfer-window-extended-feb-8-sources-say",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "USC freshman DE Wafle not with team at Las Vegas Bowl, sources say",
+     "summary": "USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl, sources told ESPN's Pete Thamel on Monday.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "USC freshman DE Wafle not with team at Las Vegas Bowl, sources say",
+       "url": "https://www.espn.com/college-football/story/_/id/50902046/sources-usc-freshman-de-wafle-not-team-las-vegas-bowl",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "Villanova's Royal suspended indefinitely after car chase, arrest",
+     "summary": "Villanova forward Devin Royal has been suspended indefinitely in the wake of last week's arrest stemming from a high-speed car chase in Ohio.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Villanova's Royal suspended indefinitely after car chase, arrest",
+       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50902060/villanova-royal-suspended-indefinitely-car-chase-arrest",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "WVU star quarterback Hawkins agrees to re-sign for 2027 season",
+     "summary": "West Virginia quarterback Michael Hawkins Jr. announced Monday on \"The Pat McAfee Show\" that he has agreed to re-sign with the Mountaineers and return in 2027.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "WVU star quarterback Hawkins agrees to re-sign for 2027 season",
+       "url": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "Worsening weather forecast for Rose Bowl impacts betting line",
+     "summary": "As a series of storms takes aim at Southern California, the total for Friday's Rose Bowl between Wake Forest and Texas dropped five points on Monday to 46.5.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Worsening weather forecast for Rose Bowl impacts betting line",
+       "url": "https://www.espn.com/college-football/story/_/id/50903044/rose-bowl-weather-forecast-worsens-impacting-betting-line",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:26 PM",
+     "headline": "👀 Best available in the portal: Malik Washington cracks top 10 among QBs",
+     "summary": "The transfer portal opens soon. We're tracking those that have announced their plans.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "👀 Best available in the portal: Malik Washington cracks top 10 among QBs",
+       "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:23 PM",
+     "headline": "How Minnesota pressure led to J.J. McCarthy's New York shine",
+     "summary": "All that happened in Minnesota left McCarthy calloused and hardened, and perhaps ready for the challenges ahead in New York.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "How Minnesota pressure led to J.J. McCarthy's New York shine",
+       "url": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:23 PM",
+     "headline": "Oral history (and highlights) of Jahmyr Gibbs' 8-TD, 420-yard high school game",
+     "summary": "Gibbs is on a historic TD run in the NFL. On Aug. 23, 2019, fans of Dalton High School in Georgia saw how it began.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Oral history (and highlights) of Jahmyr Gibbs' 8-TD, 420-yard high school game",
+       "url": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:21 PM",
+     "headline": "Barnwell: What Week 16 losses mean for the Browns, Patriots and Steelers in the AFC wild-card hunt",
+     "summary": "The Browns, Patriots and Steelers are fighting for two wild-card spots, but all three suffered bad losses Sunday. Let's sort out this race with two weeks left.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Barnwell: What Week 16 losses mean for the Browns, Patriots and Steelers in the AFC wild-card hunt",
+       "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "time": "4:21 PM",
+     "headline": "Debating Week 16 overreactions: Did Aaron Glenn save his job?",
+     "summary": "Aaron Glenn staying put? Browns fumbled their playoff shot? Let's overreact to Week 16.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Debating Week 16 overreactions: Did Aaron Glenn save his job?",
+       "url": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
      "time": "4:08 PM",
      "headline": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
      "summary": "Trust The Process as the final 12-team CFP rolls in the quarterfinal round Wednesday and Friday",
@@ -707,202 +907,6 @@
        "outlet": "CBS Sports",
        "title": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
        "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-quarterfinal-round-betting-guide/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "4:05 PM",
-     "headline": "'Monday Night Football' prediction, odds, spread, time: Giants vs. Lions picks from expert on 24-11 run",
-     "summary": "Larry Hartstein reveals his picks for New York Giants vs. Detroit Lions in the 2026 Week 16 'Monday Night Football' matchup",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "'Monday Night Football' prediction, odds, spread, time: Giants vs. Lions picks from expert on 24-11 run",
-       "url": "https://www.cbssports.com/betting/news/monday-night-football-prediction-odds-spread-time-lions-giants-expert-picks-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:58 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, NFL Week 16 Monday Night Football",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, NFL Week 16 Monday Night Football",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-nfl-week-16-monday-night-football/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:55 PM",
-     "headline": "Duke vs. Arizona odds, prediction, time: 2026 The Onion Holiday Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in best bets for The Onion Holiday Bowl 2026 on Monday between the Duke Blue Devils and No. 16 Arizona Wildcats",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Duke vs. Arizona odds, prediction, time: 2026 The Onion Holiday Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/duke-arizona-odds-prediction-time-2026-the-onion-holiday-bowl-picks-best-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:43 PM",
-     "headline": "Anderson through but Self's dream run ends",
-     "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Anderson through but Self's dream run ends",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:33 PM",
-     "headline": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
-     "summary": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
-       "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:29 PM",
-     "headline": "Miami vs. Utah prediction, pick, odds, spread: Hurricanes, Utes clash in Fiesta Bowl CFP quarterfinal matchup",
-     "summary": "The Hurricanes and Utes will battle it out for the first semifinal spot in the 2026 College Football Playoff",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Miami vs. Utah prediction, pick, odds, spread: Hurricanes, Utes clash in Fiesta Bowl CFP quarterfinal matchup",
-       "url": "https://www.cbssports.com/college-football/news/miami-utah-prediction-picks-odds-fiesta-bowl-cfp-quarterfinal-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:28 PM",
-     "headline": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-     "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-       "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:23 PM",
-     "headline": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-     "summary": "Find the best Arkansas sports betting apps in December 2026, and all you need to know about Arkansas sports betting.",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Arkansas Sports Betting 2026: Best Legal AR Sportsbooks & Betting Apps",
-       "url": "https://www.cbssports.com/betting/news/arkansas/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:10 PM",
-     "headline": "HQ PM Newsletter 12/28/2026",
-     "summary": "What to watch Monday night: Giants vs. Lions MNF + more best bets",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "HQ PM Newsletter 12/28/2026",
-       "url": "https://www.cbssports.com/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:08 PM",
-     "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-     "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:08 PM",
-     "headline": "Fantasy basketball Week 11 start/sit: Dennis Schroder gets a second wind as Donovan Clingan takes a seat",
-     "summary": "Dennis Schroder and Saddiq Bey offer four-game upside, while Donovan Clingan and Zach Edey face abbreviated schedules",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Fantasy basketball Week 11 start/sit: Dennis Schroder gets a second wind as Donovan Clingan takes a seat",
-       "url": "https://www.cbssports.com/fantasy/basketball/news/fantasy-basketball-week-11-startsit-dennis-schroder-gets-a-second-wind/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "3:02 PM",
-     "headline": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
-     "summary": "Adams (hamstring) has not played since Week 6",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
-       "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "2:59 PM",
-     "headline": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
-     "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
-       "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-giants-vs-lions-on-mnf-cavaliers-vs-celtics-and-more/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "time": "2:52 PM",
-     "headline": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
-     "summary": "After signing multiple contracts with NBA franchises, Luis' attempt to return to college basketball is over, for good",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
-       "url": "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/",
        "bias": 0
       }
      ]
