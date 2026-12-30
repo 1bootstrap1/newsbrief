@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:49:53Z",
+ "generated_at": "2026-12-30T02:40:20Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,26 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-29",
+     "time": "6:58 PM",
+     "headline": "Astronauts complete spacewalk to repair ISS cooling system",
+     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to…",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Astronauts complete spacewalk to repair ISS cooling system",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+       "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-29",
      "time": "8:55 AM",
@@ -35,33 +55,27 @@
     },
     {
      "date": "2026-12-29",
-     "time": "3:19 AM",
-     "headline": "Putin says Russian missile crossed into Finland unintentionally",
-     "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+     "time": "9:30 PM",
+     "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "Putin says Russian missile crossed into Finland unintentionally",
-       "url": "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR World",
-       "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-       "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+       "outlet": "Al Jazeera",
+       "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:41 PM",
-     "headline": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+     "time": "9:28 PM",
+     "headline": "Trump: U.S. is having \"extremely good talks\" with Cuba",
      "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+       "title": "Trump: U.S. is having \"extremely good talks\" with Cuba",
        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
        "bias": 0
       }
@@ -69,41 +83,13 @@
     },
     {
      "date": "2026-12-29",
-     "time": "1:40 PM",
-     "headline": "Netanyahu refusing to leave prime minister's residence, citing security",
-     "summary": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Netanyahu refusing to leave prime minister's residence, citing security",
-       "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:35 PM",
-     "headline": "Man arrested on suspicion of murder of London tennis club chair",
-     "summary": "Melanie Carew, who was found dead in Dulwich Village on Monday, understood to have known suspect A man has been arrested in connection with the murder of the chair of a south-east London tennis club, police have said.",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Man arrested on suspicion of murder of London tennis club chair",
-       "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:33 PM",
-     "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+     "time": "9:28 PM",
+     "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+       "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
@@ -111,35 +97,35 @@
     },
     {
      "date": "2026-12-29",
-     "time": "1:32 PM",
-     "headline": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-     "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Divided and evasive: allies’ response fails credibility test again Are you Cuban?",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-       "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:01 PM",
-     "headline": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-     "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+     "time": "9:19 PM",
+     "headline": "Nigerian presidential candidate pledges to restore fuel subsidies",
+     "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-       "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+       "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+       "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:54 PM",
+     "time": "9:07 PM",
+     "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "Google says cutting-edge AI code stolen in Christmas hack",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:07 PM",
      "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
      "sources": [
@@ -153,84 +139,98 @@
     },
     {
      "date": "2026-12-29",
-     "time": "12:48 PM",
-     "headline": "Hawaii volcano breaks record with 59th eruption since 2024",
-     "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+     "time": "8:33 PM",
+     "headline": "Cuba backlash puts distance between US and European allies",
+     "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-       "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+       "title": "Cuba backlash puts distance between US and European allies",
+       "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:43 PM",
-     "headline": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-     "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+     "time": "8:32 PM",
+     "headline": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+     "summary": "Draganfly CEO Cameron Chell says the U.S. strike on a Havana shipyard aimed to stop an Iran-style drone blockade threat in the Straits of Florida.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+       "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:22 PM",
+     "headline": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+     "summary": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+       "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:21 PM",
+     "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:15 PM",
+     "headline": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+     "summary": "Church leaders say at least 34 Christian men abducted during a pre-Christmas service in Manlia, Mozambique, were found beheaded as operations continue.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+       "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:13 PM",
+     "headline": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+     "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-       "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+       "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+       "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:41 PM",
-     "headline": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
-     "summary": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
+     "time": "8:03 PM",
+     "headline": "The end of the world? Why some experts are worried - and others aren't",
+     "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
      "sources": [
       {
-       "outlet": "CBS News",
-       "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
-       "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:36 PM",
-     "headline": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-     "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-     "sources": [
-      {
-       "outlet": "NPR World",
-       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:22 PM",
-     "headline": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-     "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-       "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:06 PM",
-     "headline": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-     "summary": "To see how Finland has long prepared for a potential crisis, CBS News went inside the nuclear shelters beneath Helsinki.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-       "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
+       "outlet": "BBC News",
+       "title": "The end of the world? Why some experts are worried - and others aren't",
+       "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
@@ -243,21 +243,35 @@
    "items": [
     {
      "date": "2026-12-29",
+     "time": "4:06 PM",
+     "headline": "Monster storms take aim at California with huge amounts of rain and snow possible",
+     "summary": "A series of monster storms is forecast to bring several days of soaking rains and extraordinary amounts of snow to California.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+       "url": "https://www.pbs.org/newshour/nation/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+       "url": "https://abcnews.com/US/wireStory/monster-storms-aim-california-huge-amounts-rain-snow-139239918",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "time": "1:29 PM",
-     "headline": "Vatican confirms chow chow puppy is part of Pope Leo's household",
-     "summary": "The Vatican confirmed Tuesday that Max, a fluffy, white 6-month-old chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household.",
+     "headline": "Pope Leo welcomes new puppy Max into his household",
+     "summary": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
      "sources": [
       {
        "outlet": "NBC News",
-       "title": "Chowlelujah! Pope Leo welcomes a chow chow puppy, Max, to the Vatican household",
+       "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
        "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
        "bias": -1
-      },
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Vatican confirms chow chow puppy is part of Pope Leo's household",
-       "url": "https://www.pbs.org/newshour/world/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household",
-       "bias": 0
       },
       {
        "outlet": "CBS News",
@@ -269,73 +283,13 @@
     },
     {
      "date": "2026-12-29",
-     "time": "1:00 PM",
-     "headline": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-     "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-       "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
-       "bias": 0
-      },
-      {
-       "outlet": "NPR",
-       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:37 PM",
-     "headline": "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
-     "summary": "While Cuba struggles under a U.S. oil blockade, doubts have emerged about whether it is developing drones capable of striking the U.S. Many experts doubt the claim from the Trump administration following an attack on Havana, citing scant evidence and d...",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Lethal drones or a 'garage experiment'? Experts question U.S. claims about Cuban weapons",
-       "url": "https://www.pbs.org/newshour/world/lethal-drones-or-a-garage-experiment-experts-question-u-s-claims-about-cuban-weapons",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
-       "url": "https://abcnews.com/US/wireStory/military-menace-garage-experiment-experts-question-us-claims-139222920",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:00 PM",
-     "headline": "The latest on U.S. strikes on Cuba",
-     "summary": "Trump insists the airstrikes were necessary to thwart a threat, but he has provided scant evidence to support his claims.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "The latest on U.S. strikes on Cuba",
-       "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
-       "bias": 0
-      },
-      {
-       "outlet": "Politico",
-       "title": "What’s next after the Cuba strikes",
-       "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:41 PM",
-     "headline": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+     "time": "9:28 PM",
+     "headline": "Trump: U.S. is having \"extremely good talks\" with Cuba",
      "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "U.N. Security Council holds emergency meeting today after Cuba strikes",
+       "title": "Trump: U.S. is having \"extremely good talks\" with Cuba",
        "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
        "bias": 0
       }
@@ -343,141 +297,169 @@
     },
     {
      "date": "2026-12-29",
-     "time": "1:40 PM",
-     "headline": "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
-     "summary": "An out-of-control brush fire that grew to at least 600 acres overnight on Hawaii's Big Island threatened dozens of homes Tuesday.",
+     "time": "9:11 PM",
+     "headline": "Trump says weapons in Cuba could have come from Iran",
+     "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Trump says weapons in Cuba could have come from Iran",
+       "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:09 PM",
+     "headline": "Another jaguar spotted in Arizona, raising hope for species in US",
+     "summary": "Researchers have documented another jaguar roaming into southern Arizona from Mexico",
+     "sources": [
+      {
+       "outlet": "ABC News",
+       "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+       "url": "https://abcnews.com/US/wireStory/jaguar-spotted-arizona-raising-hope-species-us-139247988",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:01 PM",
+     "headline": "Paid early access to Trump posts likely unconstitutional, judge says",
+     "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+       "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:46 PM",
+     "headline": "New details emerge after woman killed by Oregon police officer",
+     "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "New details emerge after woman killed by Oregon police officer",
+       "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:41 PM",
+     "headline": "It's the Golden Age of streaming for animal lovers",
+     "summary": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "It's the Golden Age of streaming for animal lovers",
+       "url": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:36 PM",
+     "headline": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
+     "summary": "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
+       "url": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:29 PM",
+     "headline": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+     "summary": "2026 is roaring to a close with hard-hitting weather on both coasts. Monday's nor'easter killed at least several people, mostly from falling trees. In the West, a cascade of storms is coming, threatening to unleash floods and snow. Rob Marciano covers it all.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+       "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:23 PM",
+     "headline": "U.S. flu cases on the rise amid holiday gatherings",
+     "summary": "Heading into New Year's weekend, health officials are warning that the flu is spreading. Dr. Jon LaPook has more.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "U.S. flu cases on the rise amid holiday gatherings",
+       "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:20 PM",
+     "headline": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+     "summary": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+       "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:17 PM",
+     "headline": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+     "summary": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+       "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:14 PM",
+     "headline": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+     "summary": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+       "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "6:55 PM",
+     "headline": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+     "summary": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Brush fire on Hawaii's Big Island grows, threatening homes and forcing evacuations",
-       "url": "https://www.pbs.org/newshour/nation/brush-fire-on-hawaiis-big-island-grows-threatening-homes-and-forcing-evacuations",
+       "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
+       "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:40 PM",
-     "headline": "Netanyahu refusing to leave prime minister's residence, citing security",
-     "summary": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Netanyahu refusing to leave prime minister's residence, citing security",
-       "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:33 PM",
-     "headline": "Maps and charts show record number of measles cases in U.S. this year",
-     "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Maps and charts show record number of measles cases in U.S. this year",
-       "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:25 PM",
-     "headline": "Russia and Ukraine set to swap 700 more POWs this week",
-     "summary": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Russia and Ukraine set to swap 700 more POWs this week",
-       "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:17 PM",
-     "headline": "Starbucks planning new food items in a bid to boost afternoon sales",
-     "summary": "Starbucks said Tuesday it will soon be testing a new array of food items, including pizza-inspired bites and revamped sandwiches, in an effort to boost its afternoon sales.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Starbucks planning new food items in a bid to boost afternoon sales",
-       "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:12 PM",
-     "headline": "This popular space-saving walking pad is 60% off",
-     "summary": "Chaoke’s highly reviewed walking pad is more than 50% off and perfect to help you reach your fitness goals in the new year.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "This popular space-saving walking pad is 60% off",
-       "url": "https://www.nbcnews.com/select/shopping/walking-pad-deal-of-the-day-2026-rcna616929",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:45 PM",
-     "headline": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
-     "summary": "Jason Brodsky warns Iran could turn Cuba into its next base for terror operations in the Western Hemisphere after U.S. military strikes in Havana Harbor.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
-       "url": "https://www.foxnews.com/politics/us-cant-rule-out-iran-using-cuba-another-launchpad-terror-plots-after-maduro-ouster-expert-warns",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:41 PM",
-     "headline": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
-     "summary": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
-       "url": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:26 PM",
-     "headline": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-     "summary": "Presidential hopefuls usually focus on domestic issues like the cost of living, crime or healthcare.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-       "url": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:24 PM",
-     "headline": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-     "summary": "During Tuesday's United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-       "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
-       "bias": 1
       }
      ]
     }
@@ -489,216 +471,210 @@
    "items": [
     {
      "date": "2026-12-29",
-     "time": "12:19 PM",
-     "headline": "North Carolina’s gas tax will hit record high Friday",
-     "summary": "Starting Friday, North Carolina drivers will face the highest gas tax rate in state history.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "North Carolina’s gas tax will hit record high Friday",
-       "url": "https://www.wsoctv.com/news/local/north-carolina-gas-tax-will-hit-record-high-friday/ZAY4VD3OLNGHDH2GHS3DCDPD3Q/",
-       "bias": 0
-      },
-      {
-       "outlet": "WBTV",
-       "title": "Gas tax to reach record high in North Carolina on New Year’s Day: What to know",
-       "url": "https://www.wbtv.com/2026/12/29/gas-tax-reach-record-high-north-carolina-new-years-day-what-know/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:29 PM",
-     "headline": "Ye must pay $439K after ‘Hurricane’ copyright infringement verdict finalized by judge",
-     "summary": "A federal judge in Los Angeles on Monday finalized a judgment decided by jurors in May",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Ye must pay $439K after ‘Hurricane’ copyright infringement verdict finalized by judge",
-       "url": "https://www.wsoctv.com/news/trending/ye-must-pay-439k-after-hurricane-copyright-infringement-verdict-finalized-by-judge/JMAN4UMWGFAM3OOMAPES42HFMY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:25 PM",
-     "headline": "3-year-old girl killed after bullet travels through 2 rooms inside home, police say",
-     "summary": "A 3-year-old girl died after she was accidentally shot while an adult was working on a rifle inside a Nebraska home, police said.",
+     "time": "9:20 PM",
+     "headline": "4-year-old girl shot in face while sitting in back seat of mom’s car, police report says",
+     "summary": "Court documents reveal new details in a shooting investigation that left a 4-year-old girl injured.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "3-year-old girl killed after bullet travels through 2 rooms inside home, police say",
-       "url": "https://www.wbtv.com/2026/12/29/3-year-old-girl-killed-after-bullet-travels-through-2-rooms-inside-home-police-say/",
+       "title": "4-year-old girl shot in face while sitting in back seat of mom’s car, police report says",
+       "url": "https://www.wbtv.com/2026/12/30/4-year-old-girl-shot-face-while-sitting-back-seat-moms-car-police-report-says/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:14 PM",
-     "headline": "Rep. Hakeem Jeffries set to make history",
-     "summary": "Rep. Hakeem Jeffries (D-N.Y.) is set to make history as the first Black Speaker of the U.S. House of Representatives, following the first votes of the 120th Congress.",
+     "time": "9:09 PM",
+     "headline": "CMS Board Chair Dee Rankin responds to preliminary state audit findings",
+     "summary": "North Carolina State Auditor Dave Boliek released a preliminary report Tuesday alleging that former Charlotte-Mecklenburg Schools leadership and contractors engaged in coup-like tactics to funnel tax dollars into a subcontractor firm.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMS Board Chair Dee Rankin responds to preliminary state audit findings",
+       "url": "https://www.wsoctv.com/news/local/cms-board-chair-dee-rankin-responds-preliminary-state-audit-findings/GD5OR36FYZDK7PV36AJAMP7MPI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:07 PM",
+     "headline": "CMS audit raises questions about contracts, oversight and leadership changes",
+     "summary": "A state audit revealed that a former school board chair, a contract attorney, and a former consultant collaborated to push through legal contracts without proper oversight or board knowledge at Charlotte-Mecklenburg Schools.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "CMS audit raises questions about contracts, oversight and leadership changes",
+       "url": "https://www.wsoctv.com/news/local/cms-audit-raises-questions-about-contracts-oversight-leadership-changes/UJT6DXF5VRBELM4ICDZMUZZH44/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:51 PM",
+     "headline": "FORECAST: Mountain counties under winter weather advisory until early Wednesday",
+     "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "FORECAST: Mountain counties under winter weather advisory until early Wednesday",
+       "url": "https://www.wsoctv.com/weather/forecasts/forecast-mountain-counties-under-winter-weather-advisory-until-early-wednesday/D5D43NSIC5CPRH3WG6JQPD2EPM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "8:30 PM",
+     "headline": "Facing condemnation, Pres. Trump defends Cuba attacks",
+     "summary": "President Trump says the U.S. will never seek permission to defend itself, as questions grow about the rationale for attacking Cuba.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Rep. Hakeem Jeffries set to make history",
-       "url": "https://www.wbtv.com/2026/12/29/rep-hakeem-jeffries-set-make-history/",
+       "title": "Facing condemnation, Pres. Trump defends Cuba attacks",
+       "url": "https://www.wbtv.com/2026/12/30/facing-condemnation-pres-trump-defends-cuba-attacks/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:14 PM",
-     "headline": "2 killed, 1 injured in Conover car crash on U.S. Highway 70",
-     "summary": "Two people were killed, and another person was injured Monday night in a motor vehicle collision at the intersection of U.S. Highway 70 and Boundary Street in Conover, police said.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "2 killed, 1 injured in Conover car crash on U.S. Highway 70",
-       "url": "https://www.wsoctv.com/news/local/2-killed-1-injured-conover-car-crash-us-highway-70/K7LY3RW7SVATTFS3EQFITRG47M/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "1:00 PM",
-     "headline": "‘Tactics used in a coup’ found during state investigation of Charlotte-Mecklenburg Schools",
-     "summary": "The state auditor’s investigation centered on contracts and subcontracts.",
+     "time": "7:47 PM",
+     "headline": "2 dead after crash on Catawba County highway",
+     "summary": "The deadly collision happened along U.S. Highway 70 near Boundary Street in Conover.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "‘Tactics used in a coup’ found during state investigation of Charlotte-Mecklenburg Schools",
-       "url": "https://www.wbtv.com/2026/12/29/tactics-used-coup-found-state-auditors-investigation-charlotte-mecklenburg-schools/",
+       "title": "2 dead after crash on Catawba County highway",
+       "url": "https://www.wbtv.com/2026/12/30/2-dead-after-crash-catawba-county-highway/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:00 PM",
-     "headline": "‘Trailer Park Boys’ actor Daniel Lillford dies",
-     "summary": "The actor appeared in 14 episodes of the show and also had roles in two of the series' spinoffs.",
+     "time": "7:18 PM",
+     "headline": "Mooresville man arrested in Rowan County burglary involving $8,000 in stolen property",
+     "summary": "A Mooresville man is facing new felony charges after Rowan County deputies say he admitted to breaking into two buildings and stealing more than $8,000 in property in exchange for methamphetamine.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "‘Trailer Park Boys’ actor Daniel Lillford dies",
-       "url": "https://www.wsoctv.com/news/trending/trailer-park-boys-actor-daniel-lillford-dies/OCKJ4P66YNFOPJFUDV7XNSGL54/",
+       "title": "Mooresville man arrested in Rowan County burglary involving $8,000 in stolen property",
+       "url": "https://www.wsoctv.com/news/local/mooresville-man-arrested-rowan-county-burglary-involving-8000-stolen-property/JLA635P2WNG5ZJNC4W3C6S7K3I/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:59 PM",
-     "headline": "Father of 6 killed after speeding vehicle crashed into his car at red light, police say",
-     "summary": "Jermaine Rhaburn, 50, was killed when a Jeep crashed into his Toyota Camry at a red light in Los Angeles, according to police.",
+     "time": "6:48 PM",
+     "headline": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+     "summary": "North Carolina State Auditor Dave Boliek released the initial findings of an audit of Charlotte-Mecklenburg Schools on Tuesday, revealing widespread financial oversight failures and what state investigators characterized as coup-like tactics within the…",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "State audit reveals ‘coup-like tactics’ within Charlotte-Mecklenburg Schools",
+       "url": "https://www.wsoctv.com/news/local/state-auditors-report-address-controversies-within-charlotte-mecklenburg-schools/UMUIEYJVZJF3BEBDKZXW65UQKY/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "6:42 PM",
+     "headline": "Two arrested after standoff during north Charlotte eviction",
+     "summary": "Two people were arrested after a court-ordered eviction at a north Charlotte home turned into a standoff Tuesday, according to the Mecklenburg County Sheriff’s Office.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Two arrested after standoff during north Charlotte eviction",
+       "url": "https://www.wsoctv.com/news/local/two-arrested-after-standoff-during-north-charlotte-eviction/DQ3EQFZ5HNHNFPWSPVAAMKC6DM/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "6:39 PM",
+     "headline": "Man charged with murder after CATS bus attack victim dies",
+     "summary": "A man accused of brutally attacking another passenger on a CATS bus in north Charlotte more than a year ago is now facing a second-degree murder charge after the victim died from his injuries, police said.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Man charged with murder after CATS bus attack victim dies",
+       "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "6:24 PM",
+     "headline": "Two F-16 jets collide, catch fire at Tucson International Airport",
+     "summary": "Two F-16 jets collided and caught fire on the runway at Tucson International Airport on Tuesday.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Father of 6 killed after speeding vehicle crashed into his car at red light, police say",
-       "url": "https://www.wbtv.com/2026/12/29/father-6-killed-after-speeding-vehicle-crashed-into-his-car-red-light-police-say/",
+       "title": "Two F-16 jets collide, catch fire at Tucson International Airport",
+       "url": "https://www.wbtv.com/2026/12/29/two-f-16-jets-collide-catch-fire-tucson-international-airport/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:40 PM",
-     "headline": "Man accused of killing 18-year-old who vanished from train station before dad arrived 33 years ago",
-     "summary": "A man is accused of killing an 18-year-old who disappeared from a train station after calling her father for a ride home more than 33 years ago, authorities said.",
-     "sources": [
-      {
-       "outlet": "WBTV",
-       "title": "Man accused of killing 18-year-old who vanished from train station before dad arrived 33 years ago",
-       "url": "https://www.wbtv.com/2026/12/29/man-accused-killing-18-year-old-who-vanished-train-station-before-dad-arrived-33-years-ago/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:35 PM",
-     "headline": "Suspect caught in Watauga County deer poaching case",
-     "summary": "A suspect in an illegal deer hunt in Watauga County has been identified thanks to tips from the community.",
+     "time": "6:12 PM",
+     "headline": "Six businesses cited for serving alcohol to a minor in undercover operation",
+     "summary": "Six bars and restaurants in University City are facing fines after an undercover operation found they served alcohol to a minor without checking for identification.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Suspect caught in Watauga County deer poaching case",
-       "url": "https://www.wsoctv.com/news/local/suspect-caught-watauga-county-deer-poaching-case/DR47HN4XFNE23HTNXDS5GUQTBY/",
+       "title": "Six businesses cited for serving alcohol to a minor in undercover operation",
+       "url": "https://www.wsoctv.com/news/local/six-businesses-cited-serving-alcohol-minor-undercover-operation/VDTLRJFZ5NAA5PWBEVDGDNO2FU/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:30 PM",
-     "headline": "State auditor discusses findings from investigation into CMS, plus a check-in on Carolina pro sports after a year of ups and downs",
-     "summary": "State Auditor Dave Boliek joins to discuss his office's findings after looking into CMS. Plus, we look back at a year in Carolina sports and what’s to come in 2027.",
-     "sources": [
-      {
-       "outlet": "WFAE",
-       "title": "State auditor discusses findings from investigation into CMS, plus a check-in on Carolina pro sports after a year of ups and downs",
-       "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-29/state-auditor-discusses-findings-from-investigation-into-cms-plus-a-check-in-on-carolina-pro-sports-after-a-year-of-ups-and-downs",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:28 PM",
-     "headline": "Man accused of fatally stabbing estranged wife, 3 children dies from self-inflicted wound",
-     "summary": "Jonathan Gilmore Haight never recovered after being admitted to the ICU of an area hospital.",
+     "time": "6:08 PM",
+     "headline": "More than 1,200 counterfeit luxury goods seized from Rowan County flea market",
+     "summary": "Detectives with the Rowan County Sheriff’s Office seized more than 1,200 counterfeit products during an operation at the Webb Road Flea Market on Dec. 19.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Man accused of fatally stabbing estranged wife, 3 children dies from self-inflicted wound",
-       "url": "https://www.wsoctv.com/news/trending/man-accused-fatally-stabbing-estranged-wife-3-children-dies-self-inflicted-wound/Z6SSQPNOGBFJXCEPI3HFDVILL4/",
+       "title": "More than 1,200 counterfeit luxury goods seized from Rowan County flea market",
+       "url": "https://www.wsoctv.com/news/local/more-than-1200-counterfeit-luxury-goods-seized-rowan-county-flea-market/ZNN3FQMPLJGNVJ3IBIPRTYKBXI/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:25 PM",
-     "headline": "2 manufacturers mull investments totaling $10M in Gaston County",
-     "summary": "Two manufacturers are considering projects in Gaston County that would create more than 90 jobs paying above the county average.",
+     "time": "5:52 PM",
+     "headline": "Gov. Josh Stein hopes for bipartisan wins in the new year",
+     "summary": "Many people predicted a blue wave, but few predicted a blue tsunami. November’s election results mean Gov. Josh Stein will have a Democratic state house next year and is only two seats shy of a majority in the state senate.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "2 manufacturers mull investments totaling $10M in Gaston County",
-       "url": "https://www.wsoctv.com/news/local/2-manufacturers-mull-investments-totaling-10m-gaston-county/JD2ET3ADS5BK3HLHH5ATNNZDWU/",
+       "title": "Gov. Josh Stein hopes for bipartisan wins in the new year",
+       "url": "https://www.wsoctv.com/news/local/gov-josh-stein-hopes-bipartisan-wins-new-year/LRZT7QN6RVCH5LIENCIWBCGVMM/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:16 PM",
-     "headline": "Outside consultant to assess next steps for Jail North, sheriff says",
-     "summary": "Mecklenburg County Sheriff Garry McFadden said he’s bringing in an outside consultant to help plan the next steps for Jail North.",
+     "time": "5:50 PM",
+     "headline": "Community advocate reflects on CMPD operation that led to 211 arrests",
+     "summary": "Charles Robinson, a longtime Sugar Creek resident and community advocate who has pushed for increased police presence for years, said a months-long Charlotte-Mecklenburg Police Department operation that led to 211 arrests has brought visible improvements to…",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Outside consultant to assess next steps for Jail North, sheriff says",
-       "url": "https://www.wsoctv.com/news/local/outside-consultant-assess-next-steps-jail-north-sheriff-says/4A4WG6SNKFGBTLC6R5HJA2PUDA/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:13 PM",
-     "headline": "Deadly fire breaks out at storage building used as home",
-     "summary": "A deadly fire broke out south of Hickory Sunday night. Now, investigators are hoping an autopsy provides more answers about the cause.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Deadly fire breaks out at storage building used as home",
-       "url": "https://www.wsoctv.com/news/local/deadly-fire-destroys-occupied-storage-building-catawba-county/AMTXZ5MNOJFSPK6WTKXJCZFW7Q/",
+       "title": "Community advocate reflects on CMPD operation that led to 211 arrests",
+       "url": "https://www.wsoctv.com/news/local/community-advocate-reflects-cmpd-operation-that-led-211-arrests/LDLWRMLHPZEK7F7S5DIT3B3WAU/",
        "bias": 0
       }
      ]
@@ -711,210 +687,210 @@
    "items": [
     {
      "date": "2026-12-29",
-     "time": "1:16 PM",
-     "headline": "NFL playoff picture: Packers or Rams could steal an NFC wild card spot under one of these two scenarios",
-     "summary": "Green Bay and Los Angeles are still mathematically alive in the NFC playoff race, but there's no scenario in which both teams make the postseason",
+     "time": "9:26 PM",
+     "headline": "Darian Mensah calls NFL Draft vs. Miami decision 'added stress' as Hurricanes push for QB's return",
+     "summary": "UM's Heisman Trophy finalist is struggling with the choice of where to play in 2027",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL playoff picture: Packers or Rams could steal an NFC wild card spot under one of these two scenarios",
-       "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
+       "title": "Darian Mensah calls NFL Draft vs. Miami decision 'added stress' as Hurricanes push for QB's return",
+       "url": "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:14 PM",
-     "headline": "NCAA women's basketball conference previews: Picks and predictions for ACC, Big Ten, Big 12 and SEC",
-     "summary": "CBS Sports staff predicts the champion, Player of the Year and Freshman of the Year for the Power Four conferences",
+     "time": "9:22 PM",
+     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+     "summary": "The full schedule for the 2026-27 college football bowl season",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NCAA women's basketball conference previews: Picks and predictions for ACC, Big Ten, Big 12 and SEC",
-       "url": "https://www.cbssports.com/womens-college-basketball/news/ncaa-womens-basketball-conference-previews-picks-predictions-acc-big-ten-big-12-sec/",
+       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:11 PM",
-     "headline": "College Football Playoff and bowl odds, picks, predictions: Miami-Utah, Notre Dame-Iowa lead strong slate",
-     "summary": "Brad Crawford and Chris Hummer make their picks for all four CFP quarterfinal games and every bowl game through New Year's Day weekend",
+     "time": "8:45 PM",
+     "headline": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "summary": "The Aztecs and Bruins face off on the hardwood in a key non-conference matchup on Tuesday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "College Football Playoff and bowl odds, picks, predictions: Miami-Utah, Notre Dame-Iowa lead strong slate",
-       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bowl-odds-picks-predictions-2026-miami-utah-notre-dame-iowa/",
+       "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+       "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:10 PM",
-     "headline": "As Tiger Woods begins latest comeback, here's how golf's brightest star performed in prior attempts",
-     "summary": "Woods has made more than a dozen returns to golf -- all from injuries and personal issues -- many leading to mixed results",
+     "time": "7:54 PM",
+     "headline": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
+     "summary": "SportsLine's model has locked in best bets for the Gator Bowl 2026 on Wednesday between the Louisville Cardinals vs. Auburn Tigers",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "As Tiger Woods begins latest comeback, here's how golf's brightest star performed in prior attempts",
-       "url": "https://www.cbssports.com/golf/news/tiger-woods-injury-timeline-comeback-2027/",
+       "title": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
+       "url": "https://www.cbssports.com/betting/news/auburn-louisville-odds-prediction-time-2026-gator-bowl-picks/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:09 PM",
-     "headline": "When will Donald Trump sign Protect College Sports Act? President opts for White House ceremony over CFP",
-     "summary": "Trump opted against a ceremony at a College Football Playoff game and will instead sign the bill at the White House",
+     "time": "7:46 PM",
+     "headline": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction from top model",
+     "summary": "SportsLine's model has locked in its Fiesta Bowl best bets for the Miami Hurricanes vs. Utah Utes in Wednesday's CFP Quarterfinal matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "When will Donald Trump sign Protect College Sports Act? President opts for White House ceremony over CFP",
-       "url": "https://www.cbssports.com/college-football/news/donald-trump-sign-protect-college-sports-act-law-white-house-cfp/",
+       "title": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction from top model",
+       "url": "https://www.cbssports.com/betting/news/utah-miami-odds-game-time-2026-college-football-playoff-picks-fiesta-bowl-prediction/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:09 PM",
-     "headline": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
-     "summary": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
+     "time": "7:43 PM",
+     "headline": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+     "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:36 PM",
+     "headline": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
+     "summary": "SportsLine's model reveals its Houston Rockets vs. Los Angeles Lakers NBA best bets on Tuesday, Dec. 29, as Luka Doncic remains questionable for the Lakers",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
+       "url": "https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "6:54 PM",
+     "headline": "'Be careful what you wish for' - Moyes warns fans",
+     "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
      "sources": [
       {
        "outlet": "BBC Sport",
-       "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
-       "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o?at_medium=RSS&at_campaign=rss",
+       "title": "'Be careful what you wish for' - Moyes warns fans",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "1:02 PM",
-     "headline": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
-     "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
+     "time": "6:45 PM",
+     "headline": "Cross ends Greaves' dream run as Littler marches on",
+     "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
-       "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/",
+       "outlet": "BBC Sport",
+       "title": "Cross ends Greaves' dream run as Littler marches on",
+       "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:55 PM",
-     "headline": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Baltimore vs. Cincinnati on 'Thursday Night Football'",
+     "time": "6:43 PM",
+     "headline": "Heat vs. Mavericks odds, picks, NBA predictions, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "summary": "Here's how users can make NBA predictions for Mavericks vs. Heat on Tuesday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-       "url": "https://www.cbssports.com/betting/news/nfl-dfs-ravens-bengals-daily-fantasy-picks-lineups-draftkings-fanduel-thursday-night-football/",
+       "title": "Heat vs. Mavericks odds, picks, NBA predictions, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+       "url": "https://www.cbssports.com/prediction/news/heat-vs-mavericks-odds-picks-nba-predictions-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:52 PM",
-     "headline": "Despite hip issues, Jon Jones admits he still contemplates a UFC return: 'Heavyweight division is wide open'",
-     "summary": "Jones thinks there's still a chance for him to return to the top of the sport given who holds the title",
+     "time": "6:33 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Despite hip issues, Jon Jones admits he still contemplates a UFC return: 'Heavyweight division is wide open'",
-       "url": "https://www.cbssports.com/ufc/news/jon-jones-possible-ufc-return-heavyweight-division-is-wide-open/",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:51 PM",
-     "headline": "Midseason transfer portal check-in: Top 10 revisited — the hits, big-money misses and best classes",
-     "summary": "The best (and worst) of the 2026 transfer portal ahead of conference play kicking into high gear.",
+     "time": "6:23 PM",
+     "headline": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+     "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Midseason transfer portal check-in: Top 10 revisited — the hits, big-money misses and best classes",
-       "url": "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/",
+       "outlet": "BBC Sport",
+       "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:50 PM",
-     "headline": "NBA rumors: 'Annoyed' Knicks sending message to players with trade buzz? Plus latest on Pacers, Magic, more",
-     "summary": "The Knicks have struggled after winning the title and may have been trying to light a fire under their own players",
+     "time": "6:23 PM",
+     "headline": "Cardiff confident of keeping 19-goal midfielder Moylan",
+     "summary": "The Republic of Ireland international finishes 2026 as the leading marksman in the second tier.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "NBA rumors: 'Annoyed' Knicks sending message to players with trade buzz? Plus latest on Pacers, Magic, more",
-       "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/",
+       "outlet": "BBC Sport",
+       "title": "Cardiff confident of keeping 19-goal midfielder Moylan",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:46 PM",
-     "headline": "College basketball rankings: Ole Miss' elite defense fuels surprising start, No. 15 spot in Top 25 And 1",
-     "summary": "Picked to finish near the bottom of the SEC, the Rebels are now 13-1 ahead of a tough conference slate",
+     "time": "6:15 PM",
+     "headline": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+     "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "College basketball rankings: Ole Miss' elite defense fuels surprising start, No. 15 spot in Top 25 And 1",
-       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-ole-miss-elite-defense-chris-beard-top-25-and-1/",
+       "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+       "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
        "bias": 0
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "time": "12:45 PM",
-     "headline": "Oklahoma State vs. Clemson odds, prediction, time: 2026 Pop-Tarts Bowl picks from proven model",
-     "summary": "SportsLine's model has locked in best bets for the Pop-Tarts Bowl 2026 on Tuesday between the Oklahoma State Cowboys and Clemson Tigers",
+     "time": "6:12 PM",
+     "headline": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+     "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Oklahoma State vs. Clemson odds, prediction, time: 2026 Pop-Tarts Bowl picks from proven model",
-       "url": "https://www.cbssports.com/betting/news/oklahoma-state-clemson-odds-prediction-time-2026-pop-tarts-bowl-picks-bets/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:39 PM",
-     "headline": "Is Polymarket Legal in California? December 2026 Status",
-     "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Is Polymarket Legal in California? December 2026 Status",
-       "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "12:30 PM",
-     "headline": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-     "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-       "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
+       "outlet": "BBC Sport",
+       "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
