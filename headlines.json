@@ -1,12 +1,10 @@
 {
- "generated_at": "2026-12-30T02:40:20Z",
+ "generated_at": "2026-12-30T02:41:46Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 19,
+  "ok": 20,
   "total": 20,
-  "failed": [
-   "ESPN (sports): empty response"
-  ]
+  "failed": []
  },
  "sections": [
   {
@@ -50,20 +48,6 @@
        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
        "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "9:30 PM",
-     "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-     "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-       "bias": -1
       }
      ]
     },
@@ -234,6 +218,20 @@
        "bias": 0
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "7:59 PM",
+     "headline": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+     "summary": "Bureau of Meteorology records 35C at Sydney’s Observatory Hill weather station before 11am on Wednesday Get our breaking news email , free app or daily news podcast Temperatures are expected to soar past 40C in parts of New South Wales as firefighters prepare…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+       "bias": -1
+      }
+     ]
     }
    ]
   },
@@ -257,6 +255,26 @@
        "outlet": "ABC News",
        "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
        "url": "https://abcnews.com/US/wireStory/monster-storms-aim-california-huge-amounts-rain-snow-139239918",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "3:59 PM",
+     "headline": "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
+     "summary": "Soaring healthcare costs have squeezed public schools already contending with falling enrollment and rising expenses. Districts are passing some of those costs onto teachers and other employees through higher premiums.",
+     "sources": [
+      {
+       "outlet": "PBS NewsHour",
+       "title": "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
+       "url": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
+       "bias": 0
+      },
+      {
+       "outlet": "ABC News",
+       "title": "Surging healthcare costs are forcing schools to hike teachers' premiums and cut positions",
+       "url": "https://abcnews.com/US/wireStory/surging-healthcare-costs-forcing-schools-hike-teachers-premiums-139204456",
        "bias": -1
       }
      ]
@@ -445,20 +463,6 @@
        "outlet": "CBS News",
        "title": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
        "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:55 PM",
-     "headline": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-     "summary": "The U.S. found itself playing defense at the United Nations, facing withering criticism for its attack on military facilities in Havana. The Cubans led the denunciations, which also came from allies and foes alike.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
-       "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
        "bias": 0
       }
      ]
@@ -715,6 +719,160 @@
     },
     {
      "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
+     "summary": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
+       "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "The Warriors just went all-in for another title: Why they traded for AD",
+     "summary": "Are the Warriors much improved? Our experts weigh in.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "The Warriors just went all-in for another title: Why they traded for AD",
+       "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
+     "summary": "The Warriors acquired Anthony Davis in a blockbuster deal that sent Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
+       "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
+     "summary": "Damon Jones offered to replace Chauncey Billups as the celebrity \"face\" to lure wealthy players to rigged poker games, according to a federal sentencing memo.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
+       "url": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+     "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
+       "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "USC to fight transfer of DE Wafle amid contract dispute, source says",
+     "summary": "One day after representatives of USC freshman defensive end Luke Wafle informed the school of his intention to transfer, the school appears set to uphold the two-year contract Wafle is under.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "USC to fight transfer of DE Wafle amid contract dispute, source says",
+       "url": "https://www.espn.com/college-football/story/_/id/50912914/source-usc-attempt-uphold-contract-de-wafle",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
+     "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
+       "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Bears' Johnson 'not happy with what I saw' on Franklin play that injured Monangai",
+     "summary": "Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\"",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Bears' Johnson 'not happy with what I saw' on Franklin play that injured Monangai",
+       "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Miami RBs Fletcher, Mallory 'full go' for Fiesta Bowl, Cristobal says",
+     "summary": "Miami running backs Mark Fletcher Jr. and Javian Mallory are both \"full go\" for the College Football Playoff quarterfinal against Utah, coach Mario Cristobal said.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Miami RBs Fletcher, Mallory 'full go' for Fiesta Bowl, Cristobal says",
+       "url": "https://www.espn.com/college-football/story/_/id/50913816/miami-running-backs-fletcher-mallory-full-go-fiesta-bowl",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "Source: Former All-Pro LB Milano signs with Bears, eyes playoff run",
+     "summary": "Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "Source: Former All-Pro LB Milano signs with Bears, eyes playoff run",
+       "url": "https://www.espn.com/nfl/story/_/id/50912996/source-lb-matt-milano-signs-bears-practice-squad",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "time": "9:09 PM",
+     "headline": "🏈 'A big weird thing': Peeling back the layers of The Onion Holiday Bowl",
+     "summary": "Inside the rush to create this year's wackiest bowl game experience.",
+     "sources": [
+      {
+       "outlet": "ESPN",
+       "title": "🏈 'A big weird thing': Peeling back the layers of The Onion Holiday Bowl",
+       "url": "https://www.espn.com/college-football/story/_/id/50903983/the-onion-bowl-2026-inside",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "time": "8:45 PM",
      "headline": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
      "summary": "The Aztecs and Bruins face off on the hardwood in a key non-conference matchup on Tuesday",
@@ -729,168 +887,14 @@
     },
     {
      "date": "2026-12-29",
-     "time": "7:54 PM",
-     "headline": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
-     "summary": "SportsLine's model has locked in best bets for the Gator Bowl 2026 on Wednesday between the Louisville Cardinals vs. Auburn Tigers",
+     "time": "8:20 PM",
+     "headline": "Bracketology: Texas and the SEC-sized hurdle standing in its way",
+     "summary": "The Longhorns remain overlooked -- but could finally change that by handling the gauntlet that is the SEC.",
      "sources": [
       {
-       "outlet": "CBS Sports",
-       "title": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
-       "url": "https://www.cbssports.com/betting/news/auburn-louisville-odds-prediction-time-2026-gator-bowl-picks/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "7:46 PM",
-     "headline": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction from top model",
-     "summary": "SportsLine's model has locked in its Fiesta Bowl best bets for the Miami Hurricanes vs. Utah Utes in Wednesday's CFP Quarterfinal matchup",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction from top model",
-       "url": "https://www.cbssports.com/betting/news/utah-miami-odds-game-time-2026-college-football-playoff-picks-fiesta-bowl-prediction/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "7:43 PM",
-     "headline": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-     "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "7:36 PM",
-     "headline": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
-     "summary": "SportsLine's model reveals its Houston Rockets vs. Los Angeles Lakers NBA best bets on Tuesday, Dec. 29, as Luka Doncic remains questionable for the Lakers",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
-       "url": "https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:54 PM",
-     "headline": "'Be careful what you wish for' - Moyes warns fans",
-     "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'Be careful what you wish for' - Moyes warns fans",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:45 PM",
-     "headline": "Cross ends Greaves' dream run as Littler marches on",
-     "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Cross ends Greaves' dream run as Littler marches on",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:43 PM",
-     "headline": "Heat vs. Mavericks odds, picks, NBA predictions, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "summary": "Here's how users can make NBA predictions for Mavericks vs. Heat on Tuesday",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Heat vs. Mavericks odds, picks, NBA predictions, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-       "url": "https://www.cbssports.com/prediction/news/heat-vs-mavericks-odds-picks-nba-predictions-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:33 PM",
-     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's games",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
-       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:23 PM",
-     "headline": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-     "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:23 PM",
-     "headline": "Cardiff confident of keeping 19-goal midfielder Moylan",
-     "summary": "The Republic of Ireland international finishes 2026 as the leading marksman in the second tier.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Cardiff confident of keeping 19-goal midfielder Moylan",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:15 PM",
-     "headline": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-     "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
-     "sources": [
-      {
-       "outlet": "CBS Sports",
-       "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-       "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "time": "6:12 PM",
-     "headline": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-     "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+       "outlet": "ESPN",
+       "title": "Bracketology: Texas and the SEC-sized hurdle standing in its way",
+       "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
        "bias": 0
       }
      ]
