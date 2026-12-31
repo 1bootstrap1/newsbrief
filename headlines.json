@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:37:10Z",
+ "generated_at": "2026-12-31T02:41:32Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -13,6 +13,20 @@
    "id": "world",
    "name": "World",
    "items": [
+    {
+     "date": "2026-12-30",
+     "time": "9:29 PM",
+     "headline": "Trump reportedly mulling new attacks on Iran",
+     "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump reportedly mulling new attacks on Iran",
+       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+       "bias": -1
+      }
+     ]
+    },
     {
      "date": "2026-12-30",
      "time": "9:19 PM",
@@ -31,7 +45,7 @@
      "date": "2026-12-30",
      "time": "9:08 PM",
      "headline": "Woolworths announces $1bn in lost sales from cyber-attacks",
-     "summary": "Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths said its two recent cyber-attacks have cost the…",
+     "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company…",
      "sources": [
       {
        "outlet": "The Guardian",
@@ -206,20 +220,6 @@
        "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
        "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:36 PM",
-     "headline": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
-     "summary": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
-       "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
-       "bias": 0
       }
      ]
     }
