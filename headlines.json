@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:41:32Z",
+ "generated_at": "2026-12-31T18:41:03Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -14,211 +14,247 @@
    "name": "World",
    "items": [
     {
-     "date": "2026-12-30",
-     "time": "9:29 PM",
-     "headline": "Trump reportedly mulling new attacks on Iran",
-     "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after…",
+     "date": "2026-12-31",
+     "time": "12:53 PM",
+     "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the…",
      "sources": [
       {
+       "outlet": "BBC News",
+       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
        "outlet": "The Guardian",
-       "title": "Trump reportedly mulling new attacks on Iran",
-       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+       "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+       "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+       "bias": -1
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Dozens killed after avalanche buries village in Kashmir",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "9:19 PM",
-     "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+     "date": "2026-12-31",
+     "time": "10:02 AM",
+     "headline": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "summary": "A second short truce between Russia and Ukraine has come into effect for New Year's, and the two sides have carried out another large-scale prisoner exchange.",
      "sources": [
       {
+       "outlet": "CBS News",
+       "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+       "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+       "bias": 0
+      },
+      {
        "outlet": "BBC News",
-       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      },
+      {
+       "outlet": "NPR World",
+       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "11:12 AM",
+     "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+       "bias": -1
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "9:08 PM",
-     "headline": "Woolworths announces $1bn in lost sales from cyber-attacks",
-     "summary": "Embattled retailer David Jones pauses gift card and reward point redemption after ‘suspected fraudulent activity’ on New Year’s Eve Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company…",
+     "date": "2026-12-31",
+     "time": "5:47 AM",
+     "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+     "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
-       "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+       "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+       "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
        "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:52 PM",
-     "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-     "sources": [
+      },
       {
        "outlet": "BBC News",
-       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+       "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:31 PM",
-     "headline": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-     "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the…",
+     "date": "2026-12-31",
+     "time": "1:24 PM",
+     "headline": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+     "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on…",
      "sources": [
       {
        "outlet": "The Guardian",
-       "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-       "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+       "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+       "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:26 PM",
-     "headline": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
-     "summary": "Marco Rubio warned Raúl Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+     "date": "2026-12-31",
+     "time": "1:20 PM",
+     "headline": "Trump signs law targeting Chinese vehicle technology over US security fears",
+     "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:16 PM",
+     "headline": "Cuba deploys military vehicle in Havana after US strike",
+     "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Cuba deploys military vehicle in Havana after US strike",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:13 PM",
+     "headline": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+     "summary": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+       "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:09 PM",
+     "headline": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+     "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027.",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+       "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:01 PM",
+     "headline": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+     "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+       "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:28 PM",
+     "headline": "One million brave the rain for Sydney’s New Year celebrations",
+     "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podcast Huge crowds defied some grim weather to gather…",
+     "sources": [
+      {
+       "outlet": "The Guardian",
+       "title": "One million brave the rain for Sydney’s New Year celebrations",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:24 PM",
+     "headline": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+     "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+     "sources": [
+      {
+       "outlet": "NPR World",
+       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+       "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:11 PM",
+     "headline": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
+     "summary": "Vladimir Putin vowed victory in his New Year's Eve address as a U.S.-brokered 48-hour ceasefire took effect and 700 prisoners were exchanged.",
      "sources": [
       {
        "outlet": "Fox News",
-       "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
-       "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+       "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
+       "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
        "bias": 1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:25 PM",
-     "headline": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-     "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-       "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:25 PM",
-     "headline": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-     "summary": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
-     "sources": [
-      {
-       "outlet": "Fox News",
-       "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-       "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-       "bias": 1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:16 PM",
-     "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "summary": "The latest attacks have drawn condemnation from countries around the world.",
+     "date": "2026-12-31",
+     "time": "12:09 PM",
+     "headline": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+     "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
      "sources": [
       {
        "outlet": "BBC News",
-       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+       "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:09 PM",
-     "headline": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-     "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
-       "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:57 PM",
-     "headline": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-     "summary": "Ruling paves way for prohibitions on ‘psychologically exploitative features’ to take effect on 1 January A federal judge has rejected a bid by Google, ⁠Meta and ​TikTok to block California from enforcing ⁠a new state law that aims to rein in excessive social…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
-       "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:56 PM",
-     "headline": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-     "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-       "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:55 PM",
-     "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:45 PM",
-     "headline": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-     "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+     "date": "2026-12-31",
+     "time": "12:06 PM",
+     "headline": "2026 in review: Wars, elections and the year’s biggest stories",
+     "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
      "sources": [
       {
        "outlet": "Al Jazeera",
-       "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:40 PM",
-     "headline": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-     "summary": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-       "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+       "title": "2026 in review: Wars, elections and the year’s biggest stories",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
        "bias": -1
       }
      ]
@@ -230,241 +266,223 @@
    "name": "Regional & National",
    "items": [
     {
-     "date": "2026-12-30",
-     "time": "7:47 PM",
-     "headline": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-     "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in…",
+     "date": "2026-12-31",
+     "time": "12:46 PM",
+     "headline": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+     "summary": "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
-       "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+       "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+       "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
        "bias": 0
       },
       {
        "outlet": "ABC News",
-       "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-       "url": "https://abcnews.com/US/wireStory/trump-formally-notified-congress-cuba-strikes-calls-attack-139270358",
+       "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+       "url": "https://abcnews.com/US/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280256",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "7:46 PM",
-     "headline": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-     "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Trump’s strikes give possible candidates an opening to stake out an anti-war position.",
+     "date": "2026-12-31",
+     "time": "10:02 AM",
+     "headline": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-       "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
+       "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+       "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
        "bias": 0
       },
       {
-       "outlet": "Politico",
-       "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
-       "url": "https://www.politico.com/news/2026/12/28/2028-democrats-seize-trump-cuba-strikes-01228993",
+       "outlet": "NPR",
+       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:29 PM",
+     "headline": "Trump bans U.S. money transfers to Somalia with executive order",
+     "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
+     "sources": [
+      {
+       "outlet": "CBS News",
+       "title": "Trump bans U.S. money transfers to Somalia with executive order",
+       "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "7:13 PM",
-     "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-     "summary": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday.",
+     "date": "2026-12-31",
+     "time": "1:16 PM",
+     "headline": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+     "summary": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-       "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+       "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+       "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
        "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-       "url": "https://abcnews.com/US/wireStory/staff-epsteins-new-mexico-ranch-young-women-red-139269726",
-       "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "4:33 PM",
-     "headline": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-     "summary": "Texas, the hottest data center market in the United States, is about to test whether the construction boom will continue after voters around the U.S. elected governors promising tougher regulations and artificial intelligence giants keep spending more.",
+     "date": "2026-12-31",
+     "time": "1:11 PM",
+     "headline": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
+     "summary": "The Treasury Department says over 35 million Trump Accounts have been funded with more than $15 billion, invested in the S&P 500 for kids under 18.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
+       "url": "https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:55 PM",
+     "headline": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+     "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception.",
      "sources": [
       {
        "outlet": "PBS NewsHour",
-       "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-       "url": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
+       "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+       "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
        "bias": 0
-      },
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:31 PM",
+     "headline": "2026 was the year that AI became impossible to ignore",
+     "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "2026 was the year that AI became impossible to ignore",
+       "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:26 PM",
+     "headline": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+     "summary": "Dr. Mehmet Oz confronted Pennsylvania home care executives over alleged Medicaid billing for deceased patients, delivering warning letters near Harrisburg.",
+     "sources": [
+      {
+       "outlet": "Fox News",
+       "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+       "url": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
+       "bias": 1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:24 PM",
+     "headline": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+     "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+     "sources": [
+      {
+       "outlet": "NPR",
+       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+       "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:08 PM",
+     "headline": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+     "summary": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdjian reports on the prisoner swaps and ongoing conflict.",
+     "sources": [
+      {
+       "outlet": "NBC News",
+       "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+       "url": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:07 PM",
+     "headline": "Ocmulgee Mounds, ancestral land of Muscogee tribe, becomes Georgia's first national park",
+     "summary": "The ancestral land of the Muscogee tribe has been protected as a national park in Georgia",
+     "sources": [
       {
        "outlet": "ABC News",
-       "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-       "url": "https://abcnews.com/US/wireStory/democrats-promises-tough-data-centers-face-big-test-139266831",
+       "title": "Ocmulgee Mounds, ancestral land of Muscogee tribe, becomes Georgia's first national park",
+       "url": "https://abcnews.com/US/wireStory/ocmulgee-mounds-ancestral-land-muscogee-tribe-georgias-national-139283579",
        "bias": -1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "3:07 PM",
-     "headline": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-     "summary": "Open government advocates have long pointed out that Massachusetts is the only state in the country where the governor's office, Legislature and judiciary are all largely exempt from public records requirements.",
-     "sources": [
-      {
-       "outlet": "PBS NewsHour",
-       "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-       "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
-       "bias": 0
-      },
-      {
-       "outlet": "ABC News",
-       "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-       "url": "https://abcnews.com/US/wireStory/massachusetts-voters-government-transparency-lawmakers-139267270",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "9:36 PM",
-     "headline": "Judge lets Trump admin. move forward with vote on golf course",
-     "summary": "A judge on Wednesday denied a last-ditch request from D.C. officials to stop the government from holding a New Year's Eve vote to approve a slate of projects boosted by President Trump, including a plan to raze a golf course.",
+     "date": "2026-12-31",
+     "time": "11:37 AM",
+     "headline": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+     "summary": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Judge lets Trump admin. move forward with vote on golf course",
-       "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/",
+       "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+       "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "9:16 PM",
-     "headline": "Trump sends formal war powers notification on Cuba to Congress",
-     "summary": "President Donald Trump formally notified Congress of the U.S. military strikes in Cuba through a war powers notification sent Tuesday, according to a copy of the letter obtained by NBC News.",
+     "date": "2026-12-31",
+     "time": "11:36 AM",
+     "headline": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
+     "summary": "Ilhan Omar's essay calls the federal probe \"rooted in lies\" but stays silent on 80 grand jury subpoenas and claims about her 2000 derivative citizenship.",
      "sources": [
       {
-       "outlet": "NBC News",
-       "title": "Trump sends formal war powers notification on Cuba to Congress",
-       "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175",
-       "bias": -1
+       "outlet": "Fox News",
+       "title": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
+       "url": "https://www.foxnews.com/politics/ilhan-omar-shredded-essay-vowing-survive-growing-scandal-multiple-investigations",
+       "bias": 1
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "9:03 PM",
-     "headline": "26 Wuerker cartoons that defined 2026",
-     "summary": "A look back at the past year through the cartoons of editorial cartoonist Matt Wuerker.",
-     "sources": [
-      {
-       "outlet": "Politico",
-       "title": "26 Wuerker cartoons that defined 2026",
-       "url": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:46 PM",
-     "headline": "Historic rain, treacherous snow hammers the West",
-     "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record.",
+     "date": "2026-12-31",
+     "time": "11:28 AM",
+     "headline": "Man found dead in canal after alligator attack caught on camera",
+     "summary": "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Historic rain, treacherous snow hammers the West",
-       "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/",
+       "title": "Man found dead in canal after alligator attack caught on camera",
+       "url": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:30 PM",
-     "headline": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-     "summary": "The US National Security Agency on Wednesday publicly identified the cryptographic algorithms it saw as vulnerable to new AI-assisted discoveries.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-       "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:20 PM",
-     "headline": "Here’s how a Pilates ring levels up mat and reformer classes — and other workouts you can use it for",
-     "summary": "The Pilates ring, also called the Magic Circle, adds resistance to exercises during mat and reformer Pilates, and is great for HIIT, barre and stretching. These are the best ones to buy.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Here’s how a Pilates ring levels up mat and reformer classes — and other workouts you can use it for",
-       "url": "https://www.nbcnews.com/select/shopping/best-pilates-rings-rcna617094",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:20 PM",
-     "headline": "Get 50% off The Farmer’s Dog",
-     "summary": "Save 50% on your first box of fresh dog food from The Farmer’s Dog. Here’s how to redeem the offer and shop personalized meal plans, treats and more.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Get 50% off The Farmer’s Dog",
-       "url": "https://www.nbcnews.com/select/shopping/farmers-dog-new-year-deal-rcna617102",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "8:15 PM",
-     "headline": "Massive storm brings heavy rain and snow to California",
-     "summary": "Southern California’s famous Rose Parade is one of several holiday events being postponed or cancelled as a severe storm brings heavy rain and snow to much of the state. NBC News’ Steve Patterson reports.",
-     "sources": [
-      {
-       "outlet": "NBC News",
-       "title": "Massive storm brings heavy rain and snow to California",
-       "url": "https://www.nbcnews.com/nightly-news/video/massive-storm-brings-heavy-rain-and-snow-to-california-276122693834",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:56 PM",
-     "headline": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-     "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+     "date": "2026-12-31",
+     "time": "11:19 AM",
+     "headline": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+     "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
      "sources": [
       {
        "outlet": "CBS News",
-       "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-       "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:55 PM",
-     "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "sources": [
-      {
-       "outlet": "CBS News",
-       "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+       "title": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+       "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
        "bias": 0
       }
      ]
@@ -476,211 +494,211 @@
    "name": "Local: Cabarrus County & North Carolina",
    "items": [
     {
-     "date": "2026-12-30",
-     "time": "9:21 PM",
-     "headline": "CMPD rolls out safety initiatives and curfew for New Year’s Eve festivities",
-     "summary": "The Charlotte-Mecklenburg Police Department is rolling out multiple safety initiatives and enforcing a youth curfew as crowds gather in Uptown Charlotte for New Year’s Eve fireworks.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "CMPD rolls out safety initiatives and curfew for New Year’s Eve festivities",
-       "url": "https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "9:16 PM",
-     "headline": "9 things to do in Charlotte this New Year’s weekend: Dec. 31, 2026 - Jan. 3, 2027",
-     "summary": "Where you can go to keep the holiday festivities going this weekend",
+     "date": "2026-12-31",
+     "time": "1:33 PM",
+     "headline": "NFL player from Charlotte cut after locker room fight with teammate",
+     "summary": "2025 first-round draft pick James Pearce Jr. was cut by Atlanta.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "9 things to do in Charlotte this New Year’s weekend: Dec. 31, 2026 - Jan. 3, 2027",
-       "url": "https://www.wbtv.com/2026/12/31/9-things-do-charlotte-this-new-years-weekend-dec-31-2026-jan-3-2027/",
+       "title": "NFL player from Charlotte cut after locker room fight with teammate",
+       "url": "https://www.wbtv.com/2026/12/31/nfl-player-charlotte-cut-after-locker-room-fight-with-teammate/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "8:25 PM",
-     "headline": "Missing 15-year-old boy found safe in Matthews",
-     "summary": "A 15-year-old boy who was reported missing on Monday has been found safe.",
+     "date": "2026-12-31",
+     "time": "1:32 PM",
+     "headline": "Fifth CMS Board member on whether Sneed should resign: 'If I were in her position, I would'",
+     "summary": "Charlotte-Mecklenburg school board member Charlitta Hatch suggested that board member Stephanie Sneed should step down after the state auditor accused Sneed of “coup-like tactics” this week.",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "Fifth CMS Board member on whether Sneed should resign: 'If I were in her position, I would'",
+       "url": "https://www.wfae.org/education/2026-12-31/fifth-cms-board-member-on-whether-sneed-should-resign-if-i-were-in-her-position-i-would",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "1:27 PM",
+     "headline": "Burke County Sheriff’s Office warns of fake jury duty arrest warrants",
+     "summary": "A caller is contacting members of the public and falsely identifying himself as a Burke County Sheriff’s Office detective, authorities warned.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Missing 15-year-old boy found safe in Matthews",
-       "url": "https://www.wsoctv.com/news/local/matthews-police-searching-missing-15-year-old-boy/RBCKJ4XWWND5PGHIJ3WACOFE5Y/",
+       "title": "Burke County Sheriff’s Office warns of fake jury duty arrest warrants",
+       "url": "https://www.wsoctv.com/news/local/burke-county-sheriffs-office-warns-fake-jury-duty-arrest-warrants/N4KH72A2UNEK3ADGOTKOHGTDC4/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "7:10 PM",
-     "headline": "Susan Smith denied parole again: A reporter on the hearing and its lasting impact",
-     "summary": "More than three decades after Susan Smith killed her sons, Michael and Alex, a South Carolina parole board has again denied her request for release.",
+     "date": "2026-12-31",
+     "time": "1:00 PM",
+     "headline": "Author Dan Fesperman discusses book 'Pariah,' his Charlotte roots and how his journalism career informs his writing",
+     "summary": "Author Dan Fesperman is no stranger to dangerous situations. He was a foreign correspondent for the Baltimore Sun and reported from Europe and the Middle East. He now writes thrillers full-time. He joins to discuss his novel Pariah.",
+     "sources": [
+      {
+       "outlet": "WFAE",
+       "title": "Author Dan Fesperman discusses book 'Pariah,' his Charlotte roots and how his journalism career informs his writing",
+       "url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-31/author-dan-fesperman-discusses-new-book-pariah-his-charlotte-roots-and-how-his-journalism-career-informs-his-writing",
+       "bias": -1
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:55 PM",
+     "headline": "Uber driver accused of charging 90-year-old woman more than $26K for ride home from hair salon",
+     "summary": "An Uber driver has been charged with exploiting a 90-year-old Florida woman after police said he charged her more than $26,500 for a $17.97 ride home from a hair salon.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Susan Smith denied parole again: A reporter on the hearing and its lasting impact",
-       "url": "https://www.wbtv.com/2026/12/31/susan-smith-denied-parole-again-reporter-hearing-its-lasting-impact/",
+       "title": "Uber driver accused of charging 90-year-old woman more than $26K for ride home from hair salon",
+       "url": "https://www.wbtv.com/2026/12/31/uber-driver-accused-charging-90-year-old-woman-more-than-26k-ride-home-hair-salon/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:59 PM",
-     "headline": "Mooresville woman faces 27 felony drug charges after undercover investigation",
-     "summary": "An Iredell County woman is being held on a $1 million secured bond after investigators say she sold trafficking quantities of methamphetamine during a two-month undercover operation.",
+     "date": "2026-12-31",
+     "time": "12:47 PM",
+     "headline": "Roberto Clemente: Remembering the Pirates Hall of Famer 54 years after his death",
+     "summary": "The Pirates star was a great player and humanitarian whose life was cut short in an airplane crash on Dec. 31, 1972.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Mooresville woman faces 27 felony drug charges after undercover investigation",
-       "url": "https://www.wsoctv.com/news/local/mooresville-woman-faces-27-felony-drug-charges-after-undercover-investigation/VHZV3RDV5FD4RDYII3BDRS6ZZU/",
+       "title": "Roberto Clemente: Remembering the Pirates Hall of Famer 54 years after his death",
+       "url": "https://www.wsoctv.com/news/trending/roberto-clemente-remembering-pirates-hall-famer-54-years-after-his-death/AHHQTQ2OOBHYJG6TCQU4VCJWUQ/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:28 PM",
-     "headline": "Investigating the dangers of retail nitrous oxide sales",
-     "summary": "Investigative reporter Joce Sterman joins Laura Hettiger to discuss her investigation into nitrous oxide sales and the families who say the gas has changed their lives.",
+     "date": "2026-12-31",
+     "time": "12:43 PM",
+     "headline": "Woman, 27, dies after airborne tire smashes through her windshield on interstate",
+     "summary": "A 27-year-old woman died after an airborne tire and wheel hit a Kia Forte on a Nebraska interstate, police said. The crash remains under investigation.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Investigating the dangers of retail nitrous oxide sales",
-       "url": "https://www.wbtv.com/2026/12/30/investigating-dangers-retail-nitrous-oxide-sales/",
+       "title": "Woman, 27, dies after airborne tire smashes through her windshield on interstate",
+       "url": "https://www.wbtv.com/2026/12/31/woman-27-dies-after-airborne-tire-hits-smashes-through-her-windshield-interstate/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:15 PM",
-     "headline": "Organizations, businesses opt in to Power Down the Crown and cut energy usage",
-     "summary": "As Charlotte has ambitious goals to become greener, the city’s Strategic Energy Action Plan (SEAP+) aims to have net-zero emissions by 2050.",
+     "date": "2026-12-31",
+     "time": "12:34 PM",
+     "headline": "Atlanta Falcons DE James Pearce Jr. held out of practice for ‘disciplinary reasons’",
+     "summary": "ESPN and The Athletic also reported that the team is planning to release Pearce, who was a first-round pick for the Falcons in 2025.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Organizations, businesses opt in to Power Down the Crown and cut energy usage",
-       "url": "https://www.wsoctv.com/news/local/organizations-businesses-opt-power-down-crown-cut-energy-usage/GDER5F4BQ5HS5KDTBKJC2ITRWY/",
+       "title": "Atlanta Falcons DE James Pearce Jr. held out of practice for ‘disciplinary reasons’",
+       "url": "https://www.wsoctv.com/news/trending/atlanta-falcons-de-james-pearce-jr-held-out-practice-disciplinary-reasons/RKZ3C3IAP5AZLIOYVIU6VCUABA/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:13 PM",
-     "headline": "Former Commissioner Vilma Leake vows to keep serving despite retirement",
-     "summary": "Few people have a legacy like Vilma Leake. She served in elected office for decades and severed in public-facing roles for years before that. The lifetime educator is no longer in elected office, but she doesn’t plan to stay on the sidelines.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Former Commissioner Vilma Leake vows to keep serving despite retirement",
-       "url": "https://www.wsoctv.com/news/local/former-commissioner-vilma-leake-vows-keep-serving-despite-retirement/A7PVI5MAZFGN5P64NYSTFR5NAM/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:09 PM",
-     "headline": "Man charged with killing older brother in Gaston County shooting",
-     "summary": "Police are investigating a deadly shooting involving two brothers in Gaston County near Mount Holly.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Man charged with killing older brother in Gaston County shooting",
-       "url": "https://www.wsoctv.com/news/local/man-charged-with-killing-older-brother-gaston-county-shooting/TKDHJWXM7RHMLGRP6DCNE2A6RE/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "5:52 PM",
-     "headline": "Mike Jackson named NFC defensive player of the week as Panthers defense dominates",
-     "summary": "Carolina Panthers cornerback Mike Jackson has been named the Week 16 NFC Defensive Player of the Week following his performance in Carolina’s 16-6 victory over the Pittsburgh Steelers, the team announced on Wednesday.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Mike Jackson named NFC defensive player of the week as Panthers defense dominates",
-       "url": "https://www.wsoctv.com/news/local/mike-jackson-named-nfc-defensive-player-week-panthers-defense-dominates/C6EU7I4P6VDR7MYYCA2SZ56ITY/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "5:51 PM",
-     "headline": "Measles case found in child marks 4th infection in Mecklenburg County",
-     "summary": "A young child in Mecklenburg County has tested positive for measles following recent international travel, marking the fourth case of the disease identified in the county in 2026.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Measles case found in child marks 4th infection in Mecklenburg County",
-       "url": "https://www.wsoctv.com/news/local/measles-case-found-child-marks-4th-infection-mecklenburg-county/QNTANQ5BVNA23I3DWZWKUHIHN4/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "5:51 PM",
-     "headline": "Bessemer City High School changing traffic flow",
-     "summary": "A Gaston County high school is changing traffic patterns when students return to class next week.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "Bessemer City High School changing traffic flow",
-       "url": "https://www.wsoctv.com/news/local/bessemer-city-high-school-changing-traffic-flow/NHFCH5EVLRBZZNNDZB7LXZQYAQ/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "5:41 PM",
-     "headline": "‘Days of Our Lives’ actor Barry Cutler dies at 79",
-     "summary": "Barry Cutler, an actor whose credits included “Days of Our Lives,” “Seinfeld” and “Cheers,” has died at age 79.",
+     "date": "2026-12-31",
+     "time": "12:33 PM",
+     "headline": "Costco recalls meatballs sold in multiple states",
+     "summary": "Costco is recalling Kirkland Signature Italian Style Beef Meatballs sold in 12 states and Puerto Rico over possible foreign material contamination.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "‘Days of Our Lives’ actor Barry Cutler dies at 79",
-       "url": "https://www.wbtv.com/2026/12/30/days-our-lives-actor-barry-cutler-dies-79/",
+       "title": "Costco recalls meatballs sold in multiple states",
+       "url": "https://www.wbtv.com/2026/12/31/costco-recalls-meatballs-sold-multiple-states/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "5:37 PM",
-     "headline": "Patient says nonprofit helped him erase almost all of $491K medical bill",
-     "summary": "A man facing nearly half a million dollars in medical bills after a devastating car crash says a nonprofit helped erase almost all of his debt.",
+     "date": "2026-12-31",
+     "time": "12:29 PM",
+     "headline": "Woman dies in crash while under investigation in husband’s death",
+     "summary": "A suspicious death investigation in Monroe has taken an unexpected turn after the man’s wife died in a crash while attempting to flee McDowell County deputies.",
      "sources": [
       {
        "outlet": "WSOC",
-       "title": "Patient says nonprofit helped him erase almost all of $491K medical bill",
-       "url": "https://www.wsoctv.com/news/local/patient-says-nonprofit-helped-him-erase-almost-all-491k-medical-bill/D6G6XKIUDFAJ5JWYAEGKFG4QZU/",
+       "title": "Woman dies in crash while under investigation in husband’s death",
+       "url": "https://www.wsoctv.com/news/local/woman-dies-crash-while-under-investigation-husbands-death/XOBMIU4JIZDFHGUVUGV5OSCRXQ/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "5:37 PM",
-     "headline": "Lancaster County medic shares heart attack experience, praises local care",
-     "summary": "A Lancaster County medic reflected on her heart attack and the care she received.",
+     "date": "2026-12-31",
+     "time": "12:26 PM",
+     "headline": "3 hurt in shooting at west Charlotte arcade",
+     "summary": "Three people were rushed to the hospital Wednesday night after a shooting at a west Charlotte arcade.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "3 hurt in shooting at west Charlotte arcade",
+       "url": "https://www.wsoctv.com/news/local/cmpd-investigating-shooting-west-charlotte-arcade/P7BL4RFCRFBU5HWVTK7DD6UOT4/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:21 PM",
+     "headline": "North Carolina gas tax to hit record high Jan. 1",
+     "summary": "North Carolina drivers will soon pay more at the pump as the state’s gas tax increases to a record high on Jan. 1.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "North Carolina gas tax to hit record high Jan. 1",
+       "url": "https://www.wsoctv.com/news/local/north-carolina-gas-tax-hit-record-high-jan-1/IZDKCZYY7VA3DOUGZVDUQW5Z5I/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:21 PM",
+     "headline": "Red Bull buys 106 acres at long-awaited campus",
+     "summary": "Red Bull North America paid $25.4 million on Dec. 18 for a 106-acre portion of a Concord beverage campus it will share with two other companies.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Red Bull buys 106 acres at long-awaited campus",
+       "url": "https://www.wsoctv.com/news/local/red-bull-buys-106-acres-long-awaited-campus/TGOLXFTGY5GG3FHIAUKJV5A3GI/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "11:59 AM",
+     "headline": "Judge orders man to take his mother to dinner at Outback Steakhouse as probation condition",
+     "summary": "A 19-year-old man who pleaded guilty to vandalizing a North Carolina café was ordered to take his mother to dinner.",
      "sources": [
       {
        "outlet": "WBTV",
-       "title": "Lancaster County medic shares heart attack experience, praises local care",
-       "url": "https://www.wbtv.com/2026/12/30/lancaster-county-medic-shares-heart-attack-experience-praises-local-care/",
+       "title": "Judge orders man to take his mother to dinner at Outback Steakhouse as probation condition",
+       "url": "https://www.wbtv.com/2026/12/31/judge-orders-man-take-his-mother-dinner-outback-steakhouse-probation-condition/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "11:55 AM",
+     "headline": "LIST: The top 26 stories of 2026 on WSOC",
+     "summary": "With 2026 wrapping up, take a look back at some of the top stories in Charlotte and the Carolinas across the year.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "LIST: The top 26 stories of 2026 on WSOC",
+       "url": "https://www.wsoctv.com/news/local/list-top-26-stories-2026-wsoc/PD4MV7NHF5B5BBWGN6ZI7YWETE/",
        "bias": 0
       }
      ]
@@ -692,211 +710,211 @@
    "name": "Sports",
    "items": [
     {
-     "date": "2026-12-30",
-     "time": "8:01 PM",
-     "headline": "2027 Rose Bowl Game weather update: Parade postponed amid severe storm threat, CFP game still on",
-     "summary": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
+     "date": "2026-12-31",
+     "time": "1:09 PM",
+     "headline": "Gonzaga, Auburn among 10 college basketball teams that must prove they are as good as the metrics suggest",
+     "summary": "The computer metrics love these squads, but lagging resumes mean conference play will either validate them or expose them as frauds",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "2027 Rose Bowl Game weather update: Parade postponed amid severe storm threat, CFP game still on",
-       "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
+       "title": "Gonzaga, Auburn among 10 college basketball teams that must prove they are as good as the metrics suggest",
+       "url": "https://www.cbssports.com/college-basketball/news/net-wab-prove-computer-metrics-gonzaga-auburn-missouri-nc-state-2026-27/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "7:58 PM",
-     "headline": "A sliding doors moment - so will the real Liverpool now stand up?",
-     "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:20 PM",
-     "headline": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
-     "summary": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
+     "date": "2026-12-31",
+     "time": "12:51 PM",
+     "headline": "Texas vs. Wake Forest odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
+     "summary": "SportsLine's model has locked in its Rose Bowl best bets for the Texas Longhorns vs. Wake Forest Demon Deacons in Friday's CFP Quarterfinal matchup",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
-       "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
+       "title": "Texas vs. Wake Forest odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
+       "url": "https://www.cbssports.com/betting/news/texas-wake-forest-odds-time-2027-college-football-playoff-picks-rose-bowl-prediction/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "7:09 PM",
-     "headline": "Who has made Troy's Premier League team of the week?",
-     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Who has made Troy's Premier League team of the week?",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:08 PM",
-     "headline": "Why Man Utd's January agenda hangs on Rashford's future",
-     "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Why Man Utd's January agenda hangs on Rashford's future",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "7:06 PM",
-     "headline": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-     "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-       "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:59 PM",
-     "headline": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-     "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier…",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:56 PM",
-     "headline": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-     "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:56 PM",
-     "headline": "Man Utd starting to play like a Pochettino team - Hart",
-     "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Man Utd starting to play like a Pochettino team - Hart",
-       "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:55 PM",
-     "headline": "How Arsenal keep finding different ways to win",
-     "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "How Arsenal keep finding different ways to win",
-       "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:55 PM",
-     "headline": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-     "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-       "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:52 PM",
-     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-     "summary": "The full schedule for the 2026-27 college football bowl season",
+     "date": "2026-12-31",
+     "time": "12:48 PM",
+     "headline": "Falcons to release former first-round pick James Pearce Jr. after team altercation, per reports",
+     "summary": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+       "title": "Falcons to release former first-round pick James Pearce Jr. after team altercation, per reports",
+       "url": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:45 PM",
-     "headline": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-     "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-     "sources": [
-      {
-       "outlet": "BBC Sport",
-       "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-       "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "time": "6:32 PM",
-     "headline": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game",
-     "summary": "Dave Richard breaks down every viable starter with a 1-to-10 confidence scale to help you make crucial lineup decisions with a championship berth on the line",
+     "date": "2026-12-31",
+     "time": "12:46 PM",
+     "headline": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
+     "summary": "Italy missed a third straight World Cup but also faced multiple challenges off the pitch",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-17-ppr-cheat-sheet-the-best-way-to-set-your-lineups-for-your-championship-game/",
+       "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
+       "url": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes/",
        "bias": 0
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "time": "6:22 PM",
-     "headline": "Fantasy Football Week 17 Start 'Em & Sit 'Em Wide Reciever: Rashee Rice remains a risky championship play",
-     "summary": "Pat Bryant and Khalil Shakir look to extend their hot streaks, while Ladd McConkey and Emeka Egbuka face daunting matchups",
+     "date": "2026-12-31",
+     "time": "12:44 PM",
+     "headline": "Baylor vs. Missouri odds, line, picks, time: 2026 Texas Bowl prediction from proven model",
+     "summary": "SportsLine's model has locked in its best bets for the Texas Bowl 2026 matchup between the Baylor Bears and Missouri Tigers on Thursday",
      "sources": [
       {
        "outlet": "CBS Sports",
-       "title": "Fantasy Football Week 17 Start 'Em & Sit 'Em Wide Reciever: Rashee Rice remains a risky championship play",
-       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-wide-reciever/",
+       "title": "Baylor vs. Missouri odds, line, picks, time: 2026 Texas Bowl prediction from proven model",
+       "url": "https://www.cbssports.com/betting/news/baylor-missouri-odds-line-picks-time-2026-texas-bowl-prediction/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:43 PM",
+     "headline": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
+     "summary": "Every squad's primary focus approaching the transfer portal cycle and a busy offseason",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "New Year's resolutions for every college football team ranked in the final CFP Top 25 heading into 2027",
+       "url": "https://www.cbssports.com/college-football/news/college-football-new-year-resolutions-every-team-2027/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:37 PM",
+     "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model",
+     "summary": "SportsLine's model reveals its Week 17 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-lineup-picks-playoffs-advice-week-17-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:34 PM",
+     "headline": "Is Polymarket Legal in California? December 2026 Status",
+     "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Is Polymarket Legal in California? December 2026 Status",
+       "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:30 PM",
+     "headline": "Texas A&M QB Marcel Reed expected to enter transfer portal after disappointing 2026",
+     "summary": "Reed was a three-year starter for the Aggies and took them to the College Football Playoff in 2025",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Texas A&M QB Marcel Reed expected to enter transfer portal after disappointing 2026",
+       "url": "https://www.cbssports.com/college-football/news/marcel-reed-transfer-portal-texas-a-m/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:25 PM",
+     "headline": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+     "summary": "With the calendar about to flip to January, the soccer world is about to go shopping. Here's what we're hearing on the latest January transfer rumors",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+       "url": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:23 PM",
+     "headline": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+     "summary": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+       "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:18 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Baylor-Mizzou, more on New Year's Eve",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Baylor-Mizzou, more on New Year's Eve",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-ravens-bengals-baylor-mizzou-more-on-new-years-eve/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:12 PM",
+     "headline": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+     "summary": "Here's everything you need to know about the NFL for Dec. 31",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+       "url": "https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:08 PM",
+     "headline": "College basketball rankings: Red-hot Braden Frager on historic scoring streak for Nebraska",
+     "summary": "The Lincoln native has scored 103 points over the Cornhuskers' last three games. Nebraska takes on Michigan State on Saturday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "College basketball rankings: Red-hot Braden Frager on historic scoring streak for Nebraska",
+       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-and-1-braden-frager-nebraska-basketball/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "12:06 PM",
+     "headline": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+     "summary": "Carolina's high-powered trio got bypassed despite historic numbers, while passing leader Jordan Love was among several stars left off the revamped all-star celebration",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+       "url": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
        "bias": 0
       }
      ]
