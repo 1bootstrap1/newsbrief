@@ -1,10 +1,12 @@
 {
- "generated_at": "2027-01-01T02:42:36Z",
+ "generated_at": "2027-01-01T02:44:10Z",
  "window_days": 3,
  "feed_status": {
-  "ok": 20,
+  "ok": 19,
   "total": 20,
-  "failed": []
+  "failed": [
+   "ESPN (sports): empty response"
+  ]
  },
  "sections": [
   {
@@ -133,6 +135,20 @@
     },
     {
      "date": "2026-12-31",
+     "time": "9:43 PM",
+     "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+     "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+     "sources": [
+      {
+       "outlet": "BBC News",
+       "title": "California's Rose Parade postponed for first time ever over relentless storm",
+       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "time": "9:41 PM",
      "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
      "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
@@ -240,20 +256,6 @@
        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
        "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "8:05 PM",
-     "headline": "European leaders address war, economic challenges in New Year messages",
-     "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-     "sources": [
-      {
-       "outlet": "Al Jazeera",
-       "title": "European leaders address war, economic challenges in New Year messages",
-       "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-       "bias": -1
       }
      ]
     }
@@ -511,6 +513,20 @@
    "items": [
     {
      "date": "2026-12-31",
+     "time": "9:42 PM",
+     "headline": "Thousands gather at Truist Field for New Year’s celebrations",
+     "summary": "Organizers anticipated at least 8,000 people would ring in the new year at Truist Field in Uptown, Channel nine Eyewitness News reported.",
+     "sources": [
+      {
+       "outlet": "WSOC",
+       "title": "Thousands gather at Truist Field for New Year’s celebrations",
+       "url": "https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "time": "9:22 PM",
      "headline": "Sunny start to 2027 before cold rain returns to the Carolinas",
      "summary": "Rain chances will quickly return at the start of the workweek.",
@@ -680,20 +696,6 @@
     {
      "date": "2026-12-31",
      "time": "5:11 PM",
-     "headline": "CMPD rolls out safety initiatives and curfew for New Year’s Eve festivities",
-     "summary": "The Charlotte-Mecklenburg Police Department is rolling out multiple safety initiatives and enforcing a youth curfew as crowds gather in Uptown Charlotte for New Year’s Eve fireworks.",
-     "sources": [
-      {
-       "outlet": "WSOC",
-       "title": "CMPD rolls out safety initiatives and curfew for New Year’s Eve festivities",
-       "url": "https://www.wsoctv.com/news/local/cmpd-rolls-out-safety-initiatives-curfew-new-years-eve-festivities/EMM4IIC3RNCZREURBK2USKNQ4Y/",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "5:11 PM",
      "headline": "FORECAST: New Year’s Eve will be chilly, but sunshine brings warmer start to 2027",
      "summary": "To stay on top of changing weather conditions be sure to download our free WSOC-TV Weather app.",
      "sources": [
@@ -727,146 +729,6 @@
    "items": [
     {
      "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
-     "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
-       "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
-     "summary": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
-       "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Falcons release Pearce after 2 fights with teammate Smith",
-     "summary": "The Falcons have released defensive end James Pearce Jr. after he got into two fights with Za'Darius Smith at the team's facility.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Falcons release Pearce after 2 fights with teammate Smith",
-       "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "WashU coach Stone hit by vehicle, suffers potentially life-threatening injuries",
-     "summary": "Lisa Stone was hospitalized with potentially life-threatening injuries after being struck by a vehicle while jogging Wednesday morning in Las Vegas.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "WashU coach Stone hit by vehicle, suffers potentially life-threatening injuries",
-       "url": "https://www.espn.com/womens-college-basketball/story/_/id/50932789/washu-lisa-stone-hit-vehicle-jogging-hospital",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Seahawks' Murphy 'mad as hell' over Pro Bowl snub, vows to make foes pay",
-     "summary": "Seahawks defensive tackle Byron Murphy II said he was \"mad as hell\" after being passed over for the Pro Bowl despite a career-high nine sacks.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Seahawks' Murphy 'mad as hell' over Pro Bowl snub, vows to make foes pay",
-       "url": "https://www.espn.com/nfl/story/_/id/50934281/seahawks-dt-byron-murphy-mad-hell-pro-bowl-snub",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "'Forever grateful' Warriors plan to retire Green's No. 23",
-     "summary": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions.\"",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "'Forever grateful' Warriors plan to retire Green's No. 23",
-       "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Vikings waive QB Wentz; Murray, Brosmer to back up Cousins",
-     "summary": "The Vikings waived veteran quarterback Carson Wentz, clearing a logjam of players at the position on their 53-man roster.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Vikings waive QB Wentz; Murray, Brosmer to back up Cousins",
-       "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Pickens applauds support from Dak, Jones but mum on Schottenheimer relationship",
-     "summary": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But when asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Pickens applauds support from Dak, Jones but mum on Schottenheimer relationship",
-       "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "🤔 Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
-     "summary": "Tampa Bay has suspended its star winger until it can trade him. Here's what a deal could look like.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "🤔 Nikita Kucherov matchmaker: 8 possible trades for the reigning NHL MVP",
-       "url": "https://www.espn.com/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:30 PM",
-     "headline": "Follow live: Derrick Henry punches in second TD as Ravens retake lead",
-     "summary": "null",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Follow live: Derrick Henry punches in second TD as Ravens retake lead",
-       "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
      "time": "9:25 PM",
      "headline": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
      "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
@@ -881,48 +743,6 @@
     },
     {
      "date": "2026-12-31",
-     "time": "9:16 PM",
-     "headline": "The Playbook: Lineup locks and projected scores for every Week 17 game",
-     "summary": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "The Playbook: Lineup locks and projected scores for every Week 17 game",
-       "url": "https://www.espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "9:16 PM",
-     "headline": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
-     "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
-       "url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "time": "8:21 PM",
-     "headline": "From Taylor and Travis' wedding to LeBron's hole-in-one: The best of 2026",
-     "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-     "sources": [
-      {
-       "outlet": "ESPN",
-       "title": "From Taylor and Travis' wedding to LeBron's hole-in-one: The best of 2026",
-       "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
-       "bias": 0
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
      "time": "7:54 PM",
      "headline": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
      "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
@@ -931,6 +751,188 @@
        "outlet": "CBS Sports",
        "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
        "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:27 PM",
+     "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+     "summary": "The full schedule for the 2026-27 college football bowl season",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+       "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:26 PM",
+     "headline": "Fantasy Football Week 17 Start 'Em & Sit 'Em Running Backs: Add Kaelon Black to every championship lineup",
+     "summary": "Zach Charbonnet and Emanuel Wilson offer championship upside, while Breece Hall and Omarion Hampton are flex options at best",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy Football Week 17 Start 'Em & Sit 'Em Running Backs: Add Kaelon Black to every championship lineup",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-running-backs/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:25 PM",
+     "headline": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury",
+     "summary": "Jeremiyah Love and Pat Bryant offer championship upside, while Breece Hall and Justin Herbert are difficult to trust",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Fantasy football Week 17 Start 'Em & Sit 'Em: Kaelon Black vaults into must-start RB1 with McCaffrey injury",
+       "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-christian-mccaffrey-injury-kaelon-black/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:25 PM",
+     "headline": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
+     "summary": "Sign up to wager on Thursday Night Football and more with the latest FanDuel promo code to get your bonus bets",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
+       "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:23 PM",
+     "headline": "Use BetMGM bonus code CBSSPORTS to claim $1,500 in bonus bets for Bengals vs. Ravens, Thursday Night Football",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Ravens vs. Bengals on Thursday Night Football",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use BetMGM bonus code CBSSPORTS to claim $1,500 in bonus bets for Bengals vs. Ravens, Thursday Night Football",
+       "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-claim-1500-bonus-bets-bengals-ravens-thursday-night-football/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:18 PM",
+     "headline": "'Thursday Night Football' odds, prediction, time: Ravens vs. Bengals picks from expert on 32-14 run",
+     "summary": "Mike Tierney reveals his picks for Baltimore Ravens vs. Cincinnati Bengals in the 2026 Week 17 'Thursday Night Football' matchup on New Year's Eve",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "'Thursday Night Football' odds, prediction, time: Ravens vs. Bengals picks from expert on 32-14 run",
+       "url": "https://www.cbssports.com/betting/news/thursday-night-football-odds-tnf-prediction-time-ravens-bengals-expert-picks-best-bets/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:01 PM",
+     "headline": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+     "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Baltimore vs. Cincinnati on 'Thursday Night Football'",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+       "url": "https://www.cbssports.com/betting/news/nfl-dfs-ravens-bengals-daily-fantasy-picks-lineups-advice-draftkings-fanduel-thursday-night-football-contests/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "7:00 PM",
+     "headline": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on NBA player props, New Year's Eve picks",
+     "summary": "We go over the best player prop bets for Thursday's NBA games using insights from the SportsLine model",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on NBA player props, New Year's Eve picks",
+       "url": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-on-nba-player-props-new-years-eve-picks/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "6:54 PM",
+     "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Thursday Night Football predictions",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Thursday Night Football predictions",
+       "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bengals-ravens-thursday-night-football-predictions/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "6:38 PM",
+     "headline": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+     "summary": "McCaffrey did not practice on Thursday because of the kidney problem",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+       "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "6:30 PM",
+     "headline": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
+     "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
+       "url": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-nfl-week-17-picks-and-prediction-best-bets-player-props-for-thursday-night-football/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "6:18 PM",
+     "headline": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+     "summary": "The Bengals starter is reportedly on the road to recovery after undergoing emergency surgery",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+       "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+       "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "time": "6:18 PM",
+     "headline": "Baylor vs. Missouri odds, line, time: 2026 Texas Bowl prediction from proven model",
+     "summary": "SportsLine's model has locked in its best bets for the Texas Bowl 2026 matchup between the Baylor Bears and Missouri Tigers on Thursday",
+     "sources": [
+      {
+       "outlet": "CBS Sports",
+       "title": "Baylor vs. Missouri odds, line, time: 2026 Texas Bowl prediction from proven model",
+       "url": "https://www.cbssports.com/betting/news/baylor-missouri-odds-line-picks-time-2026-texas-bowl-prediction-best-bets/",
        "bias": 0
       }
      ]
