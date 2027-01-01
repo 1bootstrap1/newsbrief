@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:50:48Z",
+ "generated_at": "2027-01-01T18:51:38Z",
  "window_days": 3,
  "feed_status": {
   "ok": 19,
@@ -30,6 +30,20 @@
        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
        "bias": 0
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "time": "1:37 PM",
+     "headline": "What might happen if the global cost of living crisis continues?",
+     "summary": "Governments grapple with domestic impact of international crises.",
+     "sources": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "What might happen if the global cost of living crisis continues?",
+       "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+       "bias": -1
       }
      ]
     },
@@ -211,20 +225,6 @@
        "outlet": "The Guardian",
        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-       "bias": -1
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "time": "12:05 PM",
-     "headline": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-     "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis…",
-     "sources": [
-      {
-       "outlet": "The Guardian",
-       "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-       "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
        "bias": -1
       }
      ]
